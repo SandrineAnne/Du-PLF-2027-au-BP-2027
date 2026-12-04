@@ -47,6 +47,8 @@ Chaque outil propose, dans « Prise en main », un compte rendu de test à copie
 
 L’état des textes est daté dans chaque outil. Les chiffres seront actualisés après le vote du Sénat et l’adoption définitive.
 
+**4 décembre 2026** : état des textes après les votes du Sénat du 28 novembre (CPEB ramenée à 1,5 Md€, rabot supplémentaire des variables d’ajustement rejeté), l’échec de la commission mixte paritaire sur le PLFSS et la délibération du Conseil des ministres sur le 49.3. Départements : l’écrêtement de la TVA porte désormais sur les fractions foncier bâti et CVAE (article 36) ; version « Sénat » avec une CPEB au plus divisée par deux.
+
 ## Licence
 
 Code sous licence MIT (voir `LICENSE`). Données sous Licence Ouverte 2.0.
