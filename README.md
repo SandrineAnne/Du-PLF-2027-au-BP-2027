@@ -15,7 +15,7 @@ Deux outils gratuits pour chiffrer l’effet du projet de loi de finances (PLF) 
 
 ![Effort estimé des collectivités en 2027 selon la version du texte](visuels/effort-par-version.png)
 
-*Le texte engagé par 49.3 le 11 décembre revient presque à la copie du Gouvernement : environ 5,6 Md€ d’effort en 2027, contre 2,2 Md€ dans la version du Sénat. Totaux des simulateurs, état au 12 décembre 2026.*
+*Les textes engagés par 49.3 les 11 et 14 décembre reviennent presque à la copie du Gouvernement : environ 5,6 Md€ d’effort en 2027, contre 2,2 Md€ dans la version du Sénat. Totaux des simulateurs, état au 15 décembre 2026.*
 
 | | |
 |---|---|
@@ -34,6 +34,8 @@ Deux outils gratuits pour chiffrer l’effet du projet de loi de finances (PLF) 
 - Épargne, taux d’épargne, encours, capacité de désendettement ; prospective 2027-2029.
 - Perspective BP 2027 : BP 2026, propositions 2027 saisies ou importées (Excel .xlsx, CSV, copier-coller), saisie par chapitres M57, export Excel, enregistrement dans un fichier à transmettre.
 - Note de synthèse imprimable, paragraphe pour le rapport d’orientation budgétaire, présentation pour les élus.
+- Projet de communiqué de presse chiffré, avec des équivalences concrètes tirées des comptes publics de la collectivité (mois d’allocations RSA, d’APA ou de PCH pour un département ; salaires, investissement, DGF pour une commune ou une intercommunalité) ; citation et demandes à rédiger.
+- Alertes dès l’ouverture sur les données à compléter pour un chiffrage fiable (fonds de sauvegarde 2026 pour un département ; DGF 2027, évolution du budget, effets 2026, fonds de soutien pour une commune).
 - Communes et intercommunalités : budget principal, budgets annexes ou consolidé ; commune et part de l’intercommunalité ; FDPTP et fonds départemental des droits de mutation ; dotations nouvelles (articles 85 et 87) ; mode simplifié pour les petites communes.
 
 ## Confidentialité
@@ -66,6 +68,8 @@ Chaque outil propose, dans « Prise en main », un compte rendu de test à copie
 ## Mises à jour
 
 L’état des textes est daté dans chaque outil. Les chiffres seront actualisés après l’engagement de la seconde partie du PLF et l’adoption définitive.
+
+**15 décembre 2026** : 49.3 du 14 décembre sur la partie dépenses du PLF et du PLFSS, après le rejet des motions de censure sur les recettes. Lecture 49.3 : CPEB à son niveau initial avec un seuil de prélèvement relevé de 5 000 à 10 000 € (4 482 communes et 20 intercommunalités de plus exonérées, 32 M€), mise en réserve en 2027 et restitution de 90 % en 2028 ; étalement du DILICO sur cinq ans rétabli ; fonds de sauvegarde des départements non abondé (aides exceptionnelles) ; fonds de soutien de l’article 87 porté à 80 M€ et ouvert aux intercommunalités ; taux de FCTVA de 16,404 % gardé pour la rénovation des écoles, collèges et lycées. Ajouts : page « Communiqué de presse » avec impacts concrets, alertes sur les données à compléter.
 
 **12 décembre 2026** : version du Sénat adoptée le 9 décembre (CPEB selon les taux progressifs de l’article 37 : communes et intercommunalités les moins riches exonérées, la moitié des départements exonérée) ; lecture 49.3 recalée sur la liste officielle des amendements retenus le 11 décembre : baisse du FCTVA rétablie, avec le taux de 16,404 % gardé pour les écoles, les SDIS, la voirie et la transition écologique ; CPEB maintenue mais restituable en 2028 (barème à venir en seconde partie) ; au PLFSS, hausse de 3 points de la cotisation CNRACL rétablie et fraction de CSG des départements portée à 500 M€. Correction : la perspective BP 2027 affiche désormais la version du texte choisie. Ajout de visuels.
 

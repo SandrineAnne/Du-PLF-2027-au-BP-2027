@@ -429,6 +429,44 @@ td.amt .v{font-weight:700;font-size:15px;display:inline-block;min-width:58px;fon
 .ecard table{width:100%;border-collapse:collapse;font-size:14px}
 .ecard td{padding:6px 0;border-top:1px solid var(--rule)}
 .ecard td.v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+/* Communiqué de presse */
+.cp{max-width:840px;background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:26px 34px;margin-top:16px;color:var(--ink)}
+.cp .cp-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.cp .cp-draft{background:var(--yellow-bg);color:var(--yellow-ink);font-weight:700;font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;padding:5px 9px;border-radius:6px}
+.cp .cp-org{font-weight:700;color:var(--navy);font-size:13px;letter-spacing:.02em}
+.cp .cp-kick{color:var(--turq-ink);font-weight:700;font-size:12.5px;text-transform:uppercase;letter-spacing:.07em;margin-top:14px}
+.cp h2.cp-t{font-size:27px;line-height:1.15;margin:6px 0 10px;color:var(--navy)}
+.cp .chapo{font-size:15.5px;font-weight:600;line-height:1.45;margin:0 0 12px}
+.cp .hero{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;border-top:3px solid var(--navy);border-bottom:1px solid var(--rule);padding:14px 0;margin:12px 0 16px}
+.cp .hero .n{font-size:46px;font-weight:800;color:var(--salmon-deep);font-variant-numeric:tabular-nums;line-height:1;white-space:nowrap}
+.cp .hero .n small{font-size:20px;font-weight:700}
+.cp .hero p{margin:0;font-size:14px;line-height:1.45}
+.cp h3{font-size:15.5px;color:var(--navy);margin:18px 0 8px;text-transform:uppercase;letter-spacing:.04em}
+.cp ul.pts{margin:0;padding-left:18px;max-width:none}.cp ul.pts li,.cp .stat li{max-width:none}.cp ul.pts li{margin:3px 0;font-size:14px;line-height:1.45}
+.cp .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cp .tile{border:1px solid var(--rule);border-left:4px solid var(--turq);border-radius:8px;padding:9px 12px;break-inside:avoid}
+.cp .tile .tt{font-weight:700;color:var(--navy);font-size:13.5px}
+.cp .tile .eq{font-size:21px;font-weight:800;color:var(--salmon-deep);margin:2px 0;font-variant-numeric:tabular-nums}
+.cp .tile p{margin:2px 0 0;font-size:12.8px;line-height:1.4;color:var(--ink-2)}
+.cp table.pl{width:100%;border-collapse:collapse;font-size:13.5px}
+.cp table.pl td{padding:5px 6px;border-bottom:1px solid var(--rule);vertical-align:top}
+.cp table.pl td.v{text-align:right;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cp table.pl td.v.neg{color:var(--salmon-deep)}.cp table.pl td.v.pos{color:var(--turq-ink)}
+.cp table.pl tr.tot td{border-top:2px solid var(--navy);border-bottom:0;font-weight:700}
+.cp .two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}
+.cp .stat{border:1px solid var(--rule);border-radius:8px;padding:10px 12px;font-size:13.5px;line-height:1.45;margin-bottom:8px;break-inside:avoid}
+.cp .stat b.lab{display:block;color:var(--navy)}.cp .statrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.cp .stat ul{margin:4px 0 0;padding-left:18px}.cp .stat li{margin:2px 0}
+.cp .stat .verdict{display:inline-block;font-weight:700;font-size:12px;padding:2px 7px;border-radius:5px;margin:3px 0;background:var(--chip);color:var(--chip-ink)}
+.cp .stat .verdict.ok{background:#e3f4f6;color:var(--turq-ink)}.cp .stat .verdict.ko{background:var(--chip-out);color:var(--chip-out-ink)}.cp .stat .verdict.mid{background:var(--yellow-bg);color:var(--yellow-ink)}
+.cp .quote{border-left:4px solid var(--turq);padding:6px 12px;margin:12px 0;font-style:italic}
+.cp .ph{background:var(--yellow-bg);color:var(--yellow-ink);padding:0 4px;border-radius:3px;font-style:normal}
+.cp .src{font-size:11.5px;color:var(--muted);line-height:1.45;margin-top:14px;border-top:1px solid var(--rule);padding-top:8px}
+.cp .src ol{margin:4px 0 0;padding-left:18px}
+.cp .rv{margin-top:16px;padding:10px 14px;border:1px dashed var(--rule-2);border-radius:8px;background:var(--tint);font-size:13px}
+.cp .rv ul{margin:4px 0 0;padding-left:18px}
+.cp svg text{font-family:inherit}
+@media screen and (max-width:720px){.cp .statrow{grid-template-columns:1fr}.cp{padding:18px}.cp .tiles,.cp .two{grid-template-columns:1fr}.cp .hero{grid-template-columns:1fr}.cp h2.cp-t{font-size:22px}}
+@media print{@page{margin:6mm}.cp .cp-kick{margin-top:6px}.cp .chapo{margin-bottom:6px}.cp .src{font-size:9.5px;line-height:1.35}.cp .tile{padding:5px 9px}.cp .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.cp h3{margin:7px 0 4px;font-size:14px}.cp .two p{font-size:11.5px!important}.cp .src{font-size:10px;padding-top:4px;margin-top:6px}.cp .quote{margin:6px 0;padding:4px 10px}.cp .hero p{font-size:13px}.cp .tile p{font-size:11.5px}.cp .stat{font-size:12.5px}.cp ul.pts li{font-size:13px;margin:1px 0}.cp .tile .eq{font-size:18px}.cp table.pl td{padding:3px 6px}.cp .two{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.cp .chapo{font-size:13.5px}.cp h2.cp-t{margin:4px 0 6px}.cp .stat{padding:7px 10px}.cp .src{margin-top:8px}.cp h3{margin:10px 0 5px}.cp .hero{margin:8px 0 10px;padding:10px 0}.cp .tiles{gap:7px}.cp .tile{padding:6px 10px}body.presse-only #foot,body.presse-only .rv{display:none!important}.cp svg{max-height:115px}.cp .stat ul{margin:2px 0 0}body.presse-only .page{display:none!important}body.presse-only #p-presse{display:block!important}body.presse-only .noprint{display:none!important}.cp{border:0;padding:0;max-width:none;font-size:12px}.cp h2.cp-t{font-size:22px}.cp .hero .n{font-size:36px}.cp h3{break-after:avoid;margin-top:12px}}
 .note-page{max-width:820px;background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:30px 36px;margin-top:16px}
 .note-page h2{font-size:17px;margin-top:22px}
 .note-page .nh{border-bottom:2px solid var(--navy);padding-bottom:10px;margin-bottom:14px}
@@ -924,6 +962,7 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
       <button type="button" data-page="perspective"><span class="n">6</span>Perspective BP 2027</button>
       <span class="grp">Pour aller plus loin</span>
       <button type="button" data-page="note">Note de synthèse</button>
+          <button type="button" data-page="presse">Communiqué de presse</button>
       <button type="button" data-page="profil">Profil financier</button>
       <button type="button" data-page="methode">Méthode et hypothèses</button>
       <button type="button" data-page="sources">À surveiller et sources</button>
@@ -1028,8 +1067,8 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
             <dt>Base</dt><dd>Constitution, article 49, alinéa 3 : le texte est considéré comme adopté, sauf motion de censure votée par la majorité des membres de l’Assemblée.</dd>
             <dt>Quel texte ?</dt><dd>Celui que choisit le Gouvernement, qui peut y reprendre des amendements.</dd>
             <dt>Précédent</dt><dd>Loi de finances 2026 adoptée par 49.3 le 2 février 2026 et promulguée le 19 février, après des concessions aux collectivités : effort ramené d’environ 4,7 à 2 Md€, DILICO de 2 Md€ à 740 M€ (dont 140 M€ pour les départements), minoration de TVA de 0,7 Md€ retirée.</dd>
-            <dt>À savoir</dt><dd>Engagé le 8 décembre (PLFSS, première partie), puis le 11 décembre (PLFSS, recettes, et PLF, partie recettes). Motions de censure rejetées le 11 décembre (172 et 125 voix pour, 288 requises) ; les suivantes sont examinées le 14 décembre. Le texte du PLF repart de la version du Sénat, mais le Gouvernement y rétablit la baisse du FCTVA, rend la CPEB restituable en 2028 et rétablit la hausse de la CNRACL.</dd>
-            <dt>Dans l’outil</dt><dd>Valeur centrale : le texte engagé le 11 décembre (amendements retenus) ; borne favorable : version « Sénat (1re lecture) ». <button class="linkbtn" type="button" data-scen="a49">Afficher la lecture « 49.3 »</button></dd></dl></article>
+            <dt>À savoir</dt><dd>Engagé le 8 décembre (PLFSS, première partie), puis le 11 décembre (PLFSS, recettes, et PLF, partie recettes) et le 14 décembre (parties dépenses du PLF et du PLFSS). Motions de censure rejetées le 11 décembre (172 et 125 voix pour, 288 requises) et le 14 décembre (partie recettes du PLF : 166 et 125 voix) ; les dernières, sur les dépenses, sont examinées le 16 décembre. Le texte du PLF repart de la version du Sénat, mais le Gouvernement y rétablit la baisse du FCTVA, la CPEB à son niveau initial (restituée en 2028), l’étalement du DILICO et la hausse de la CNRACL ; le fonds de sauvegarde n’est pas abondé.</dd>
+            <dt>Dans l’outil</dt><dd>Valeur centrale : les textes engagés les 11 et 14 décembre (amendements retenus) ; borne favorable : version « Sénat (1re lecture) ». <button class="linkbtn" type="button" data-scen="a49">Afficher la lecture « 49.3 »</button></dd></dl></article>
           <article class="voie rare"><h3>Ordonnance (articles 47 et 47-1)<span class="vt">Jamais utilisée</span></h3><dl>
             <dt>Base</dt><dd>Si le Parlement ne s’est pas prononcé dans les 70 jours (PLF) ou 50 jours (PLFSS), les dispositions du projet « peuvent » être mises en vigueur ou en œuvre par ordonnance : c’est une faculté. Les délais sont suspendus quand le Parlement ne siège pas.</dd>
             <dt>Quel texte ?</dt><dd>Selon l’avis dominant, la copie initiale du Gouvernement (1er octobre), sans amendement. Ni loi d’habilitation ni ratification, à la différence de l’article 38.</dd>
@@ -1139,6 +1178,12 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
       <div class="note-page" id="noteBody"></div>
     </section>
 
+    <!-- Communiqué de presse -->
+    <section class="page" id="p-presse" aria-labelledby="h-presse" hidden>
+      <div class="bhead noprint"><div><h1 id="h-presse">Communiqué de presse</h1><p class="lede">Projet de communiqué sur l’effet du PLF et du PLFSS 2027 pour votre collectivité, chiffré dans la version du texte affichée, avec des équivalences concrètes tirées de vos comptes publics. Citation et demandes à rédiger ; à faire valider par le cabinet, la communication et la direction des finances avant toute diffusion.</p></div><div class="noteact"><button class="btn" type="button" id="copyPresse">Copier le texte</button><button class="btn pri" type="button" id="printPresse">Imprimer le communiqué</button></div></div>
+      <div class="cp" id="presseBody"></div>
+    </section>
+
     <!-- Profil -->
     <section class="page" id="p-profil" aria-labelledby="h-profil" hidden>
       <h1 id="h-profil">Profil financier</h1>
@@ -1203,7 +1248,7 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
     <section class="page" id="p-sources" aria-labelledby="h-src" hidden>
       <h1 id="h-src">À surveiller et sources</h1>
       <ul class="watch">
-        <li id="watchCal"><b>Calendrier.</b> PLFSS : adopté au Sénat le 18 novembre, puis 49.3 à l’Assemblée en nouvelle lecture les 8 et 11 décembre (motions de censure rejetées le 11) ; PLF : adopté au Sénat le 9 décembre (188 voix contre 123), échec de la commission mixte paritaire le même soir, 49.3 sur la partie recettes le 11 décembre (motions de censure examinées le 14) ; lecture définitive visée les 18 ou 19 décembre. Le détail figure dans « Scénarios ».</li>
+        <li id="watchCal"><b>Calendrier.</b> PLFSS : adopté au Sénat le 18 novembre, puis 49.3 à l’Assemblée en nouvelle lecture les 8, 11 et 14 décembre (motions de censure rejetées les 11 et 14) ; PLF : adopté au Sénat le 9 décembre (188 voix contre 123), échec de la commission mixte paritaire le même soir, 49.3 sur la partie recettes le 11 décembre (adoptée le 14 après le rejet des motions de censure), puis sur la partie dépenses le 14 décembre (motions de censure le 16) ; lecture définitive visée le 18 décembre. Le détail figure dans « Scénarios ».</li>
         <li><b>Ce que le Sénat a voté.</b> CPEB ramenée à 1,5 Md€ (50 départements exonérés, taux plafonné à 1 %), baisse du FCTVA supprimée, écrêtement de TVA limité à 2027, étalement du DILICO rejeté, aide exceptionnelle de 100 M€ supprimée. Les votes de l’Assemblée (CPEB supprimée, fonds de sauvegarde à 600 M€, compensation du RSA) restent sans effet : la version « Assemblée » de l’outil mesure ce scénario, pas un texte.</li>
         <li><b>Fonds de sauvegarde 2027.</b> Le Sénat l’alimente avec la CPEB des départements contributeurs, dans la limite de 300 M€ (600 M€ en 2026). Critères de répartition 2027 non publiés : l’outil applique la clé 2026, à titre indicatif.</li>
         <li><b>Sécurité civile.</b> 150 M€ pour une contractualisation avec les SDIS.</li>
@@ -1601,9 +1646,9 @@ var SCEN={
  depose:{label:'Textes déposés',desc:'Copie initiale du Gouvernement (PLF n° 3210 et PLFSS, déposés le 1er octobre 2026), sans amendement. C’est le texte de référence : le PLFSS, rejeté le 23 octobre, et la première partie du PLF, rejetée le 4 novembre par 458 voix contre aucune, partent au Sénat dans cette version.',off:['rsacomp','jm']},
  bp:{label:'Périmètre BP',desc:'Les six mesures chiffrées par BP Avocats sur le texte déposé : CPEB, écrêtement de TVA, FCTVA, DILICO, DTCE et CNRACL. Sont écartés l’APA net, la CSG, le pacte des solidarités, l’aide de l’article 86, le fonds de sauvegarde et les ajouts de l’Assemblée. Sert à comparer l’outil à BP Avocats à périmètre identique.',off:['fctvaf','sauv','urgence','pacte','csg','csgc','apa','apac','rsacomp','jm']},
  an:{label:'Assemblée (sans effet)',desc:'Amendements adoptés en séance à l’Assemblée du 19 au 28 octobre 2026 : CPEB supprimée, baisse du FCTVA rejetée, départements exonérés de l’écrêtement de TVA, fonds de sauvegarde maintenu à 600 M€ (aide de l’article 86 supprimée), article 13 du PLFSS sur la CSG supprimé le 23 octobre (neutre en 2027 : la minoration des concours CNSA en contrepartie disparaît aussi), compensation du RSA et fonds pour les jeunes majeurs ajoutés. Sans effet juridique : l’Assemblée a rejeté la première partie du PLF le 4 novembre et le Sénat repart de la copie du Gouvernement. À lire comme le signal que le Sénat ou la commission mixte paritaire pourraient reprendre, pas comme un texte. Ne chiffre pas l’indexation de la DGF votée le 19 octobre (montant par département non publié). Recoupé avec l’AMF, la Banque des Territoires, Maire-info et LCP ; le fonds pour les jeunes majeurs n’a pas été recoupé, et l’annulation de la minoration de DTCE, signalée par une seule source, n’est pas retenue.',off:['cpeb','fctva','fctvaf','tva','sauv','urgence','csg','csgc']},
- sen:{label:'Sénat (1re lecture)',desc:'Version adoptée par le Sénat le 9 décembre (188 voix contre 123), après l’échec de la commission mixte paritaire le même soir. CPEB (article 37) : les départements sont classés selon l’indice de fragilité sociale ; taux de 1 % pour le premier décile (les moins fragiles), dégressif jusqu’au 5e décile, nul du 6e au 10e : environ la moitié des départements contribue, pour environ 260 M€ au total, versés au fonds de sauvegarde dans la limite de 300 M€. Baisse du FCTVA supprimée ; écrêtement de la TVA limité à 2027 ; étalement du DILICO rejeté ; aide exceptionnelle de 100 M€ (article 86) supprimée ; rabot des variables d’ajustement inchangé. PLFSS adopté le 18 novembre : cotisation CNRACL limitée à 40 % en 2027 ; fraction de CSG portée de 300 à 400 M€ (dont 100 M€ pour la PCH), sans minoration des concours de la CNSA. Calcul de l’outil : taux du Sénat moyen par décile ; fonds de sauvegarde ramené de 600 M€ (2026) à environ 260 M€ et réparti comme en 2026, à titre indicatif. Le texte engagé par 49.3 le 11 décembre en reprend une partie, mais rétablit la baisse du FCTVA, la CPEB (restituable en 2028) et la hausse de la CNRACL.',off:['fctva','fctvaf','csgc','rsacomp','jm','dilico','urgence'],short:{cpeb:'Taux de 1 % à 0 % selon la fragilité ; nul pour la moitié des départements (Sénat)',tva:'Limitée à 2027 (Sénat)',fctva:'Supprimée (Sénat, 28/11)',fctvaf:'Supprimée (Sénat, 28/11)',dilico:'Étalement rejeté (Sénat, 2/12)',urgence:'Aide supprimée (Sénat)',dtce:'Inchangé : hausse à 395 M€ non adoptée',sauv:'Fonds alimenté par la CPEB des départements (≈ 260 M€), estimation',csg:'Portée à 400 M€ (Sénat, 18/11)',csgc:'Supprimée (Sénat, 18/11)',cnracl:'Limitée à 40 % en 2027 (Sénat, PLFSS)'},mult:{cpeb:function(c){return SENDEP[c]!=null?SENDEP[c]:0;},sauv:1-262/600,cnracl:2.35/3,csg:4/3}},
+ sen:{label:'Sénat (1re lecture)',desc:'Version adoptée par le Sénat le 9 décembre (188 voix contre 123), après l’échec de la commission mixte paritaire le même soir. CPEB (article 37) : les départements sont classés selon l’indice de fragilité sociale ; taux de 1 % pour le premier décile (les moins fragiles), dégressif jusqu’au 5e décile, nul du 6e au 10e : environ la moitié des départements contribue, pour environ 260 M€ au total, versés au fonds de sauvegarde dans la limite de 300 M€. Baisse du FCTVA supprimée ; écrêtement de la TVA limité à 2027 ; étalement du DILICO rejeté ; aide exceptionnelle de 100 M€ (article 86) supprimée ; rabot des variables d’ajustement inchangé. PLFSS adopté le 18 novembre : cotisation CNRACL limitée à 40 % en 2027 ; fraction de CSG portée de 300 à 400 M€ (dont 100 M€ pour la PCH), sans minoration des concours de la CNSA. Calcul de l’outil : taux du Sénat moyen par décile ; fonds de sauvegarde ramené de 600 M€ (2026) à environ 260 M€ et réparti comme en 2026, à titre indicatif. Les textes engagés par 49.3 les 11 et 14 décembre en reprennent une partie, mais rétablissent la baisse du FCTVA, la CPEB à son niveau initial (restituée en 2028) et la hausse de la CNRACL.',off:['fctva','fctvaf','csgc','rsacomp','jm','dilico','urgence'],short:{cpeb:'Taux de 1 % à 0 % selon la fragilité ; nul pour la moitié des départements (Sénat)',tva:'Limitée à 2027 (Sénat)',fctva:'Supprimée (Sénat, 28/11)',fctvaf:'Supprimée (Sénat, 28/11)',dilico:'Étalement rejeté (Sénat, 2/12)',urgence:'Aide supprimée (Sénat)',dtce:'Inchangé : hausse à 395 M€ non adoptée',sauv:'Fonds alimenté par la CPEB des départements (≈ 260 M€), estimation',csg:'Portée à 400 M€ (Sénat, 18/11)',csgc:'Supprimée (Sénat, 18/11)',cnracl:'Limitée à 40 % en 2027 (Sénat, PLFSS)'},mult:{cpeb:function(c){return SENDEP[c]!=null?SENDEP[c]:0;},sauv:1-262/600,cnracl:2.35/3,csg:4/3}},
  ord:{label:'Ordonnance (art. 47)',desc:'Lecture « ordonnance » : faute de décision du Parlement dans les 70 jours (PLF) ou 50 jours (PLFSS), le Gouvernement mettrait en vigueur son texte par ordonnance (articles 47 et 47-1 de la Constitution). Selon l’avis dominant, ce serait la copie initiale, sans amendement : d’où des chiffres identiques à « Textes déposés ». Voie jamais utilisée depuis 1958 et contestée après les rejets de l’Assemblée (23 octobre et 4 novembre) : ce qui change n’est pas le montant, c’est le niveau d’incertitude juridique. Délais : possible pour le PLFSS depuis le 27 novembre (délai de 50 jours expiré), pour le PLF après le 17 décembre à minuit (70 jours). Une ordonnance reprendrait la copie initiale, sans les mesures négociées depuis. Le Conseil des ministres ayant autorisé le 49.3 le 2 décembre, cette voie est devenue improbable depuis l’engagement du 49.3 ; le Premier ministre l’a écartée le 9 décembre.',off:['rsacomp','jm']},
- a49:{label:'49.3',desc:'Lecture « 49.3 » : texte engagé le 11 décembre sur la partie recettes du PLF et du PLFSS, d’après la liste officielle des amendements retenus par le Gouvernement. PLF : la baisse du FCTVA est rétablie (amendement 1815), le taux de 16,404 % restant acquis pour la transition écologique, la voirie, une partie des dépenses des SDIS et des bâtiments scolaires (environ 70 M€ de moins que la copie initiale sur 2,1 Md€) ; la CPEB est retirée de la première partie pour être réintroduite en seconde partie avec une restitution en 2028 (amendement 1784) : barème encore inconnu, l’outil retient celui de la copie initiale ; l’écrêtement de la TVA reste celui du Sénat (2027 seulement) ; fraction de TSCA pour les SDIS majorée d’environ 100 M€ (amendement 1346, non comptée). PLFSS : plafonnement de la CNRACL à 40 % supprimé (amendement 1119), hausse de 3 points rétablie ; fraction de CSG portée à 500 M€ (amendement 1340), les concours de la CNSA étant calculés après déduction de ce montant (effet net nul en 2027, à confirmer). Seconde partie (DILICO, aides, fonds de sauvegarde) : pas encore engagée, l’outil garde la copie initiale. Borne favorable : la version du Sénat.',off:['rsacomp','jm'],short:{cpeb:'Maintenue, restituable en 2028 (49.3 du 11/12)',fctva:'Rétablie, 16,404 % gardé pour collèges, SDIS, voirie, vert',fctvaf:'Rétablie (49.3 du 11/12)',tva:'Limitée à 2027 (texte du Sénat gardé)',csg:'Portée à 500 M€ (49.3 PLFSS)',csgc:'Concours CNSA minorés d’autant (à confirmer)',cnracl:'Hausse de 3 points rétablie (49.3 PLFSS)',dilico:'Seconde partie à venir',urgence:'Seconde partie à venir',sauv:'Seconde partie à venir'},mult:{fctva:1-71/2100,fctvaf:1-71/2100,csg:5/3,csgc:5/3}},
+ a49:{label:'49.3',desc:'Lecture « 49.3 » : textes engagés par le Gouvernement les 11 et 14 décembre, d’après les amendements qu’il a retenus. Partie recettes du PLF et deuxième partie du PLFSS considérées comme adoptées le 14 décembre (motions de censure rejetées : 125 et 166 voix sur le PLF, 130 et 172 sur le PLFSS, 288 requises) ; parties dépenses engagées le 14 décembre, motions de censure examinées le 16. PLF : la baisse du FCTVA est rétablie (amendement 1815) ; le taux de 16,404 % reste acquis pour la transition écologique, la voirie, la rénovation des écoles, collèges et lycées et une partie des dépenses des SDIS ; FCTVA 2027 de 5,9 Md€, 2 Md€ de moins que dans le texte du Sénat ; la CPEB revient à son niveau initial (2,4 Md€, 60 % des départements, seuil de 10 000 €), prélevée en 2027 et restituée à 90 % en 2028 (10 % pour la péréquation) : l’outil garde le barème de la copie initiale ; le fonds de sauvegarde n’est pas abondé (le Sénat voulait 300 M€ issus de la CPEB) : le Gouvernement retient des aides exceptionnelles, critères non précisés, non comptées ; l’étalement du DILICO sur cinq ans est rétabli ; l’écrêtement de la TVA reste celui du Sénat (2027 seulement) ; fraction de TSCA pour les SDIS majorée d’environ 100 M€ (amendement 1346, non comptée). PLFSS : plafonnement de la CNRACL à 40 % supprimé (amendement 1119), hausse de 3 points rétablie ; fraction de CSG portée à 500 M€ (amendement 1340), les concours de la CNSA étant calculés après déduction de ce montant (effet net nul en 2027, à confirmer). Effort total des collectivités : environ 5,4 Md€, proche de la copie initiale. Borne favorable : la version du Sénat.',off:['rsacomp','jm'],short:{cpeb:'Niveau initial, restituée en 2028 (49.3 du 14/12)',fctva:'Rétablie ; taux plein gardé pour rénovation des collèges, SDIS, voirie, vert',fctvaf:'Rétablie (49.3)',tva:'Limitée à 2027 (texte du Sénat gardé)',csg:'Portée à 500 M€ (49.3 PLFSS)',csgc:'Concours CNSA minorés d’autant (à confirmer)',cnracl:'Hausse de 3 points rétablie (49.3 PLFSS)',dilico:'Étalement sur 5 ans rétabli (49.3 du 14/12)',urgence:'Aides exceptionnelles, critères non précisés : non comptées',sauv:'Fonds non abondé (49.3 du 14/12)'},mult:{fctva:1-71/2100,fctvaf:1-71/2100,csg:5/3,csgc:5/3}},
  perso:{label:'Mes choix',desc:'Votre sélection de mesures, à partir des interrupteurs du tableau.',off:null}
 };
 /* Population de la France entière (INSEE, estimation au 1er janvier 2025), pour les clés démographiques nationales */
@@ -1840,7 +1885,7 @@ function rangeOf(){
  /* plusieurs lectures d'une même mesure (par exemple l'écrêtement de TVA) ne se cumulent pas : on garde la plus marquée */
  L.forEach(function(x){var b=x.delta<0?neg:pos,k=x.grp||x.id;if(!b[k]||Math.abs(x.delta)>Math.abs(b[k].delta))b[k]=x;});
  Object.keys(neg).forEach(function(k){lo+=neg[k].delta;loF+=neg[k].dF;});Object.keys(pos).forEach(function(k){hi+=pos[k].delta;hiF+=pos[k].dF;});
- if(state.scen==='a49'){var ta=totals('sen');if(ta.T>hi)hi=ta.T;if(ta.F>hiF)hiF=ta.F;}   /* 49.3 : valeur centrale = texte engagé le 11 décembre ; borne favorable = version du Sénat */
+ if(state.scen==='a49'){var ta=totals('sen');if(ta.T>hi)hi=ta.T;if(ta.F>hiF)hiF=ta.F;}   /* 49.3 : valeur centrale = textes engagés les 11 et 14 décembre ; borne favorable = version du Sénat */
  return {t:t,lo:lo,hi:hi,loF:loF,hiF:hiF};
 }
 /* Trajectoire jusqu'en 2027 : évolution spontanée (effet ciseaux) puis effet des mesures */
@@ -2097,7 +2142,7 @@ function renderSauv(t){
 function renderLead(t){
  var D=cur.D,F=t.F,I=t.I,T=t.T,pop=state.r.pop||D.pop,rg=rangeOf(),miss=sauvMissing();
  byId('depLine').innerHTML='<b>'+D.nom+'</b>, '+F0.format(D.pop)+' habitants, '+decLabel(D.dec)+' d’indice de fragilité sociale. '+SCEN[state.scen].label+'.'+(SPECIAL[cur.code]?'<span class="special">'+SPECIAL[cur.code]+'</span>':'');
- var who=state.scen==='depose'?'Les textes déposés':(state.scen==='ord'?'Par ordonnance (texte initial du Gouvernement), les textes':(state.scen==='a49'?'Avec le texte engagé par 49.3 le 11 décembre, les textes':(state.scen==='bp'?'Au périmètre de BP Avocats, les textes déposés':(state.scen==='an'?'Avec les votes de l’Assemblée (sans effet juridique), les textes':(state.scen==='sen'?'Avec la version du Sénat (1re lecture), les textes':'Avec vos choix, les textes')))));
+ var who=state.scen==='depose'?'Les textes déposés':(state.scen==='ord'?'Par ordonnance (texte initial du Gouvernement), les textes':(state.scen==='a49'?'Avec les textes engagés par 49.3 les 11 et 14 décembre, les textes':(state.scen==='bp'?'Au périmètre de BP Avocats, les textes déposés':(state.scen==='an'?'Avec les votes de l’Assemblée (sans effet juridique), les textes':(state.scen==='sen'?'Avec la version du Sénat (1re lecture), les textes':'Avec vos choix, les textes')))));
  var hl=byId('headline');
  if(Math.abs(F)<0.05)hl.textContent=who+' laisseraient l’épargne brute 2027 presque inchangée.';
  else{hl.innerHTML=esc(who+(F<0?' réduiraient':' augmenteraient')+' l’épargne brute 2027 d’environ ')+'<span class="num" id="hlNum"></span>\u00a0M€.';tweenNum(byId('hlNum'),Math.abs(F),function(v){return F1.format(v);},520);}
@@ -2481,7 +2526,7 @@ function renderNote(){
  if(!byId('noteBody'))return;
  var D=cur.D,t=totals(),rg=rangeOf(),tj=trajectory(t.F),P=prospective(),r=state.r,s=solidity(),today=new Date();
  var dateS=today.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
- var h='<div class="nh"><h1>Effet du PLF et du PLFSS 2027 sur le budget du département : '+D.nom+'</h1><p>Note établie le '+dateS+' avec le simulateur départemental. Version du texte : '+SCEN[state.scen].label+' (état des textes vérifié le '+dFrA(ETAT.date)+' : PLFSS : adopté au Sénat le 18 novembre, puis 49.3 à l’Assemblée en nouvelle lecture les 8 et 11 décembre (motions de censure rejetées le 11) ; PLF : adopté au Sénat le 9 décembre (188 voix contre 123), échec de la commission mixte paritaire le même soir, 49.3 sur la partie recettes le 11 décembre (motions de censure examinées le 14) ; lecture définitive visée les 18 ou 19 décembre). '+({an:'Cette version n’a plus d’effet juridique : elle montre ce que le Sénat ou la commission mixte paritaire pourraient reprendre. ',ord:'Cette lecture suppose une ordonnance de l’article 47, voie jamais utilisée et contestée : les chiffres sont ceux de la copie du Gouvernement. ',a49:'Lecture 49.3 : texte engagé le 11 décembre (FCTVA rétabli, CPEB restituable en 2028, CNRACL à 3 points) ; borne favorable sur la version du Sénat. '}[state.scen]||'')+'Montants en millions d’euros, arrondis à 0,1.</p></div>';
+ var h='<div class="nh"><h1>Effet du PLF et du PLFSS 2027 sur le budget du département : '+D.nom+'</h1><p>Note établie le '+dateS+' avec le simulateur départemental. Version du texte : '+SCEN[state.scen].label+' (état des textes vérifié le '+dFrA(ETAT.date)+' : PLFSS : adopté au Sénat le 18 novembre, puis 49.3 à l’Assemblée en nouvelle lecture les 8, 11 et 14 décembre (motions de censure rejetées les 11 et 14) ; PLF : adopté au Sénat le 9 décembre (188 voix contre 123), échec de la commission mixte paritaire le même soir, 49.3 sur la partie recettes le 11 décembre (adoptée le 14 après le rejet des motions de censure), puis sur la partie dépenses le 14 décembre (motions de censure le 16) ; lecture définitive visée le 18 décembre). '+({an:'Cette version n’a plus d’effet juridique : elle montre ce que le Sénat ou la commission mixte paritaire pourraient reprendre. ',ord:'Cette lecture suppose une ordonnance de l’article 47, voie jamais utilisée et contestée : les chiffres sont ceux de la copie du Gouvernement. ',a49:'Lecture 49.3 : textes engagés les 11 et 14 décembre (FCTVA rétabli, CPEB au niveau initial restituée en 2028, fonds de sauvegarde non abondé, CNRACL à 3 points) ; borne favorable sur la version du Sénat. '}[state.scen]||'')+'Montants en millions d’euros, arrondis à 0,1.</p></div>';
  var Lc=lecture(),popN=r.pop||D.pop;
  h+='<div class="retenir"><b>À retenir</b><ul><li>Effet estimé sur 2027 : <b>'+m(t.T,1)+'\u00a0M€</b> ('+m(t.T*1e6/popN,1)+'\u00a0€ par habitant), fourchette de '+m(rg.lo,1)+' à '+m(rg.hi,1)+'\u00a0M€, dont '+m(t.F,1)+'\u00a0M€ sur l’épargne brute.</li><li>Rien n’est voté. '+esc(prochaineTxt())+' Mode d’adoption inconnu : accord en commission mixte paritaire, 49.3, loi spéciale ou ordonnance (jamais utilisée).</li><li>Lecture prudente : la copie du Gouvernement ('+m(Lc.g.t.T,1)+'\u00a0M€). Les votes de l’Assemblée ('+m(Lc.a.t.T,1)+'\u00a0M€) n’ont plus d’effet juridique.</li></ul></div>';
  h+='<h2>Le résultat</h2><div class="big '+cls(t.T)+'">'+m(t.T,1)+'\u00a0M€</div><p style="margin:0;font-size:14px">Effet total 2027, dans une fourchette de '+m(rg.lo,1)+' à '+m(rg.hi,1)+'\u00a0M€. Dont '+m(t.F,1)+'\u00a0M€ sur la section de fonctionnement et '+m(t.I,1)+'\u00a0M€ sur le FCTVA d’investissement.'+' Solidité du chiffrage : '+F0.format(s.solide)+' % du résultat repose sur des données saisies, établies ou étayées.</p>'+(sauvMissing()?'<p class="hors" style="display:block;margin:10px 0 0;padding:8px 10px">ATTENTION : ce résultat ne comprend pas le fonds de sauvegarde 2026, non renseigné. Si le département en a bénéficié, la perte réelle est plus lourde.</p>':'');
@@ -2556,11 +2601,11 @@ function renderAll(o){try{renderTrace();renderChips();}catch(_e){}
  var ss=byId('scenSel');if(ss)ss.value=state.scen;
  renderEtat();renderCal();renderVoie();
  byId('depBtnName').textContent=cur.chosen?depCode(cur.D)+' — '+cur.D.nom:'Choisir';
- renderConjSeg();var t=totals();renderLead(t);renderSauv(t);var s=renderSolid();renderSummary(t,s);renderTraj(t);renderDecomp();renderProsp();renderConjPanel();renderNote();
+ renderConjSeg();var t=totals();renderLead(t);renderSauv(t);var s=renderSolid();renderSummary(t,s);renderTraj(t);renderDecomp();renderProsp();renderConjPanel();renderNote();try{renderPresse();}catch(_e){if(window.console)console.error(_e);}
  renderPg();
  renderBridge(!!o.anim,!!o.build&&page==='resultat');renderLedger();refreshInspector();renderData(o.changed);renderSens();renderCmp();renderBpRec();renderMeth();
  if(page==='france'||o.map)renderMap();
- qa('.nav [data-page]').forEach(function(b){var need=['resultat','donnees','scenarios','prospective','perspective','note','profil'].indexOf(b.dataset.page)>=0;b.setAttribute('aria-disabled',String(need&&!cur.chosen));});
+ qa('.nav [data-page]').forEach(function(b){var need=['resultat','donnees','scenarios','prospective','perspective','note','presse','profil'].indexOf(b.dataset.page)>=0;b.setAttribute('aria-disabled',String(need&&!cur.chosen));});
  qa('.nav [data-page="france"]').forEach(function(b){b.classList.toggle('done',cur.chosen);});
  byId('sum').hidden=!cur.chosen;byId('mobsum').style.visibility=cur.chosen?'visible':'hidden';
  byId('foot').innerHTML='État des textes vérifié le '+dFrA(ETAT.date)+'. Montants arrondis à 0,1 M€. Données : BP Avocats (Licence Ouverte 2.0), OFGL et IGN, extraites le '+META.genere.split('-').reverse().join('/')+'. Estimations sur des textes en navette : elles ne valent pas notification. Aucune donnée saisie ne quitte votre navigateur. Outil gratuit, sans collecte de données.'+(AUTEUR?' Auteur : '+esc(AUTEUR)+'.':'');
@@ -2571,10 +2616,164 @@ function toggleInc(id,val){if(state.scen!=='perso'){var c=state.scen;cur.MEAS.fo
 function applyPreset(mid,k,v){setVal(mid,k,v);syncInputs();renderAll({anim:true,changed:{mid:mid,k:k}});}
 
 /* ===== Pages ===== */
-var PAGES=['france','resultat','donnees','scenarios','prospective','perspective','note','profil','methode','sources'];
+/* ===== Communiqué de presse et impacts concrets (kit des départements) =====
+   Chiffres repris du simulateur (version du texte affichée, données saisies comprises) et des données publiques
+   du département : comptes OFGL 2015-2025 (budget principal), Cnaf (foyers et allocations RSA). Aucun montant
+   n'est inventé : une équivalence dont la donnée manque n'est pas affichée. Citation et demandes : à rédiger. */
+var PREP_DEP={'01':'de l’','02':'de l’','03':'de l’','04':'des','05':'des','06':'des','07':'de l’','08':'des','09':'de l’','10':'de l’','11':'de l’','12':'de l’','13':'des','14':'du','15':'du','16':'de la','17':'de la','18':'du','19':'de la','21':'de la','22':'des','23':'de la','24':'de la','25':'du','26':'de la','27':'de l’','28':'de l’','29':'du','30':'du','31':'de la','32':'du','33':'de la','34':'de l’','35':'d’','36':'de l’','37':'d’','38':'de l’','39':'du','40':'des','41':'du','42':'de la','43':'de la','44':'de la','45':'du','46':'du','47':'du','48':'de la','49':'du','50':'de la','51':'de la','52':'de la','53':'de la','54':'de la','55':'de la','56':'du','57':'de la','58':'de la','59':'du','60':'de l’','61':'de l’','62':'du','63':'du','64':'des','65':'des','66':'des','69':'du','70':'de la','71':'de la','72':'de la','73':'de la','74':'de la','76':'de la','77':'de la','78':'des','79':'des','80':'de la','81':'du','82':'du','83':'du','84':'du','85':'de la','86':'de la','87':'de la','88':'des','89':'de l’','90':'du','91':'de l’','92':'des','93':'de la','94':'du','95':'du'};
+var ENT_SPEC={MET69:{n:'la Métropole de Lyon',c:'La Métropole de Lyon',de:'de la Métropole de Lyon',a:'à la Métropole de Lyon',org:'Métropole de Lyon',inst:'la Métropole'},
+ '67A':{n:'la Collectivité européenne d’Alsace',c:'La Collectivité européenne d’Alsace',de:'de la Collectivité européenne d’Alsace',a:'à la Collectivité européenne d’Alsace',org:'Collectivité européenne d’Alsace',inst:'la Collectivité'},
+ '75':{n:'la Ville de Paris',c:'La Ville de Paris',de:'de la Ville de Paris',a:'à la Ville de Paris',org:'Ville de Paris',inst:'la Ville'},
+ '20':{n:'la Collectivité de Corse',c:'La Collectivité de Corse',de:'de la Collectivité de Corse',a:'à la Collectivité de Corse',org:'Collectivité de Corse',inst:'la Collectivité'}};
+function entite(D){
+ if(ENT_SPEC[D.code])return ENT_SPEC[D.code];
+ var p=PREP_DEP[D.code]||'de ',nom=D.nom.replace(/'/g,'’'),dn='Département '+p+(/’$/.test(p)?'':' ')+nom;dn=dn.replace(/  +/g,' ');
+ return {n:'le '+dn,c:'Le '+dn,de:'du '+dn,a:'au '+dn,org:dn,inst:'le Département'};
+}
+function frNb(v,d){return nf(d===undefined?1:d).format(v);}
+function dureeTxt(mois){if(mois<1){var s=Math.round(mois*52/12);return s<=1?'une semaine':s+' semaines';}return frNb(mois,1).replace(/,0$/,'')+' mois';}
+function moisAnFr(s){var p=String(s).split('-');var M=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];return (p[1]?M[parseInt(p[1],10)-1]+' ':'')+p[0];}
+function presseData(){
+ var D=cur.D,c=D.c25||{},h=D.hist||{},rc=D.rsaCnaf||{},t=totals(),rg=rangeOf(),sc=state.scen;
+ function a(id){var ms=cur.MEAS.filter(function(x){return x.id===id;})[0];return ms&&included(id)?amount(ms):0;}
+ var L=[
+  {k:'sauv',l:'Fin du soutien exceptionnel de 2026 (fonds de sauvegarde)',v:a('sauv')},
+  {k:'tva',l:'Plafonnement de la TVA reversée',v:a('tva')},
+  {k:'fctva',l:'Moindre remboursement de la TVA sur les travaux (FCTVA)',v:a('fctva')+a('fctvaf')},
+  {k:'cnracl',l:'Hausse des cotisations retraite des agents (CNRACL, décret de 2025)',v:a('cnracl')},
+  {k:'cpeb',l:'Contribution à l’effort budgétaire (CPEB)',v:a('cpeb')},
+  {k:'autres',l:'Autres ponctions (DILICO, DTCE, pacte des solidarités)',v:a('dilico')+a('dtce')+a('pacte')},
+  {k:'apa',l:'Recentrage de l’APA à domicile (moindres dépenses, moins la part reprise par l’État)',v:a('apa')+a('apac')},
+  {k:'csg',l:'CSG affectée, moins la baisse des concours CNSA',v:a('csg')+a('csgc')},
+  {k:'urgence',l:'Aide exceptionnelle de l’article 86 (montant saisi)',v:a('urgence')},
+  {k:'rsacomp',l:'Compensation de la revalorisation du RSA',v:a('rsacomp')},
+  {k:'jm',l:'Fonds pour les jeunes majeurs',v:a('jm')}
+ ].filter(function(x){return Math.abs(x.v)>=0.05;}).sort(function(x,y){return x.v-y.v;});
+ var r12=rc.r12>0?rc.r12:(c.rsa||0),foy=rc.foyers>0?rc.foyers:(D.nbrsa26||0),parFoyer=foy>0?r12*1e6/foy:0;
+ var F=Math.max(0,-t.F),T=Math.max(0,-t.T),ep=state.r.ep>0?state.r.ep:(c.eb||0),epSaisie=Math.abs(ep-(c.eb||0))>0.05;
+ var voi=D.voirie!=null?D.voirie:null;
+ var cpebSen=withScen('sen',function(){return included('cpeb')?amount(cur.MAP.cpeb):0;});
+ return {E:entite(D),ep:ep,epSaisie:epSaisie,epLab:epSaisie?'épargne brute de référence saisie':'épargne brute réalisée en 2025',D:D,c:c,h:h,rc:rc,t:t,rg:rg,sc:sc,L:L,F:F,T:T,r12:r12,foy:foy,parFoyer:parFoyer,voi:voi,
+  apaBrut:a('apa'),cpebV:a('cpeb'),cpebSen:cpebSen,m26:state.p.sauv.m26,m1:state.p.sauv.m1,urg:a('urgence'),sauvVide:state.p.sauv.m26===0};
+}
+function presseTitre(x){
+ var v=x.T,n=Math.round(v);
+ if(x.t.T>-0.5)return 'PLF et PLFSS 2027 : un effet limité pour le budget '+x.E.de+' dans cette version';
+ if(n<1)return 'Budget de l’État 2027 : '+frNb(v,1)+' million d’euros en moins pour '+x.E.n;
+ return 'Budget de l’État 2027 : '+(v>=n?'plus de ':'près de ')+n+' millions d’euros en moins pour '+x.E.n;
+}
+function presseChapo(x){
+ if(x.t.T>-0.5)return 'Dans la version « '+SCEN[x.sc].label+' », l’effet net pour '+x.E.n+' est de '+m(x.t.T,1)+' M€.'+(x.sc==='an'?' Cette version n’a plus d’effet juridique : elle montre ce que le Parlement pourrait reprendre.':'');
+ var tot=frNb(x.T,1)+' M€';
+ var intro={
+  a49:'Avec le texte engagé par le Gouvernement (49.3 des 11 et 14 décembre) et la hausse des cotisations retraite décidée par décret, '+x.E.n+' perd '+tot+' en 2027.',
+  depose:'Le projet du Gouvernement retire '+tot+' au budget 2027 '+x.E.de+'.',
+  sen:'Même dans la version du Sénat, la plus favorable aux départements, '+x.E.n+' perd '+tot+' en 2027.',
+  ord:'Si le budget était adopté par ordonnance, sur la copie du Gouvernement, '+x.E.n+' perdrait '+tot+' en 2027.',
+  an:'Dans la version votée par les députés, désormais sans effet juridique, '+x.E.n+' perdrait '+tot+' en 2027.',
+  bp:'Au périmètre chiffré par BP Avocats, le texte déposé retire '+tot+' au budget 2027 '+x.E.de+'.'
+ }[x.sc]||('Dans la version « '+SCEN[x.sc].label+' », le budget 2027 '+x.E.de+' perd '+tot+'.');
+ intro=intro.charAt(0).toUpperCase()+intro.slice(1);
+ return intro+' Les allocations de solidarité sont des droits fixés par la loi : la perte se reporte sur tout le reste.';
+}
+function epargneSvg(x){
+ var yrs=[],vals=[];for(var y=2019;y<=2025;y++){var o=x.h[String(y)];var v=o&&o.eb!=null?o.eb:(y===2025?x.c.eb:null);if(v!=null){yrs.push(y);vals.push(v);}}
+ var nS=-1;if(x.epSaisie){yrs.push('Référence');vals.push(x.ep);nS=vals.length-1;}
+ if(!vals.length)return '';
+ var mx=Math.max.apply(null,vals.map(function(v){return Math.max(v,0);}).concat([1e-6]))*1.08;
+ var W=360,H=170,pl=6,pb=22,pt=18,bw=(W-pl*2)/vals.length,g='';
+ vals.forEach(function(v,i){var hh=(H-pb-pt)*Math.max(v,0)/mx,xx=pl+i*bw+bw*0.18,ww=bw*0.64,yy=H-pb-hh,ref=i===nS,last=i===(nS>=0?nS-1:vals.length-1);
+  g+='<path d="M'+xx+' '+(H-pb)+'V'+(yy+4)+'q0 -4 4 -4h'+(ww-8)+'q4 0 4 4V'+(H-pb)+'Z" fill="'+(ref?'var(--salmon)':(last?'var(--salmon-deep)':'var(--navy)'))+'"'+(ref?' fill-opacity="0.5" stroke="var(--salmon-deep)" stroke-dasharray="4 3" stroke-width="1.5"':'')+'><title>'+yrs[i]+' : '+frNb(v,1)+' M€</title></path>';
+  g+='<text x="'+(xx+ww/2)+'" y="'+(yy-5)+'" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">'+frNb(v,0)+'</text>';
+  g+='<text x="'+(xx+ww/2)+'" y="'+(H-6)+'" text-anchor="middle" font-size="'+(ref?10:11)+'" fill="var(--muted)">'+yrs[i]+'</text>';});
+ g+='<line x1="'+pl+'" x2="'+(W-pl)+'" y1="'+(H-pb)+'" y2="'+(H-pb)+'" stroke="var(--rule-2)" stroke-width="1"/>';
+ return '<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Épargne brute, en millions d’euros : '+yrs.map(function(y,i){return y+' '+frNb(vals[i],1);}).join(', ')+'">'+g+'</svg>';
+}
+/* Équivalences : la perte de fonctionnement (F) rapportée aux allocations, la perte totale (T) à l'investissement.
+   Chaque tuile n'apparaît que si sa donnée existe (> 0). */
+function presseTiles(x){
+ var c=x.c,h15=x.h['2015']||{},T=[];
+ if(x.F<0.05)return T;
+ if(x.r12>0){var mR=x.F/x.r12*12,fe=x.parFoyer>0?Math.round(x.F*1e6/x.parFoyer/10)*10:0;
+  T.push({tt:'Insertion – RSA',eq:dureeTxt(mR)+' d’allocations',p:(fe>0?'ou une année d’allocations pour environ <b>'+F0.format(fe)+' foyers</b>. ':'')+(x.foy>0?F0.format(x.foy)+' foyers allocataires ('+(x.rc.mois?moisAnFr(x.rc.mois):'2026')+(x.rc.foyGl!=null?', '+(x.rc.foyGl>=0?'+':'')+frNb(x.rc.foyGl,1)+' % en un an':'')+'), ':'')+frNb(x.r12,1)+' M€ versés sur 12 mois'+(x.rc.r12?' (Cnaf)':' (compte 2025)')+'.'});}
+ if(c.apa>0)T.push({tt:'Personnes âgées – APA',eq:dureeTxt(x.F/c.apa*12)+' d’APA',p:'Dépense 2025 : '+frNb(c.apa,1)+' M€'+(h15.apa>0?', en hausse de '+pct((c.apa/h15.apa-1)*100,0)+' depuis 2015':'')+'.'+(x.apaBrut>0.05?' Le PLFSS réduit aussi l’APA à domicile : ≈ '+frNb(x.apaBrut,1)+' M€ d’aide en moins (mesure non définitive).':'')});
+ if(c.pch>0)T.push({tt:'Handicap – PCH',eq:dureeTxt(x.F/c.pch*12)+' de PCH',p:'Dépense 2025 : '+frNb(c.pch,1)+' M€'+(h15.pch>0?', '+frNb(c.pch/h15.pch,1)+' fois le niveau de 2015 ('+frNb(h15.pch,1)+' M€)':'')+'.'});
+ if(c.sdis>0)T.push({tt:'Secours – SDIS',eq:dureeTxt(x.F/c.sdis*12)+' de contribution',p:'au service d’incendie et de secours : '+frNb(c.sdis,1)+' M€ en 2025.'});
+ if(c.perso>0)T.push({tt:'Agents',eq:pct(x.F/c.perso*100,1)+' des frais de personnel',p:'Frais de personnel 2025 : '+frNb(c.perso,1)+' M€, dont la hausse des cotisations retraite (CNRACL) comprise dans la perte.'});
+ if(c.equip>0&&x.T>=0.05){var vo=x.voi!=null?c.equip*x.voi/100:0;
+  T.push({tt:'Investissement',eq:pct(x.T/c.equip*100,0)+' de l’équipement annuel',p:'Dépenses d’équipement 2025 : '+frNb(c.equip,1)+' M€.'+(vo>=1?' Routes : la perte vaut '+pct(x.T/vo*100,0)+' de l’investissement routier (≈ '+frNb(vo,1)+' M€, '+frNb(x.voi,0)+' % de l’équipement en 2024-2025). La voirie garde le remboursement de TVA à taux plein ; l’effet passe par la capacité à investir.':'')});}
+ return T;
+}
+
+function alertesPresse(x){
+ var A=[];
+ if(sauvMissing())A.push('<b>Fonds de sauvegarde 2026 non saisi.</b> L’outil le compte pour 0 M€ : si le département en a bénéficié, la perte réelle est plus lourde.');
+ var miss=PRIO.filter(function(p){return p.mid!=='sauv'&&!isLocal(p.mid,p.k);});
+ if(miss.length)A.push('<b>'+miss.length+' autre'+(miss.length>1?'s':'')+' donnée'+(miss.length>1?'s':'')+' prioritaire'+(miss.length>1?'s':'')+' à renseigner :</b> '+miss.map(function(p){return /^[A-ZÉ][a-zéè]/.test(p.t)?p.t.charAt(0).toLowerCase()+p.t.slice(1):p.t;}).join(' ; ')+'.');
+ if(!A.length)return '';
+ return '<div class="rv noprint" style="margin:0 0 14px;border-color:var(--yellow-ink);background:var(--yellow-bg)"><b>À compléter pour un chiffrage fiable</b><ul>'+A.map(function(a){return '<li>'+a+'</li>';}).join('')+'</ul><p style="margin:6px 0 0"><button class="btn" type="button" data-page="donnees">Compléter mes données</button></p></div>';
+}
+function renderPresse(){
+ var el=byId('presseBody');if(!el)return;
+ if(!cur.chosen){el.innerHTML='<p>Choisissez d’abord votre département.</p>';return;}
+ var x=presseData(),c=x.c,h=x.h,rc=x.rc,E=x.E;
+ if(!(c.eb>0)&&!(x.ep>0)){el.innerHTML='<p>Les comptes 2025 '+esc(E.de)+' ne sont pas publiés dans les données de l’outil : le communiqué ne peut pas être chiffré. Renseignez l’épargne de référence dans « Vos données ».</p>';return;}
+ var today=new Date(),dateS=today.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}),h22=h['2022']||{};
+ var o=alertesPresse(x)+'<div class="cp-top"><span class="cp-draft">Projet – à valider avant diffusion</span><span class="cp-org">'+esc(E.org)+' · Communiqué de presse · '+dateS+'</span></div>';
+ o+='<div class="cp-kick">Projet de loi de finances et de financement de la Sécurité sociale 2027</div>';
+ o+='<h2 class="cp-t">'+esc(presseTitre(x))+'</h2>';
+ o+='<p class="chapo">'+esc(presseChapo(x))+'</p>';
+ o+='<div class="hero"><div class="n">'+m(x.t.T,1)+'<small> M€</small></div><p><b>Effet sur le budget 2027</b>, par rapport aux règles en vigueur et aux recettes de 2026 (version : '+esc(SCEN[x.sc].label)+'). '+(x.F>=0.05&&x.ep>0?'Dont <b>'+frNb(x.F,1)+' M€</b> sur le fonctionnement, soit <b>'+pct(x.F/x.ep*100,1)+'</b> de l’'+x.epLab+' ('+frNb(x.ep,1)+' M€). ':'')+(cur.D.pop>0?'Soit '+m(x.t.T*1e6/cur.D.pop,0)+' € par habitant. ':'')+'Fourchette : '+m(x.rg.lo,1)+' M€ (hypothèses défavorables cumulées) à '+m(x.rg.hi,1)+' M€ ('+(x.sc==='a49'?'version du Sénat':'hypothèses favorables')+').</p></div>';
+ o+='<div class="two"><div><h3>Ce que perd '+esc(E.inst)+' en 2027</h3><table class="pl"><tbody>'+x.L.map(function(r){return '<tr><td>'+r.l+'</td><td class="v '+cls(r.v)+'">'+m(r.v,1)+' M€</td></tr>';}).join('')+'<tr class="tot"><td>Total</td><td class="v '+cls(x.t.T)+'">'+m(x.t.T,1)+' M€</td></tr></tbody></table>'+(x.sauvVide&&included('sauv')?'<p class="ph" style="font-size:12px;margin-top:6px">Fonds de sauvegarde perçu en 2026 non saisi (compte 7358) : la perte est sous-estimée si le département en a bénéficié.</p>':'')+'</div>';
+ var ratio=h22.eb>0&&c.eb>0?h22.eb/c.eb:0;
+ o+='<div><h3>'+(ratio>=1.2?'Une épargne déjà divisée par '+frNb(ratio,1).replace(/,0$/,'')+' depuis 2022':'L’épargne brute depuis 2019')+'</h3>'+epargneSvg(x)+'<p style="font-size:12.5px;margin:4px 0 0;color:var(--ink-2)">Épargne brute (M€) : ce qui reste chaque année pour investir et rembourser la dette.'+(h22.eb!=null?' 2022 : '+frNb(h22.eb,1)+' M€ ;':'')+' 2025 : '+frNb(c.eb,1)+' M€ (réalisés, OFGL)'+(x.epSaisie?' ; référence saisie : '+frNb(x.ep,1)+' M€ (pointillés)':'')+'.</p></div></div>';
+ var tiles=presseTiles(x);
+ if(tiles.length){o+='<h3>Concrètement, la perte équivaut à…</h3><div class="tiles">'+tiles.map(function(t){return '<div class="tile"><div class="tt">'+t.tt+'</div><div class="eq">'+t.eq+'</div><p>'+t.p+'</p></div>';}).join('')+'</div>';
+  o+='<p style="font-size:12.5px;color:var(--ink-2);margin:8px 0 0">Ordres de grandeur, pas des coupes décidées : allocations, SDIS et personnel comparés aux '+frNb(x.F,1)+' M€ de fonctionnement ; investissement comparé aux '+frNb(x.T,1)+' M€ de perte totale. Comptes 2025 du budget principal (OFGL)'+(c.dette>0?' ; dette fin 2025 : '+frNb(c.dette,0)+' M€':'')+'.</p>';}
+ var exc=Math.max(0,x.m26-x.m1);
+ o+='<h3>Fonds d’urgence et CPEB : où en est '+esc(E.inst)+' ?</h3><div class="statrow">';
+ o+='<div class="stat"><b class="lab">Fonds d’urgence (fonds de sauvegarde)</b><span class="verdict mid">'+(x.m26>0?'Bénéficiaire en 2026':'Non saisi')+'</span><ul>'+
+  '<li><b>2026 :</b> '+(x.m26>0?frNb(x.m26,1)+' M€ saisis (compte 7358), dont '+frNb(exc,1)+' M€ d’abondement exceptionnel (enveloppe nationale de 600 M€).':'montant perçu à saisir dans « Vos données » (compte 7358) ; 58 départements bénéficiaires.')+'</li>'+
+  '<li><b>2027, Gouvernement :</b> aide de 100 M€ pour les départements « en difficulté » engagés dans un redressement ; critères par décret (art. 86).</li>'+
+  '<li><b>Sénat :</b> article supprimé ; fonds de sauvegarde alimenté par la CPEB des départements, 300 M€ au plus.</li>'+
+  '<li><b>49.3 du 14 décembre :</b> fonds non abondé, aides au cas par cas.</li>'+
+  '<li>'+(x.urg>0.05?'Aide saisie : '+frNb(x.urg,1)+' M€.':'Aucune aide comptée, par prudence.')+'</li></ul></div>';
+ var dec=cur.D.dec,dt=(META.decTaux||{})[String(dec)];
+ o+='<div class="stat"><b class="lab">CPEB (contribution progressive à l’effort budgétaire)</b><span class="verdict '+(x.cpebV<-0.05?'ko':'ok')+'">'+(x.cpebV<-0.05?'Due : '+frNb(-x.cpebV,1)+' M€':'Non contributeur dans cette version')+'</span><ul>'+
+  '<li><b>Gouvernement :</b> taux nul pour les départements les plus fragiles (déciles 7 à 10 de l’indice de fragilité sociale), jusqu’à 2 % pour les autres. '+(dec?cap1(E.n)+' est classé au '+decLabel(dec)+(dt!=null?' (taux moyen '+pct(dt,2)+')':'')+' selon BP Avocats.':'')+'</li>'+
+  '<li><b>Sénat :</b> '+(x.cpebSen<-0.05?frNb(-x.cpebSen,1)+' M€ (taux plafonné à 1 %).':'0 € (taux nul dès le 6e décile).')+'</li>'+
+  '<li><b>49.3 du 14 décembre :</b> niveau initial, restituée en 2028.</li>'+
+  '<li>L’indice de fragilité sociale 2026, qui fixe le rang, n’est pas publié.</li></ul></div></div>';
+ o+='<h3>Les messages</h3><ul class="pts">';
+ if(h22.eb>0&&c.eb>0)o+='<li><b>'+esc(cap1(E.inst))+' a déjà absorbé le choc :</b> une épargne brute passée de '+frNb(h22.eb,0)+' M€ en 2022 à '+frNb(c.eb,0)+' M€ en 2025.</li>';
+ o+='<li><b>Les solidarités ne se négocient pas :</b> RSA, APA et PCH sont des droits fixés par la loi, payés quoi qu’il arrive. Chaque euro retiré se reporte sur les collèges, les routes et l’investissement local.</li>';
+ o+='<li><b>Ce que demande '+esc(E.inst)+' :</b> <span class="ph">[demandes à rédiger par le cabinet]</span></li></ul>';
+ o+='<div class="quote"><span class="ph">[Citation de l’exécutif, à rédiger et à valider par le cabinet]</span></div>';
+ o+='<p style="font-size:12px;margin:4px 0 0"><b>Contact presse :</b> <span class="ph">[direction de la communication]</span></p>';
+ o+='<div class="src"><b>Sources et méthode.</b> Chiffrage : simulateur PLF/PLFSS 2027 des départements, version du texte « '+esc(SCEN[x.sc].label)+' », état des textes au '+dFrA(ETAT.date)+'. Montants par rapport au droit en vigueur, arrondis à 0,1 M€.'+
+  ' Comptes 2015-2025 du budget principal : OFGL.'+(rc.mois?' Foyers et allocations RSA : Cnaf, données '+moisAnFr(rc.mois)+'.':'')+
+  ' CPEB : évaluation préalable de l’article 37 du PLF ; BP Avocats (data.gouv.fr).'+
+  ' Article 86 du PLF ; Sénat, texte adopté le 9 décembre 2026 ; Assemblée nationale, amendements des 49.3 des 11 et 14 décembre 2026.</div>';
+ o+='<div class="rv noprint"><b>Avant diffusion (non imprimé)</b><ul>'+
+  '<li>Vérifier le résultat des motions de censure du 16 décembre (parties dépenses) et la lecture définitive visée le 18 décembre.</li>'+
+  '<li>Aides exceptionnelles retenues à la place du fonds de sauvegarde : montant et critères à confirmer avant de citer un chiffre.</li>'+
+  (x.sauvVide&&included('sauv')?'<li>Saisir le fonds de sauvegarde perçu en 2026 (compte 7358) : sans lui, la perte est sous-estimée.</li>':'')+
+  '<li>Faire valider les chiffres par la direction des finances : les comptes publics s’arrêtent en 2025 ; remplacer l’épargne de référence par le voté 2026 si besoin.</li>'+
+  '<li>Rédiger la citation et les demandes, remplacer les mentions surlignées. Ne pas y mettre de nom ou de coordonnées personnelles sans accord.</li></ul></div>';
+ el.innerHTML=o;
+}
+function cap1(s){s=String(s);return s.charAt(0).toUpperCase()+s.slice(1);}
+function copyPresse(){
+ var src=byId('presseBody');if(!src)return;var cl=src.cloneNode(true);Array.prototype.slice.call(cl.querySelectorAll('.noprint,svg')).forEach(function(n){n.remove();});
+ var tmp=document.createElement('div');tmp.style.position='fixed';tmp.style.left='-9999px';tmp.appendChild(cl);document.body.appendChild(tmp);var text=cl.innerText.replace(/\n{3,}/g,'\n\n').trim();document.body.removeChild(tmp);
+ function fb(){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);toast(ok?'Communiqué copié : collez-le dans votre traitement de texte.':'Le navigateur bloque la copie : utilisez l’impression.');}
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(function(){toast('Communiqué copié : collez-le dans votre traitement de texte.');},fb);else fb();
+}
+
+var PAGES=['france','resultat','donnees','scenarios','prospective','perspective','note','presse','profil','methode','sources'];
 function setPage(p,o){
  o=o||{};if(PAGES.indexOf(p)<0)p='france';
- if(['resultat','donnees','scenarios','prospective','perspective','note','profil'].indexOf(p)>=0&&!cur.chosen&&!o.force){openPicker();toast('Choisissez d’abord votre département.');return;}
+ if(['resultat','donnees','scenarios','prospective','perspective','note','presse','profil'].indexOf(p)>=0&&!cur.chosen&&!o.force){openPicker();toast('Choisissez d’abord votre département.');return;}
  var prev=page;page=p;
  PAGES.forEach(function(k){var el=byId('p-'+k);el.hidden=k!==p;if(k===p&&prev!==p&&!reduced){el.classList.remove('enter');void el.offsetWidth;el.classList.add('enter');}});
  qa('.nav [data-page]').forEach(function(b){if(b.dataset.page===p)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
@@ -2608,14 +2807,14 @@ var toastTimer=null;
 function toast(msg,act,fn){var el=byId('toast'),b=byId('toastAct');el.hidden=true;void el.offsetWidth;byId('toastMsg').textContent=msg;if(act){b.hidden=false;b.textContent=act;b.onclick=function(){el.hidden=true;fn();};}else{b.hidden=true;b.onclick=null;}el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(function(){el.hidden=true;},act?6500:3000);}
 
 /* ===== état des textes, calendrier et repères pour les directions générales ===== */
-var ETAT={date:'2026-12-12'};   /* date de dernière vérification des textes : à mettre à jour à chaque révision */
+var ETAT={date:'2026-12-15'};   /* date de dernière vérification des textes : à mettre à jour à chaque révision */
 var MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 function isoD(s){var a=s.split('-');return new Date(+a[0],+a[1]-1,+a[2]);}
 function jour0(d){return new Date(d.getFullYear(),d.getMonth(),d.getDate());}
 function ecartJours(iso){return Math.round((jour0(new Date())-isoD(iso))/864e5);}
 function dFr(iso){var d=isoD(iso);return (d.getDate()===1?'1er':d.getDate())+' '+MOIS[d.getMonth()];}
 function dFrA(iso){return dFr(iso)+' '+isoD(iso).getFullYear();}
-/* Calendrier parlementaire : Public Sénat (3/11/2026), NosParlementaires (5/11/2026), APVF (5/11/2026), mise à jour du 12/12/2026 (Sénat, Assemblée nationale, Maire-info, Public Sénat, AFP). k = étape de la navette. */
+/* Calendrier parlementaire : Public Sénat (3/11/2026), NosParlementaires (5/11/2026), APVF (5/11/2026), mise à jour du 12/12/2026 (Sénat, Assemblée nationale, Maire-info, Public Sénat, AFP), puis du 15/12/2026 (LCP, Public Sénat, Banque des Territoires, Maire-info, 14/12/2026). k = étape de la navette. */
 var CAL=[
  {k:1,a:'2026-10-01',lab:'1er octobre',c:'dépôt des textes',txt:'Dépôt du PLF et du PLFSS.'},
  {k:2,a:'2026-10-19',b:'2026-10-27',lab:'19 au 27 octobre',c:'amendements de l’Assemblée',txt:'Assemblée : amendements adoptés en séance (CPEB, FCTVA et TVA le 19 ; fonds de sauvegarde et compensation du RSA le 27). Sans effet depuis le rejet du 4 novembre.'},
@@ -2629,9 +2828,10 @@ var CAL=[
  {k:5,a:'2026-12-08',lab:'8 décembre',c:'49.3 sur le PLFSS',txt:'Le Gouvernement engage sa responsabilité sur la première partie du PLFSS en nouvelle lecture. Motions de censure rejetées le 11 décembre (172 et 125 voix pour, 288 requises).'},
  {k:4,a:'2026-12-09',lab:'9 décembre',c:'échec de la commission mixte paritaire sur le PLF',txt:'Le soir de l’adoption du PLF par le Sénat, la commission mixte paritaire échoue. Le texte repart à l’Assemblée en nouvelle lecture.'},
  {k:5,a:'2026-12-11',lab:'11 décembre',c:'49.3 sur les recettes du PLF et du PLFSS',txt:'Le Gouvernement engage sa responsabilité sur la partie recettes du PLFSS, puis sur la première partie du PLF. Amendements retenus : baisse du FCTVA rétablie (16,404 % gardé pour collèges, SDIS, voirie, vert), CPEB retirée de la première partie pour être réintroduite en seconde partie avec restitution en 2028 ; PLFSS : hausse de la CNRACL rétablie, CSG des départements portée à 500 M€.'},
- {k:5,a:'2026-12-14',lab:'14 décembre',c:'motions de censure',txt:'Examen des motions de censure sur les 49.3 du 11 décembre. Un 49.3 sur la seconde partie du PLF est attendu ensuite.'},
+ {k:5,a:'2026-12-14',lab:'14 décembre',c:'motions rejetées, 49.3 sur les dépenses',txt:'Quatre motions de censure rejetées (PLF : 125 et 166 voix ; PLFSS : 130 et 172 ; 288 requises) : la partie recettes du PLF et la deuxième partie du PLFSS sont considérées comme adoptées. Le Gouvernement engage aussitôt le 49.3 sur les parties dépenses. Amendements retenus pour les collectivités : CPEB à son niveau initial (2,4 Md€), restituée en 2028, seuil de 10 000 € ; fonds de sauvegarde non abondé, aides exceptionnelles à la place ; étalement du DILICO sur cinq ans rétabli ; taux de FCTVA de 16,404 % gardé pour la transition écologique, la voirie, la rénovation des écoles, collèges et lycées et une partie des dépenses des SDIS.'},
+ {k:5,a:'2026-12-16',lab:'16 décembre',c:'motions de censure sur les dépenses',txt:'Examen des motions de censure déposées sur les 49.3 du 14 décembre (parties dépenses du PLF et du PLFSS).'},
  {k:5,a:'2026-12-17',lab:'17 décembre à minuit',c:'fin du délai de 70 jours sur le PLF',txt:'Fin du délai de 70 jours de l’article 47 de la Constitution. Passé ce délai, le PLF « peut » être mis en vigueur par ordonnance : copie initiale, sans les mesures négociées depuis.'},
- {k:5,a:'2026-12-18',b:'2026-12-19',lab:'18 ou 19 décembre',approx:1,c:'lecture définitive',txt:'Nouvelle lecture au Sénat, puis lecture définitive à l’Assemblée (49.3 possible), avant la saisine du Conseil constitutionnel. Sans loi promulguée au 31 décembre, une loi spéciale prendrait le relais.'},
+ {k:5,a:'2026-12-18',lab:'18 décembre',approx:1,c:'lecture définitive',txt:'Nouvelle lecture au Sénat, puis lecture définitive à l’Assemblée (49.3 possible), visées le 18 décembre, avant la saisine du Conseil constitutionnel. Sans loi promulguée au 31 décembre, une loi spéciale prendrait le relais.'},
  {k:5,a:'2026-12-19',lab:'Avant le 19 décembre',c:'date limite de la loi spéciale',txt:'Date limite de dépôt d’un projet de loi spéciale, pour continuer à percevoir l’impôt au 1er janvier.'}
 ];
 function calEtat(){
@@ -2659,7 +2859,7 @@ function etatAge(){
 }
 function etatHtml(){
  var pr=prochaineTxt();
- return '<b>État des textes vérifié le '+dFrA(ETAT.date)+'.</b> PLFSS : adopté au Sénat le 18 novembre, puis 49.3 à l’Assemblée en nouvelle lecture les 8 et 11 décembre (motions de censure rejetées le 11) ; PLF : adopté au Sénat le 9 décembre (188 voix contre 123), échec de la commission mixte paritaire le même soir, 49.3 sur la partie recettes le 11 décembre (motions de censure examinées le 14) ; lecture définitive visée les 18 ou 19 décembre.'+(pr?' '+pr:'')+etatAge()+' <button class="linkbtn" type="button" data-page="scenarios">Calendrier détaillé</button>';
+ return '<b>État des textes vérifié le '+dFrA(ETAT.date)+'.</b> PLFSS : adopté au Sénat le 18 novembre, puis 49.3 à l’Assemblée en nouvelle lecture les 8, 11 et 14 décembre (motions de censure rejetées les 11 et 14) ; PLF : adopté au Sénat le 9 décembre (188 voix contre 123), échec de la commission mixte paritaire le même soir, 49.3 sur la partie recettes le 11 décembre (adoptée le 14 après le rejet des motions de censure), puis sur la partie dépenses le 14 décembre (motions de censure le 16) ; lecture définitive visée le 18 décembre.'+(pr?' '+pr:'')+etatAge()+' <button class="linkbtn" type="button" data-page="scenarios">Calendrier détaillé</button>';
 }
 function renderEtat(){
  [byId('etatFr'),byId('etatTextes')].forEach(function(el){if(!el)return;el.className='statebar'+(etatClasse()?' '+etatClasse():'');el.innerHTML=etatHtml();});
@@ -2705,7 +2905,7 @@ function vigilance(){
  if(!isLocal('__ref','ep'))L.push({n:'moy',t:'Épargne de référence : réalisé 2025 (OFGL). Remplacez-la par le voté 2026 pour une lecture budgétaire.'});
  if(!conjOK())L.push({n:'moy',t:'Comptes 2025 incomplets : la prospective repose sur des tendances simples.'});
  if(state.scen==='ord')L.push({n:'haute',t:'Lecture « Ordonnance » : voie jamais utilisée sous la Ve République et contestée juridiquement ; les chiffres sont ceux de la copie du Gouvernement.'});
- if(state.scen==='a49')L.push({n:'moy',t:'Lecture « 49.3 » : partie recettes du texte engagé le 11 décembre, d’après la liste officielle des amendements retenus. Le barème de la CPEB, réintroduite en seconde partie avec restitution en 2028, et la seconde partie (DILICO, aides, fonds de sauvegarde) ne sont pas encore connus : copie initiale par défaut. Borne favorable : la version du Sénat.'});
+ if(state.scen==='a49')L.push({n:'moy',t:'Lecture « 49.3 » : textes engagés les 11 et 14 décembre, d’après les amendements retenus par le Gouvernement. Restent à confirmer : le barème détaillé de la CPEB (copie initiale par défaut) et le montant des aides exceptionnelles aux départements (non comptées). Borne favorable : la version du Sénat.'});
  L.push({n:'moy',t:'Mode d’adoption inconnu (accord en commission mixte paritaire, 49.3, loi spéciale ou ordonnance) : le résultat peut encore bouger.'});
  var d=prioDone();if(d<PRIO.length)L.push({n:'info',t:d+' donnée'+(d>1?'s':'')+' prioritaire'+(d>1?'s':'')+' renseignée'+(d>1?'s':'')+' sur '+PRIO.length+'.'});
  return L;
@@ -2736,7 +2936,7 @@ function renderVoie(){
   el.innerHTML='<b>Lecture « Ordonnance » (article 47 de la Constitution).</b> Une ordonnance mettrait en vigueur le texte initial du Gouvernement, sans vote ni amendement : les chiffres sont ceux de la copie déposée. Ce qui change, c’est le risque : voie jamais utilisée sous la Ve République, contestée en droit après les rejets de l’Assemblée, et écartée par le Premier ministre le 17 septembre sous réserve d’absence d’obstruction parlementaire.'+lien;
  }else{
   var rg=rangeOf(),ts=withScen('sen',function(){return totals().T;});
-  el.innerHTML='<b>Lecture « 49.3 ».</b> Texte engagé le 11 décembre, d’après la liste officielle des amendements retenus : baisse du FCTVA rétablie (taux de 16,404 % gardé pour les collèges, les SDIS, la voirie et la transition écologique), CPEB maintenue mais restituable en 2028, hausse de 3 points de la CNRACL rétablie, CSG portée à 500 M€ avec des concours de la CNSA minorés d’autant. Résultat : '+m(rg.t.T,1)+' M€. Borne favorable : la version du Sénat ('+m(ts,1)+' M€). Barème de la CPEB et seconde partie encore à venir ; motions de censure le 14 décembre.'+lien;
+  el.innerHTML='<b>Lecture « 49.3 ».</b> Textes engagés les 11 et 14 décembre, d’après les amendements retenus : baisse du FCTVA rétablie (taux de 16,404 % gardé pour la rénovation des collèges, les SDIS, la voirie et la transition écologique), CPEB à son niveau initial, restituée en 2028, fonds de sauvegarde non abondé, étalement du DILICO rétabli, hausse de 3 points de la CNRACL rétablie, CSG portée à 500 M€ avec des concours de la CNSA minorés d’autant. Résultat : '+m(rg.t.T,1)+' M€. Borne favorable : la version du Sénat ('+m(ts,1)+' M€). Recettes adoptées le 14 décembre ; motions de censure sur les dépenses le 16, lecture définitive visée le 18.'+lien;
  }
  el.hidden=false;
 }
@@ -2807,7 +3007,7 @@ function buildDeck(){
   '<li>La <b>commission mixte paritaire</b> (sept députés, sept sénateurs) cherchera un texte commun.</li>'+
   '<li>Sans accord : nouvelle lecture, peut-être <b>49.3</b> ou <b>loi spéciale</b> pour continuer à percevoir l’impôt. Une <b>ordonnance</b> est possible sur le papier, mais elle n’a jamais été utilisée (diapositive suivante).</li></ul>'+
   '<p class="callout">'+esc(prochaineTxt())+'</p>',
-  '<p>Le calendrier se met à jour tout seul selon la date du jour ; l’état des textes, lui, a été vérifié le '+dFrA(ETAT.date)+'. Si cette date est ancienne, un bandeau l’indique dans le simulateur.</p><p>Points de repère : vote du Sénat sur le PLFSS le 18 novembre, sur le PLF le 9 décembre ; 49.3 engagés les 8 et 11 décembre ; motions de censure le 14 décembre ; délai de 70 jours sur le PLF, qui s’achève le 17 décembre à minuit ; lecture définitive visée les 18 ou 19 décembre. Les ordonnances n’ont jamais été utilisées sous la Ve République.</p>');
+  '<p>Le calendrier se met à jour tout seul selon la date du jour ; l’état des textes, lui, a été vérifié le '+dFrA(ETAT.date)+'. Si cette date est ancienne, un bandeau l’indique dans le simulateur.</p><p>Points de repère : vote du Sénat sur le PLFSS le 18 novembre, sur le PLF le 9 décembre ; 49.3 engagés les 8, 11 et 14 décembre ; motions de censure rejetées les 11 et 14 décembre, dernières motions le 16 ; délai de 70 jours sur le PLF, qui s’achève le 17 décembre à minuit ; lecture définitive visée le 18 décembre. Les ordonnances n’ont jamais été utilisées sous la Ve République.</p>');
 
 
  /* 3 bis. Les voies d'adoption */
@@ -2820,8 +3020,8 @@ function buildDeck(){
   '<li class="card"><div class="ch"><b>L’ordonnance (article 47)</b><span class="ctag w">Jamais utilisée</span></div><p>Si le Parlement ne s’est pas prononcé dans les 70 jours (50 pour la sécurité sociale), le Gouvernement peut mettre son texte en vigueur par ordonnance : ni vote ni amendement. Contestée ici, car l’Assemblée a rejeté les textes.</p></li>'+
   '<li class="card"><div class="ch"><b>La loi spéciale</b><span class="ctag">Précédent : décembre 2025</span></div><p>Un texte très court autorise à percevoir l’impôt au 1er janvier. Aucune mesure nouvelle : le budget est voté plus tard.</p></li></ul>'+
   '<div class="duo"><div class="stat"><span class="lab">Si ordonnance</span><span class="big '+cls(tOrd)+'">'+m(tOrd,1)+' M€</span><span class="sub">le texte initial, tel quel : les chiffres de cette présentation</span></div>'+
-  '<div class="stat dim"><span class="lab">Avec le 49.3 du 11 décembre</span><span class="big '+cls(rg49.t.T)+'">'+m(rg49.t.T,1)+' M€</span><span class="sub">FCTVA rétabli, CPEB restituable en 2028, CNRACL à 3 points ; '+m(tS49,1)+' M€ avec la version du Sénat</span></div></div>'+
-  '<p class="callout warn">Le 49.3 est engagé : le 8 décembre puis le 11 décembre sur le PLFSS, le 11 décembre sur la partie recettes du PLF. Les deux premières motions de censure ont été rejetées le 11 décembre. Les suivantes sont examinées le 14 décembre ; la lecture définitive est visée les 18 ou 19 décembre.</p>',
+  '<div class="stat dim"><span class="lab">Avec les 49.3 des 11 et 14 décembre</span><span class="big '+cls(rg49.t.T)+'">'+m(rg49.t.T,1)+' M€</span><span class="sub">FCTVA rétabli, CPEB restituée en 2028, CNRACL à 3 points ; '+m(tS49,1)+' M€ avec la version du Sénat</span></div></div>'+
+  '<p class="callout warn">Le 49.3 a été engagé cinq fois : les 8, 11 et 14 décembre sur le PLFSS, les 11 et 14 décembre sur le PLF. Toutes les motions de censure ont été rejetées les 11 et 14 décembre ; les dernières, sur les dépenses, sont examinées le 16 décembre ; la lecture définitive est visée le 18 décembre.</p>',
   '<p>Une ordonnance de l’article 47 n’est pas un vote : elle ne passe ni par un amendement ni par une ratification, et il n’existe aucun précédent depuis 1958. Le texte concerné serait, selon l’avis dominant, la copie initiale du Gouvernement ; la question reste ouverte, comme l’effet des rejets de l’Assemblée (« ne pas s’être prononcé » n’est pas « avoir rejeté »).</p><p>49.3 : article 49, alinéa 3 de la Constitution ; la motion de censure doit réunir la majorité des membres de l’Assemblée. Loi spéciale : article 45 de la LOLF ; elle ne sert qu’à percevoir l’impôt, et les crédits de l’État sont ouverts par décret au niveau des « services votés ». Le chiffre « si 49.3 » est une fourchette illustrative : la loi de finances 2026, adoptée par 49.3, comportait des concessions aux collectivités.</p>');
  /* 4. L'épargne brute */
  var haveEq=r.rrf>0&&!isLocal('__ref','ep')&&!isLocal('__ref','rrf'),cd0=r.ep>0?r.dette/r.ep:null;
@@ -2888,7 +3088,7 @@ function buildDeck(){
   '<h2>Ce que l’on sait, et ce que l’on ignore encore</h2>'+
   '<div class="cols3"><section><h3 class="c1">Déjà décidé</h3><ul>'+(decide.length?decide.map(function(x){return '<li>'+esc(plT(x.k))+' : <b class="'+cls(x.a)+'">'+m(x.a,1)+' M€</b></li>';}).join(''):'<li>Aucune mesure chiffrée n’est déjà en vigueur pour ce département.</li>')+'</ul></section>'+
   '<section><h3 class="c2">Chiffré, mais pas voté</h3><ul>'+(chiffre.length?chiffre.map(function(x){return '<li>'+esc(plT(x.k))+' : <b class="'+cls(x.a)+'">'+m(x.a,1)+' M€</b></li>';}).join(''):'<li>Pas de mesure significative.</li>')+'</ul></section>'+
-  '<section><h3 class="c3">Encore inconnu</h3><ul><li>Le barème de la CPEB réintroduite en seconde partie (restitution en 2028), la seconde partie du PLF (DILICO, aides, fonds de sauvegarde) et l’issue des motions de censure du 14 décembre.</li><li>L’issue de la commission mixte paritaire, d’un éventuel 49.3, d’une loi spéciale ou d’une ordonnance.</li><li>Le fonds de sauvegarde perçu en 2026 par le département.</li><li>La DGF : l’Assemblée a voté son indexation, sans effet à ce jour et non répartie par département.</li></ul></section></div>'+
+  '<section><h3 class="c3">Encore inconnu</h3><ul><li>Le montant et les critères des aides exceptionnelles aux départements, le barème détaillé de la CPEB et l’issue des motions de censure du 16 décembre.</li><li>L’issue de la commission mixte paritaire, d’un éventuel 49.3, d’une loi spéciale ou d’une ordonnance.</li><li>Le fonds de sauvegarde perçu en 2026 par le département.</li><li>La DGF : l’Assemblée a voté son indexation, sans effet à ce jour et non répartie par département.</li></ul></section></div>'+
   (vg.length?'<div class="callout warn"><b>À vérifier chez nous :</b><ul>'+vg.map(function(x){return '<li>'+esc(x.t)+'</li>';}).join('')+'</ul></div>':''),
   '<p>Trois colonnes pour séparer le certain du probable et de l’inconnu. Les élus retiennent souvent un chiffre sans sa part d’incertitude : cette diapositive la rend visible.</p>'+(vg.length?'<p>Le cadre « À vérifier chez nous » liste les données que les services peuvent fiabiliser avant le débat d’orientation budgétaire.</p>':''));
 
@@ -2911,7 +3111,7 @@ function buildDeck(){
  add('retenir','À retenir',
   '<h2>À retenir</h2><ol class="keys">'+
   '<li><b>'+(Math.abs(T)<0.05?'Un effet limité en 2027':'Un effort estimé à '+fM(T)+' M€ en 2027')+'</b> pour '+esc(nom)+', sur le texte du Gouvernement, dans une fourchette de '+m(g.rg.lo,1)+' à '+m(g.rg.hi,1)+' M€.</li>'+
-  '<li><b>Rien n’est définitif.</b> Le texte engagé par 49.3 le 11 décembre rétablit la baisse du FCTVA et la hausse de la CNRACL ; la CPEB devient restituable en 2028. Motions de censure le 14 décembre, lecture définitive visée les 18 ou 19 décembre.</li>'+
+  '<li><b>Rien n’est définitif.</b> Les textes engagés par 49.3 les 11 et 14 décembre rétablissent la baisse du FCTVA et la hausse de la CNRACL ; la CPEB revient à son niveau initial, restituée en 2028 ; le fonds de sauvegarde n’est pas abondé. Motions de censure sur les dépenses le 16 décembre, lecture définitive visée le 18.</li>'+
   '<li><b>Les chiffres seront actualisés</b> une fois la loi adoptée et publiée.</li></ol>'+
   '<p class="callout">'+esc(prochaineTxt())+'</p>'+
   '<p class="small">Simulateur PLF et PLFSS 2027 des départements. Sources : projet de loi de finances n° 3210, PLFSS 2027, OFGL, BP Avocats, Départements de France ; calendrier et droit : Public Sénat, NosParlementaires, Légifrance (Constitution, articles 47, 47-1 et 49).</p>',
@@ -3026,6 +3226,8 @@ document.addEventListener('click',function(e){
   if(b.dataset.sens){var x=sensCache.filter(function(s){return s.id===b.dataset.sens;})[0];if(x)applySens(x);return;}
   if(b.hasAttribute('data-close')){closeSheet();return;}
   if(b.id==='editProsp'){var el=byId('prospAcc');el.scrollIntoView({block:'start',behavior:reduced?'auto':'smooth'});var f=el.querySelector('input');if(f)f.focus({preventScroll:true});return;}
+  if(b.id==='printPresse'){document.body.classList.add('presse-only');var dn=function(){document.body.classList.remove('presse-only');window.removeEventListener('afterprint',dn);};window.addEventListener('afterprint',dn);window.print();setTimeout(dn,1500);return;}
+  if(b.id==='copyPresse'){copyPresse();return;}
   if(b.id==='printNote'){document.body.classList.add('note-only');var done=function(){document.body.classList.remove('note-only');window.removeEventListener('afterprint',done);};window.addEventListener('afterprint',done);window.print();setTimeout(done,1500);return;}
   if(b.id==='editTraj'){select('__ref',{open:true});if(!isSheet())q('.ledger').scrollIntoView({block:'start',behavior:reduced?'auto':'smooth'});return;}
   if(b.id==='editRef'){select('__ref',{open:true});if(!isSheet())q('.ledger').scrollIntoView({block:'start',behavior:reduced?'auto':'smooth'});return;}
