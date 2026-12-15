@@ -28,6 +28,19 @@ Deux outils gratuits pour chiffrer l’effet du projet de loi de finances (PLF) 
 
 *Une présentation prête pour les élus, calculée avec les chiffres de la collectivité : ici, l’effort selon chaque version du texte.*
 
+## Nouveautés du 15 décembre en images
+
+| | |
+|---|---|
+| ![Effort des collectivités selon la version du texte](visuels/nouveautes/1-le-49-3-chiffre.png) | ![La perte d’un département traduite en impacts concrets](visuels/nouveautes/2-impacts-departement.png) |
+| **Le 49.3 du 14 décembre, déjà chiffré** : 5,6 Md€ d’effort pour les collectivités, contre 2,2 Md€ dans la version du Sénat. | **La perte traduite** : mois de RSA, de PCH, de contribution au SDIS, part de l’investissement routier. |
+| ![La perte d’une ville traduite en impacts concrets](visuels/nouveautes/3-impacts-commune.png) | ![Le communiqué de presse produit par l’outil](visuels/nouveautes/4-communique-de-presse.png) |
+| **Pour une commune** : euros par habitant, semaines de salaires, part de l’équipement et de la DGF. | **Le communiqué de presse**, chiffré pour la collectivité, à relire et compléter. |
+| ![Les alertes sur les données à compléter](visuels/nouveautes/5-alertes-donnees.png) | |
+| **Les alertes à l’ouverture** : ce qui manque pour un chiffrage fiable, avec un bouton pour le compléter. | |
+
+*Exemples réels anonymisés (un département de 620 000 habitants, une ville de 120 000 habitants), version 49.3, état des textes au 15 décembre 2026. Ordres de grandeur, pas des coupes décidées.*
+
 ## Ce que font les outils
 
 - Effet de chaque mesure du PLF 2027 sur l’épargne brute et le FCTVA, selon la version du texte : texte déposé, votes de l’Assemblée, version du Sénat, ordonnance, 49.3.
