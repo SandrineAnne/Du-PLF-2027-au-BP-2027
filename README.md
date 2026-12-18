@@ -15,7 +15,7 @@ Deux outils gratuits pour chiffrer l’effet du projet de loi de finances (PLF) 
 
 ![Effort estimé des collectivités en 2027 selon la version du texte](visuels/effort-par-version.png)
 
-*Les textes engagés par 49.3 les 11 et 14 décembre reviennent presque à la copie du Gouvernement : environ 5,6 Md€ d’effort en 2027, contre 2,2 Md€ dans la version du Sénat. Totaux des simulateurs, état au 15 décembre 2026.*
+*Les textes engagés par 49.3 reviennent presque à la copie du Gouvernement : environ 5,4 Md€ d’effort en 2027, contre 2,2 Md€ dans la version du Sénat. Totaux des simulateurs, état au 18 décembre 2026.*
 
 | | |
 |---|---|
@@ -81,6 +81,8 @@ Chaque outil propose, dans « Prise en main », un compte rendu de test à copie
 ## Mises à jour
 
 L’état des textes est daté dans chaque outil. Les chiffres seront actualisés après l’adoption définitive.
+
+**18 décembre 2026** : PLF et PLFSS adoptés en nouvelle lecture le 16 décembre, rejetés par le Sénat le même jour ; ultimes motions de censure le 18, adoption définitive attendue dans la version du 16. Départements : le budget de la Sécurité sociale adopté relève de 200 M€ le concours PCH de la CNSA (article 13, VII), réparti dans l’outil au prorata des concours PCH 2025 inscrits dans la loi ; la CSG versée aux départements est portée à 500 M€, neutre car les concours baissent d’autant. Effort des départements dans la version 49.3 : environ 1,1 Md€ (1,3 Md€ auparavant). Aides exceptionnelles : enveloppe annoncée de 100 M€, non comptée. Communes et intercommunalités : chiffres inchangés.
 
 **15 décembre 2026, midi** : vérification sur le [texte officiel](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3609-n1_rapport-fond) publié par l’Assemblée (seconde partie et ensemble du PLF, articles 35, 84 à 87). Il confirme les chiffres de 2027 : barème de la CPEB identique à la copie initiale, seul le seuil passe de 5 000 à 10 000 € ; DILICO reversé par cinquièmes jusqu’en 2031 ; aides exceptionnelles aux départements sans montant ; fonds de sauvegarde absent. Corrections : la prospective 2028-2029 des départements compte désormais le reversement de 90 % de la CPEB l’année suivante (57 départements concernés) ; le taux plein du FCTVA vise « certaines dépenses liées aux bâtiments scolaires », selon des comptes fixés par arrêté (et non la seule rénovation) ; le montant de 80 M€ du fonds de l’article 87 n’est pas fixé par la loi.
 
