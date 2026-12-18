@@ -43,7 +43,7 @@ Deux outils gratuits pour chiffrer l’effet du projet de loi de finances (PLF) 
 
 ## Ce que font les outils
 
-- Effet de chaque mesure du PLF 2027 sur l’épargne brute et le FCTVA, selon la version du texte : texte déposé, votes de l’Assemblée, version du Sénat, ordonnance, 49.3.
+- Effet de chaque mesure du budget 2027 adopté (loi de finances et loi de financement de la sécurité sociale) sur l’épargne brute et le FCTVA ; chaque mesure peut être cochée ou décochée.
 - Épargne, taux d’épargne, encours, capacité de désendettement ; prospective 2027-2029.
 - Perspective BP 2027 : BP 2026, propositions 2027 saisies ou importées (Excel .xlsx, CSV, copier-coller), saisie par chapitres M57, export Excel, enregistrement dans un fichier à transmettre.
 - Note de synthèse imprimable, paragraphe pour le rapport d’orientation budgétaire, présentation pour les élus.
@@ -67,10 +67,9 @@ Toutes ces données sont publiées sous Licence Ouverte 2.0 (Etalab).
 
 ## Limites
 
-- Estimations sur des textes en cours d’examen : elles ne valent pas notification.
+- Estimations sur le texte adopté : elles ne valent pas notification.
 - Plusieurs mesures sont réparties faute de clé publiée ; leur fiabilité est indiquée dans les outils.
-- Version du Sénat : le rang de chaque collectivité pour la CPEB est approché à partir du chiffrage du texte déposé, puis recalé sur le total de 1,5 Md€ annoncé ; l’outil trouve environ 5 300 communes contributrices, contre environ 4 000 annoncées.
-- Lecture 49.3 : la baisse du FCTVA rétablie est appliquée avec la moindre baisse nationale (71 M€ sur 2,1 Md€), faute de détail par collectivité ; le barème de la CPEB et la seconde partie du PLF ne sont pas encore engagés (copie initiale par défaut).
+- Texte adopté : la baisse du FCTVA est appliquée avec la moindre baisse nationale (71 M€ sur 2,1 Md€), faute de détail par collectivité ; la CPEB reprend le barème de la copie initiale (chiffrage BP Avocats), sans prélèvement sous 10 000 €.
 - Les dotations nouvelles du bloc communal (articles 85 et 87) s’ajoutent sur déclaration : leurs critères ne sont pas applicables avec les données publiques.
 - Certaines communes comptabilisent le fonds départemental des droits de mutation avec un an de décalage ou sur un autre compte : elles apparaissent sans montant.
 
@@ -81,6 +80,8 @@ Chaque outil propose, dans « Prise en main », un compte rendu de test à copie
 ## Mises à jour
 
 L’état des textes est daté dans chaque outil. Les chiffres seront actualisés après l’adoption définitive.
+
+**18 décembre 2026, après-midi** : le texte étant stabilisé, les outils ne proposent plus qu’une version, le budget 2027 adopté par 49.3 ; les versions déposée, Assemblée, Sénat et ordonnance sont retirées, ainsi que la borne « Sénat » de la fourchette. Les hypothèses des projections 2028-2029 restent réglables. La présentation pour les élus est calculée sur le texte adopté (elle reprenait la copie initiale) ; communiqués au présent. Chiffres 2027 inchangés.
 
 **18 décembre 2026** : PLF et PLFSS adoptés en nouvelle lecture le 16 décembre, rejetés par le Sénat le même jour ; ultimes motions de censure le 18, adoption définitive attendue dans la version du 16. Départements : le budget de la Sécurité sociale adopté relève de 200 M€ le concours PCH de la CNSA (article 13, VII), réparti dans l’outil au prorata des concours PCH 2025 inscrits dans la loi ; la CSG versée aux départements est portée à 500 M€, neutre car les concours baissent d’autant. Effort des départements dans la version 49.3 : environ 1,1 Md€ (1,3 Md€ auparavant). Aides exceptionnelles : enveloppe annoncée de 100 M€, non comptée. Communes et intercommunalités : chiffres inchangés.
 

@@ -928,7 +928,7 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
   <button class="ibtn" type="button" id="printBtn" title="Imprimer" aria-label="Imprimer"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4.5 5.5V2h7v3.5M4.5 11.5h-2v-6h11v6h-2M4.5 9.5h7V14h-7z"/></svg><span class="lbl">Imprimer</span></button>
   <span id="aideSlot"></span>
 </div>
-<div class="trow ctx"><span class="ctxk">Version du texte</span><div class="verwrap" data-tuto="versions">
+<div class="trow ctx"><span class="ctxk">Budget 2027 adopté</span><div class="verwrap" data-tuto="versions" style="display:none">
   <div class="seg" role="group" aria-label="Version du texte" id="seg">
     <span class="thumb" id="segThumb" aria-hidden="true"></span>
     <button type="button" data-scen="depose" title="Textes déposés : la copie initiale du Gouvernement">Déposés</button>
@@ -957,7 +957,7 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
       <button type="button" data-page="france"><span class="n">1</span>La France</button>
       <button type="button" data-page="resultat"><span class="n">2</span>Résultat</button>
       <button type="button" data-page="donnees" data-tuto="nav-donnees"><span class="n">3</span>Vos données<span class="badge" id="navBadge"></span></button>
-      <button type="button" data-page="scenarios"><span class="n">4</span>Scénarios</button>
+      <button type="button" data-page="scenarios"><span class="n">4</span>Calendrier</button>
       <button type="button" data-page="prospective"><span class="n">5</span>Prospective 2027-2029</button>
       <button type="button" data-page="perspective"><span class="n">6</span>Perspective BP 2027</button>
       <span class="grp">Pour aller plus loin</span>
@@ -983,7 +983,7 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
     <!-- 1. La France -->
     <section class="page" id="p-france" aria-labelledby="h-france">
       <h1 id="h-france">Le PLF 2027, département par département</h1>
-      <p class="lede">Effort estimé par habitant sur les données publiques, dans la version du texte choisie, hors fonds de sauvegarde (non publié par département). Les collectivités à statut particulier sont hachurées et ne sont pas classées. Cliquez un département pour l’ouvrir.</p>
+      <p class="lede">Effort estimé par habitant sur les données publiques, avec le budget 2027 adopté, hors fonds de sauvegarde (non publié par département). Les collectivités à statut particulier sont hachurées et ne sont pas classées. Cliquez un département pour l’ouvrir.</p>
       <div class="sauvalert" role="note"><div class="ico" aria-hidden="true">!</div><div><h2>Fonds de sauvegarde absent de tous ces chiffres</h2><p>Le fonds de sauvegarde 2026 n’est pas publié par département : il n’est compté pour aucun d’entre eux. Un département qui l’a perçu subira une perte supérieure à celle affichée.</p></div></div>
       <div class="statebar" id="etatFr" role="note"></div>
       <div class="fr">
@@ -1035,7 +1035,7 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
       <div class="block">
         <div class="bhead"><div><h2>Mesures</h2><p class="sub">Un interrupteur retient ou écarte une mesure. Une ligne ouvre son détail : formule, sources, paramètres.</p></div></div>
         <div class="work">
-          <div class="ledger"><table><thead><tr><th class="c-sw">Retenue</th><th>Mesure</th><th class="c-st">Examen parlementaire</th><th class="c-fb">Fiabilité</th><th style="text-align:right">2027, M€</th></tr></thead><tbody id="ledger"></tbody></table></div>
+          <div class="ledger"><table><thead><tr><th class="c-sw">Retenue</th><th>Mesure</th><th class="c-st">Dans le texte adopté</th><th class="c-fb">Fiabilité</th><th style="text-align:right">2027, M€</th></tr></thead><tbody id="ledger"></tbody></table></div>
           <aside class="inspector" id="inspector" aria-label="Détail de la mesure"><div class="ins-in" id="insIn"></div></aside>
         </div>
       </div>
@@ -1053,10 +1053,10 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
 
     <!-- 4. Scénarios -->
     <section class="page" id="p-scenarios" aria-labelledby="h-scen" hidden>
-      <h1 id="h-scen">Scénarios</h1>
-      <p class="lede">Où en est la navette, ce que change chaque version du texte, et les hypothèses qui pèsent le plus.</p>
+      <h1 id="h-scen">Calendrier et hypothèses</h1>
+      <p class="lede">Les dernières étapes jusqu’à la promulgation, et les hypothèses qui peuvent encore faire bouger le résultat.</p>
       <ol class="tl" id="calList" data-tuto="navette"></ol>
-      <div class="block" id="voies"><div class="bhead"><div><h2>Comment le budget peut être adopté</h2><p class="sub">Quatre voies : ce que dit le droit, ce qui est établi et ce qui ne l’est pas. Les lectures « Ordonnance » et « 49.3 » de l’outil en découlent.</p></div></div>
+      <div class="block" id="voies" style="display:none"><div class="bhead"><div><h2>Comment le budget peut être adopté</h2><p class="sub">Quatre voies : ce que dit le droit, ce qui est établi et ce qui ne l’est pas. Les lectures « Ordonnance » et « 49.3 » de l’outil en découlent.</p></div></div>
         <div class="voies">
           <article class="voie"><h3>Accord entre les deux assemblées<span class="vt">La règle</span></h3><dl>
             <dt>Base</dt><dd>Constitution, articles 45 (commission mixte paritaire) et 47 (délai de 70 jours).</dd>
@@ -1092,8 +1092,8 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
           <li><b>Laquelle est la plus probable ?</b> Aucune source consultée ne présente l’ordonnance comme probable. Le 49.3 et la loi spéciale suivie d’un budget tardif ont des précédents récents (2025-2026) ; l’ordonnance n’en a aucun.</li>
         </ul>
       </div>
-      <div class="block"><div class="bhead"><div><h2>Comparer les versions</h2><p class="sub">Mêmes paramètres, quatre versions, et le chiffrage de BP Avocats en repère (détail dans le rapprochement ci-dessous). Les lectures « Ordonnance » et « 49.3 » partent de la colonne « Textes déposés ».</p></div></div><div class="cmp"><table id="cmp"></table></div></div>
-      <div class="block" id="bpblock"><div class="bhead"><div><h2>Rapprochement avec BP Avocats</h2><p class="sub" id="bpSub"></p></div></div><div id="bpRec"></div></div>
+      <div class="block" style="display:none"><div class="bhead"><div><h2>Comparer les versions</h2><p class="sub">Mêmes paramètres, quatre versions, et le chiffrage de BP Avocats en repère (détail dans le rapprochement ci-dessous). Les lectures « Ordonnance » et « 49.3 » partent de la colonne « Textes déposés ».</p></div></div><div class="cmp"><table id="cmp"></table></div></div>
+      <div class="block" id="bpblock" style="display:none"><div class="bhead"><div><h2>Rapprochement avec BP Avocats</h2><p class="sub" id="bpSub"></p></div></div><div id="bpRec"></div></div>
       <div class="block" data-tuto="sensibilites"><div class="bhead"><div><h2>Ce qui peut faire bouger le résultat</h2><p class="sub">Une seule hypothèse varie à chaque ligne. « Appliquer » l’intègre ; vous pouvez l’annuler aussitôt.</p></div></div><div class="sens" id="sens"></div></div>
     </section>
 
@@ -1117,7 +1117,7 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
     <!-- 6. Perspective BP 2027 -->
     <section class="page" id="p-perspective" aria-labelledby="h-persp" hidden>
       <div class="bhead"><div><h1 id="h-persp">Perspective BP 2027</h1>
-      <p class="lede">Du BP 2026 au BP 2027 en préparation : vos propositions 2027, l’évolution du reste du budget et les mesures du PLF et du PLFSS 2027 dans la version du texte choisie. Comparaison de BP à BP, budget principal.</p></div>
+      <p class="lede">Du BP 2026 au BP 2027 en préparation : vos propositions 2027, l’évolution du reste du budget et les mesures du budget 2027 adopté. Comparaison de BP à BP, budget principal.</p></div>
       <div class="pacts"><button class="btn pri" type="button" id="pgXlsx">Exporter en Excel</button><button class="btn" type="button" id="pgTsv">Copier pour Excel</button><button class="btn" type="button" id="pgSave">Enregistrer</button><label class="btn" for="pgOpen">Ouvrir</label><input type="file" id="pgOpen" accept=".json" hidden><button class="btn" type="button" id="pgPrint">Imprimer</button></div></div>
       <div class="statebar" id="pgState" role="note"></div>
       <div class="phead pkpi" id="pgKpi" data-tuto="persp"></div>
@@ -1148,7 +1148,7 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
         <div class="pgrid" id="pgHors"></div>
       </div>
       <div class="block">
-        <div class="bhead"><div><h2>4. Les mesures du PLF et du PLFSS 2027</h2><p class="sub">Effet sur la section de fonctionnement, dans la version du texte affichée. Décochez une mesure déjà intégrée dans vos propositions, pour ne pas la compter deux fois.</p></div></div>
+        <div class="bhead"><div><h2>4. Les mesures du PLF et du PLFSS 2027</h2><p class="sub">Effet sur la section de fonctionnement, du budget adopté. Décochez une mesure déjà intégrée dans vos propositions, pour ne pas la compter deux fois.</p></div></div>
         <div id="pgMeas"></div>
       </div>
       <div class="block">
@@ -1167,20 +1167,20 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
           <li>Pour un BP 2027 complet saisi par chapitres : décochez, dans les mesures, celles que ce BP intègre déjà (CPEB, CNRACL…), pour ne pas les compter deux fois.</li>
           <li>« Enregistrer » produit un fichier .json à transmettre à un collègue ; « Ouvrir » le recharge dans son navigateur.</li>
           <li>Les fichiers importés sont lus dans le navigateur ; ils ne sont envoyés nulle part. Les saisies restent sur ce poste, pour chaque département.</li>
-          <li>Estimations sur des textes en navette : elles ne valent pas notification.</li>
+          <li>Estimations : elles ne valent pas notification.</li>
         </ul>
       </div>
     </section>
 
     <!-- Note de synthèse -->
     <section class="page" id="p-note" aria-labelledby="h-note" hidden>
-      <div class="bhead noprint"><div><h1 id="h-note">Note de synthèse</h1><p class="lede">Deux à trois pages pour le débat d’orientation budgétaire ou un exécutif : l’essentiel, le résultat, trois lectures du texte, les points de vigilance, la trajectoire et les sources, dans la version affichée.</p></div><div class="noteact"><button class="btn" type="button" id="copyRob" title="Copie un paragraphe à coller dans le rapport d’orientation budgétaire">Copier un paragraphe pour le rapport</button><button class="btn" type="button" data-pres>Présentation pour les élus</button><button class="btn pri" type="button" id="printNote" data-tuto="note">Imprimer la note</button></div></div>
+      <div class="bhead noprint"><div><h1 id="h-note">Note de synthèse</h1><p class="lede">Deux à trois pages pour le débat d’orientation budgétaire ou un exécutif : l’essentiel, le résultat, les points de vigilance, la trajectoire et les sources, sur le texte adopté.</p></div><div class="noteact"><button class="btn" type="button" id="copyRob" title="Copie un paragraphe à coller dans le rapport d’orientation budgétaire">Copier un paragraphe pour le rapport</button><button class="btn" type="button" data-pres>Présentation pour les élus</button><button class="btn pri" type="button" id="printNote" data-tuto="note">Imprimer la note</button></div></div>
       <div class="note-page" id="noteBody"></div>
     </section>
 
     <!-- Communiqué de presse -->
     <section class="page" id="p-presse" aria-labelledby="h-presse" hidden>
-      <div class="bhead noprint"><div><h1 id="h-presse">Communiqué de presse</h1><p class="lede">Projet de communiqué sur l’effet du PLF et du PLFSS 2027 pour votre collectivité, chiffré dans la version du texte affichée, avec des équivalences concrètes tirées de vos comptes publics. Citation et demandes à rédiger ; à faire valider par le cabinet, la communication et la direction des finances avant toute diffusion.</p></div><div class="noteact"><button class="btn" type="button" id="copyPresse">Copier le texte</button><button class="btn pri" type="button" id="printPresse">Imprimer le communiqué</button></div></div>
+      <div class="bhead noprint"><div><h1 id="h-presse">Communiqué de presse</h1><p class="lede">Projet de communiqué sur l’effet du PLF et du PLFSS 2027 pour votre collectivité, chiffré sur le budget 2027 adopté, avec des équivalences concrètes tirées de vos comptes publics. Citation et demandes à rédiger ; à faire valider par le cabinet, la communication et la direction des finances avant toute diffusion.</p></div><div class="noteact"><button class="btn" type="button" id="copyPresse">Copier le texte</button><button class="btn pri" type="button" id="printPresse">Imprimer le communiqué</button></div></div>
       <div class="cp" id="presseBody"></div>
     </section>
 
@@ -1200,7 +1200,6 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
         <h2>Ce qu’il ajoute aux chiffrages nationaux</h2>
         <ul>
           <li>Les mesures propres aux départements : fin de l’abondement du fonds de sauvegarde, barème de l’APA et fraction de CSG du PLFSS, pacte des solidarités, aide de l’article 86.</li>
-          <li>Les votes de l’Assemblée, sans effet juridique depuis le rejet du 4 novembre : maintien du fonds de sauvegarde, compensation du RSA, fonds pour les jeunes majeurs.</li>
           <li>Le calendrier réel du FCTVA, déduit de quatre années de comptes.</li>
           <li>L’effet sur l’épargne et la dette, et la solidité du chiffrage.</li>
         </ul>
@@ -1235,12 +1234,12 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
         <h2>Hypothèses mesure par mesure</h2>
         <div id="methCards"></div>
         <h2>Vérification des calculs</h2>
-        <p>Chaque mesure est recoupée avec le chiffrage national de BP Avocats, dont le repère figure dans « Scénarios », et les calculs sont contrôlés par un jeu de tests automatiques (valeurs saisies, fourchette, trajectoire, versions du texte). Agrégées sur les 95 départements, les formules redonnent la CPEB chiffrée par Départements de France (562 M€ contre 551 M€) et le FCTVA (279 M€ contre 258 M€). L’écrêtement de TVA dépend de la lecture : 296 M€ en lecture centrale, 447 M€ en lecture de Départements de France, qui le chiffre à 459 M€. Cette vérification est interne : elle ne remplace pas la confrontation aux notifications de 2027.</p>
+        <p>Chaque mesure est recoupée avec le chiffrage national de BP Avocats, dont le repère figure dans la page « Méthode », et les calculs sont contrôlés par un jeu de tests automatiques (valeurs saisies, fourchette, trajectoire, versions du texte). Agrégées sur les 95 départements, les formules redonnent la CPEB chiffrée par Départements de France (562 M€ contre 551 M€) et le FCTVA (279 M€ contre 258 M€). L’écrêtement de TVA dépend de la lecture : 296 M€ en lecture centrale, 447 M€ en lecture de Départements de France, qui le chiffre à 459 M€. Cette vérification est interne : elle ne remplace pas la confrontation aux notifications de 2027.</p>
         <h2>La perspective BP 2027</h2>
         <p>Elle part du BP 2026 que vous saisissez (prérempli, en attendant, par le réalisé 2025 de l’OFGL) et y ajoute, regroupement par regroupement, l’écart entre le BP 2026 et vos propositions 2027 ; pour le reste du budget, une évolution et des ajustements ponctuels ; enfin les mesures de fonctionnement du texte choisi, chacune décochable pour éviter les doubles comptes. Le FCTVA 2027 découle des dépenses éligibles de la mesure FCTVA, l’emprunt d’équilibre boucle le financement et l’encours de fin 2027 en découle.</p>
         <p>Les propositions se saisissent à la main, se collent depuis un tableur ou s’importent d’un fichier Excel (.xlsx) ou CSV. L’import propose une correspondance des colonnes, détecte l’unité des montants, écarte les lignes de total et affiche un contrôle des totaux avant validation. Les fichiers sont lus dans le navigateur, sans envoi ni bibliothèque externe.</p>
         <h2>Limites</h2>
-        <ul><li>Un seul exercice ; les effets de report ne sont pas projetés.</li><li>Plusieurs montants sont répartis au prorata d’une enveloppe nationale, faute de clé publiée.</li><li>Les comptes OFGL excluent les provisions : l’épargne de référence peut différer de vos ratios.</li><li>Estimations sur des textes en navette : elles ne valent pas notification.</li><li>Le mode d’adoption (accord, 49.3, ordonnance, loi spéciale) change le texte retenu, pas les formules : l’outil chiffre des textes connus, jamais un compromis à venir.</li></ul>
+        <ul><li>Un seul exercice ; les effets de report ne sont pas projetés.</li><li>Plusieurs montants sont répartis au prorata d’une enveloppe nationale, faute de clé publiée.</li><li>Les comptes OFGL excluent les provisions : l’épargne de référence peut différer de vos ratios.</li><li>Estimations : elles ne valent pas notification.</li></ul>
       </div>
     </section>
 
@@ -1248,9 +1247,8 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
     <section class="page" id="p-sources" aria-labelledby="h-src" hidden>
       <h1 id="h-src">À surveiller et sources</h1>
       <ul class="watch">
-        <li id="watchCal"><b>Calendrier.</b> PLFSS : adopté au Sénat le 18 novembre, puis 49.3 à l’Assemblée en nouvelle lecture les 8, 11 et 14 décembre (motions de censure rejetées les 11, 14 et 16) ; PLF : adopté au Sénat le 9 décembre (188 voix contre 123), échec de la commission mixte paritaire le même soir, 49.3 sur la partie recettes le 11 décembre (adoptée le 14 après le rejet des motions de censure), puis sur la partie dépenses le 14 décembre ; textes adoptés en nouvelle lecture le 16 (motions de censure rejetées) et rejetés par le Sénat le même jour ; derniers 49.3 en lecture définitive le 16 au soir, ultimes motions de censure le 18 décembre à 16 h, adoption définitive attendue. Le détail figure dans « Scénarios ».</li>
-        <li><b>Ce que le Sénat a voté.</b> CPEB ramenée à 1,5 Md€ (50 départements exonérés, taux plafonné à 1 %), baisse du FCTVA supprimée, écrêtement de TVA limité à 2027, étalement du DILICO rejeté, aide exceptionnelle de 100 M€ supprimée. Les votes de l’Assemblée (CPEB supprimée, fonds de sauvegarde à 600 M€, compensation du RSA) restent sans effet : la version « Assemblée » de l’outil mesure ce scénario, pas un texte.</li>
-        <li><b>Fonds de sauvegarde 2027.</b> Le Sénat l’alimente avec la CPEB des départements contributeurs, dans la limite de 300 M€ (600 M€ en 2026). Critères de répartition 2027 non publiés : l’outil applique la clé 2026, à titre indicatif.</li>
+        <li id="watchCal"><b>Calendrier.</b> PLF et PLFSS 2027 adoptés par 49.3 en nouvelle lecture le 16 décembre ; lecture définitive le 18 décembre (ultimes motions de censure à 16 h), puis Conseil constitutionnel s’il est saisi et promulgation : le texte ne peut plus être modifié. Le détail figure dans « Calendrier ».</li>
+        <li><b>Fonds de sauvegarde 2027.</b> Non reconduit. Aides exceptionnelles aux départements en difficulté engagés dans un redressement : enveloppe annoncée de 100 M€, attribuée au cas par cas.</li>
         <li><b>Sécurité civile.</b> 150 M€ pour une contractualisation avec les SDIS.</li>
         <li><b>Masse salariale.</b> Point d’indice gelé ; relèvement de l’indice minimum envisagé au 1<sup>er</sup> janvier 2027.</li>
         <li><b>Concours CNSA.</b> Progression nationale limitée à +0,6 % en 2027.</li>
@@ -1648,7 +1646,7 @@ var SCEN={
  an:{label:'Assemblée (sans effet)',desc:'Amendements adoptés en séance à l’Assemblée du 19 au 28 octobre 2026 : CPEB supprimée, baisse du FCTVA rejetée, départements exonérés de l’écrêtement de TVA, fonds de sauvegarde maintenu à 600 M€ (aide de l’article 86 supprimée), article 13 du PLFSS sur la CSG supprimé le 23 octobre (neutre en 2027 : la minoration des concours CNSA en contrepartie disparaît aussi), compensation du RSA et fonds pour les jeunes majeurs ajoutés. Sans effet juridique : l’Assemblée a rejeté la première partie du PLF le 4 novembre et le Sénat repart de la copie du Gouvernement. À lire comme le signal que le Sénat ou la commission mixte paritaire pourraient reprendre, pas comme un texte. Ne chiffre pas l’indexation de la DGF votée le 19 octobre (montant par département non publié). Recoupé avec l’AMF, la Banque des Territoires, Maire-info et LCP ; le fonds pour les jeunes majeurs n’a pas été recoupé, et l’annulation de la minoration de DTCE, signalée par une seule source, n’est pas retenue.',off:['pchc','cpeb','fctva','fctvaf','tva','sauv','urgence','csg','csgc']},
  sen:{label:'Sénat (1re lecture)',desc:'Version adoptée par le Sénat le 9 décembre (188 voix contre 123), après l’échec de la commission mixte paritaire le même soir. CPEB (article 37) : les départements sont classés selon l’indice de fragilité sociale ; taux de 1 % pour le premier décile (les moins fragiles), dégressif jusqu’au 5e décile, nul du 6e au 10e : environ la moitié des départements contribue, pour environ 260 M€ au total, versés au fonds de sauvegarde dans la limite de 300 M€. Baisse du FCTVA supprimée ; écrêtement de la TVA limité à 2027 ; étalement du DILICO rejeté ; aide exceptionnelle de 100 M€ (article 86) supprimée ; rabot des variables d’ajustement inchangé. PLFSS adopté le 18 novembre : cotisation CNRACL limitée à 40 % en 2027 ; fraction de CSG portée de 300 à 400 M€ (dont 100 M€ pour la PCH), sans minoration des concours de la CNSA. Calcul de l’outil : taux du Sénat moyen par décile ; fonds de sauvegarde ramené de 600 M€ (2026) à environ 260 M€ et réparti comme en 2026, à titre indicatif. Les textes engagés par 49.3 les 11 et 14 décembre en reprennent une partie, mais rétablissent la baisse du FCTVA, la CPEB à son niveau initial (restituée en 2028) et la hausse de la CNRACL.',off:['pchc','fctva','fctvaf','csgc','rsacomp','jm','dilico','urgence'],short:{cpeb:'Taux de 1 % à 0 % selon la fragilité ; nul pour la moitié des départements (Sénat)',tva:'Limitée à 2027 (Sénat)',fctva:'Supprimée (Sénat, 28/11)',fctvaf:'Supprimée (Sénat, 28/11)',dilico:'Étalement rejeté (Sénat, 2/12)',urgence:'Aide supprimée (Sénat)',dtce:'Inchangé : hausse à 395 M€ non adoptée',sauv:'Fonds alimenté par la CPEB des départements (≈ 260 M€), estimation',csg:'Portée à 400 M€ (Sénat, 18/11)',csgc:'Supprimée (Sénat, 18/11)',cnracl:'Limitée à 40 % en 2027 (Sénat, PLFSS)'},mult:{cpeb:function(c){return SENDEP[c]!=null?SENDEP[c]:0;},sauv:1-262/600,cnracl:2.35/3,csg:4/3}},
  ord:{label:'Ordonnance (art. 47)',desc:'Lecture « ordonnance » : faute de décision du Parlement dans les 70 jours (PLF) ou 50 jours (PLFSS), le Gouvernement mettrait en vigueur son texte par ordonnance (articles 47 et 47-1 de la Constitution). Selon l’avis dominant, ce serait la copie initiale, sans amendement : d’où des chiffres identiques à « Textes déposés ». Voie jamais utilisée depuis 1958 et contestée après les rejets de l’Assemblée (23 octobre et 4 novembre) : ce qui change n’est pas le montant, c’est le niveau d’incertitude juridique. Délais : possible pour le PLFSS depuis le 27 novembre (délai de 50 jours expiré), pour le PLF après le 17 décembre à minuit (70 jours). Une ordonnance reprendrait la copie initiale, sans les mesures négociées depuis. Le Conseil des ministres ayant autorisé le 49.3 le 2 décembre, cette voie est devenue improbable depuis l’engagement du 49.3 ; le Premier ministre l’a écartée le 9 décembre.',off:['pchc','rsacomp','jm']},
- a49:{label:'49.3',desc:'Lecture « 49.3 » : textes engagés par le Gouvernement les 11 et 14 décembre, d’après les amendements qu’il a retenus. Partie recettes du PLF et deuxième partie du PLFSS considérées comme adoptées le 14 décembre (motions de censure rejetées : 125 et 166 voix sur le PLF, 130 et 172 sur le PLFSS, 288 requises) ; parties dépenses engagées le 14 décembre, motions de censure examinées le 16. PLF : la baisse du FCTVA est rétablie (amendement 1815) ; le taux de 16,404 % reste acquis pour la transition écologique, la voirie, certaines dépenses des bâtiments scolaires et des SDIS (comptes fixés par arrêté) ; FCTVA 2027 de 5,9 Md€, 2 Md€ de moins que dans le texte du Sénat ; la CPEB revient à son niveau initial (2,4 Md€, 60 % des départements, seuil de 10 000 €), prélevée en 2027 et restituée à 90 % en 2028 (10 % pour la péréquation) : l’outil garde le barème de la copie initiale ; le fonds de sauvegarde n’est pas abondé (le Sénat voulait 300 M€ issus de la CPEB) : le Gouvernement retient des aides exceptionnelles, critères non précisés, non comptées ; l’étalement du DILICO sur cinq ans est rétabli ; l’écrêtement de la TVA reste celui du Sénat (2027 seulement) ; fraction de TSCA pour les SDIS majorée d’environ 100 M€ (amendement 1346, non comptée). PLFSS : plafonnement de la CNRACL à 40 % supprimé (amendement 1119), hausse de 3 points rétablie ; fraction de CSG portée à 500 M€ (amendement 1340), les concours de la CNSA étant calculés après déduction de ce montant (effet net nul en 2027, à confirmer). Effort total des collectivités : environ 5,4 Md€, proche de la copie initiale. Texte officiel publié par l’Assemblée le 15 décembre (articles 35, 84, 86 et 87) : il confirme ces mesures ; le barème de la CPEB est celui de la copie initiale, seul le seuil passe de 5 000 à 10 000 € ; la loi ne fixe ni montant ni critères pour les aides exceptionnelles (enveloppe annoncée de 100 M€). Budget de la Sécurité sociale adopté en nouvelle lecture le 16 décembre : CSG de 500 M€ versée aux départements, concours de la CNSA minorés d’autant, et concours PCH relevé de 200 M€ (article 13). Borne favorable : la version du Sénat.',off:['rsacomp','jm'],short:{cpeb:'Niveau initial, restituée en 2028 (49.3 du 14/12)',fctva:'Rétablie ; taux plein gardé pour bâtiments scolaires, SDIS, voirie, vert (arrêté à venir)',fctvaf:'Rétablie (49.3)',tva:'Limitée à 2027 (texte du Sénat gardé)',csg:'Portée à 500 M€ (49.3 PLFSS)',csgc:'Concours CNSA minorés d’autant (article 13)',pchc:'+200 M€ au niveau national (article 13, VII)',cnracl:'Hausse de 3 points rétablie (49.3 PLFSS)',dilico:'Étalement sur 5 ans rétabli (49.3 du 14/12)',urgence:'Enveloppe annoncée de 100 M€, au cas par cas : non comptée',sauv:'Fonds non abondé (49.3 du 14/12)'},mult:{fctva:1-71/2100,fctvaf:1-71/2100,csg:5/3,csgc:5/3}},
+ a49:{label:'Texte adopté',desc:'Budgets 2027 de l’État et de la Sécurité sociale adoptés par 49.3 (nouvelle lecture le 16 décembre, lecture définitive le 18). Pour les départements : baisse du FCTVA (taux de 16,404 % gardé pour la voirie, la transition écologique et certaines dépenses des bâtiments scolaires et des SDIS), écrêtement de la TVA limité à 2027, CPEB au barème initial (seuil de 10 000 €, reversée à 90 % en 2028), DILICO reversé par cinquièmes jusqu’en 2031, fonds de sauvegarde non reconduit (aides exceptionnelles, enveloppe annoncée de 100 M€, non comptées), CSG de 500 M€ versée aux départements avec des concours de la CNSA minorés d’autant, concours PCH relevé de 200 M€, hausse de 3 points de la cotisation CNRACL (décret de 2025).',off:['rsacomp','jm'],short:{cpeb:'Barème initial, reversée à 90 % en 2028',fctva:'Taux plein gardé pour bâtiments scolaires, SDIS, voirie, vert (arrêté à venir)',fctvaf:'Taux réduit sur l’entretien',tva:'Limitée à 2027',dtce:'Minorée (variable d’ajustement)',pacte:'Enveloppe réduite',csg:'Portée à 500 M€',csgc:'Concours CNSA minorés d’autant (article 13)',pchc:'+200 M€ au niveau national (article 13, VII)',apa:'Décret à paraître',apac:'Liée au barème',cnracl:'Hausse de 3 points (décret de 2025)',dilico:'Reversé par cinquièmes jusqu’en 2031',urgence:'Enveloppe annoncée de 100 M€, au cas par cas : non comptée',sauv:'Fonds non reconduit'},mult:{fctva:1-71/2100,fctvaf:1-71/2100,csg:5/3,csgc:5/3}},
  perso:{label:'Mes choix',desc:'Votre sélection de mesures, à partir des interrupteurs du tableau.',off:null}
 };
 /* Population de la France entière (INSEE, estimation au 1er janvier 2025), pour les clés démographiques nationales */
@@ -1671,13 +1669,13 @@ function defsFor(D,META){
  var cnrBase=Math.round(b.cnracl/0.03*100)/100,cnrAnom=!!(c.perso&&c.perso>5&&b.cnracl<c.perso*0.004);if(cnrAnom)cnrBase=Math.round(c.perso*0.377*100)/100;
  var ofgl=D.manque&&D.manque.length?' (comptes OFGL indisponibles pour ce département)':'';
  return [
- {id:'cpeb',grp:'plf_f',sect:'F',chart:'CPEB',title:'Contribution progressive à l’effort budgétaire (CPEB)',ref:'PLF, article 37 (article 87 du texte du 49.3)',short:'Retirée, texte rejeté',out:1,
+ {id:'cpeb',grp:'plf_f',sect:'F',chart:'CPEB',title:'Contribution progressive à l’effort budgétaire (CPEB)',ref:'Loi de finances 2027, article 87',short:'Retirée, texte rejeté',out:1,
   chip:'Supprimée en séance le 19/10, mais texte rejeté le 4/11 : la CPEB reste dans la copie du Gouvernement',nature:'Prélèvement sur les avances de fiscalité',
   params:[
    {k:'rrf',l:'Recettes réelles de fonctionnement 2024, budget principal, retraitées',u:'M€',v:D.rrf24,src:'Assiette de l’article 37 selon le chiffrage BP Avocats.',ou:'Compte de gestion 2024, retraité comme le prévoit l’article 37'},
    {k:'taux',l:'Taux de contribution',u:'%',v:tauxBpa,presets:decPresets,src:'Taux implicite du chiffrage BP Avocats pour votre département ('+decLabel(D.dec)+' d’indice de fragilité sociale). Valeurs de rechange : taux médians par décile.',ou:'Évaluation préalable de l’article 37 (rang selon l’indice de fragilité sociale)'}],
   calc:function(p){return -p.rrf*p.taux/100;},hint:function(p){return pct(p.taux)+' × '+F1.format(p.rrf)+' M€';},
-  formula:'<b>RRF 2024 retraitées × taux.</b> Le taux va de 0 % à 2 % selon le rang d’indice de fragilité sociale : 40 % des départements au plancher de 0 %, 10 % au plafond. Texte déposé : sans remboursement. Texte du 49.3 (article 87) : même barème, mise en réserve, reversée en 2028 à 90 % aux contributeurs.',
+  formula:'<b>RRF 2024 retraitées × taux.</b> Le taux va de 0 % à 2 % selon le rang d’indice de fragilité sociale : 40 % des départements au plancher de 0 %, 10 % au plafond. Mise en réserve en 2027, reversée en 2028 à 90 % aux contributeurs (article 87).',
   note:'Votre département est classé au '+decLabel(D.dec)+' par BP Avocats. Près d’un seuil de décile, le taux change nettement : vérifiez le rang dans l’évaluation préalable.',alert:D.dec===6||D.dec===7,fiab:SOL[D.sol.art37]||'etaye'},
  {id:'tva',grp:'plf_f',sect:'F',chart:'Écrêtement TVA',title:'Écrêtement de la dynamique des fractions de TVA',ref:'PLF, article 36',short:'Exonérée, texte rejeté',out:1,
   chip:'Départements exonérés en séance le 19/10, mais texte rejeté le 4/11 : l’écrêtement reste dans la copie du Gouvernement',nature:'Moindre recette fiscale',
@@ -1701,7 +1699,7 @@ function defsFor(D,META){
   chip:'Annulation signalée le 19/10 par une seule source ; texte rejeté le 4/11 : la minoration reste dans la copie du Gouvernement',nature:'Moindre dotation',
   params:[{k:'mt',l:'Minoration pour votre département',u:'M€',v:b.dtce,src:'Répartition au prorata de l’enveloppe nationale de 20 M€ (BP Avocats).',ou:'Notification de la DTCE 2027'}],
   calc:function(p){return -p.mt;},hint:function(p){return F2.format(p.mt)+' M€ au prorata';},
-  formula:'<b>Enveloppe nationale × quote-part.</b> Aucune clé publiée.',note:'La DGF est reconduite en valeur : perte de pouvoir d’achat non comptée, environ '+F2.format(b.erosion)+' M€. Dans la version de l’Assemblée, la minoration est conservée par prudence : son annulation n’est signalée que par une source.',fiab:'indic'},
+  formula:'<b>Enveloppe nationale × quote-part.</b> Aucune clé publiée.',note:'La DGF est reconduite en valeur : perte de pouvoir d’achat non comptée, environ '+F2.format(b.erosion)+' M€.',fiab:'indic'},
  {id:'pacte',grp:'plf_f',sect:'F',chart:'Pacte des solidarités',title:'Baisse de l’enveloppe du pacte des solidarités',ref:'PLF, crédits budgétaires',short:'Non examinée (2e partie)',
   chip:'Seconde partie : non examinée par l’Assemblée après le rejet de la première partie',nature:'Moindre participation de l’État',
   params:[{k:'nat',l:'Baisse nationale',u:'M€',v:23,src:'Présentation au Comité des finances locales du 30/09/2026.'},
@@ -1722,7 +1720,7 @@ function defsFor(D,META){
   params:[{k:'m26',l:'Fonds de sauvegarde perçu en 2026',u:'M€',v:0,src:'Non publié par département : à saisir. 58 départements bénéficiaires en 2026.',ou:'Compte 7358, BP et DM 2026 (notification 2026)'},
    {k:'m1',l:'Dont part pérenne (fraction complémentaire de TVA, 1re part)',u:'M€',v:0,src:'Reconduite en 2027.',ou:'Compte 7358 au BP 2026'}],
   calc:function(p){return -Math.max(0,p.m26-p.m1);},hint:function(p){return p.m26?F2.format(p.m26)+' M€ en 2026, dont '+F2.format(p.m1)+' M€ pérennes':'À saisir (compte 7358)';},
-  formula:'<b>−(fonds 2026 − part pérenne).</b> Pas un article du PLF : l’abondement de 600 M€ était limité à 2026. La ligne mesure l’écart avec 2026.',note:'Dans la version de l’Assemblée, le fonds est maintenu : la ligne disparaît.',alert:true,fiab:'verif'},
+  formula:'<b>−(fonds 2026 − part pérenne).</b> Pas un article du PLF : l’abondement de 600 M€ était limité à 2026. La ligne mesure l’écart avec 2026.',note:'',alert:true,fiab:'verif'},
  {id:'fctva',grp:'plf_i',sect:'I',chart:'FCTVA',title:'Baisse du taux du FCTVA de 16,404 % à 11,404 %',ref:'PLF, article 35',short:'Retirée, texte rejeté',out:1,
   chip:'Réforme rejetée en séance le 19/10, mais texte rejeté le 4/11 : la baisse du taux reste dans la copie du Gouvernement',nature:'Moindre recette d’investissement',
   params:[{k:'base',l:'Dépenses d’équipement éligibles, année de référence du FCTVA 2027',u:'M€',v:fBase,presets:(D.equip24?[['Réalisé 2025 : '+F1.format(equip)+' M€',fBase],['Réalisé 2024 : '+F1.format(D.equip24)+' M€',Math.round(D.equip24*100)/100],['Moyenne 2024-2025 : '+F1.format(moy2)+' M€',moy2]]:[]).concat([['Base implicite de BP Avocats : '+F1.format(baseBp)+' M€',baseBp]]),
@@ -1732,7 +1730,7 @@ function defsFor(D,META){
   calc:function(p){var bs=p.fa>0?p.fa/0.16404:p.base;return -bs*(1-p.bonif/100)*0.05;},
   hint:function(p){var bs=p.fa>0?p.fa/0.16404:p.base,a=bs*0.16404;return 'FCTVA '+F2.format(a)+' → '+F2.format(a-bs*(1-p.bonif/100)*0.05)+' M€'+(p.fa>0?' (prévision saisie)':'');},
   formula:'<b>Dépenses éligibles × (1 − part au taux bonifié) × 5 points.</b> Le taux réduit vaut pour les attributions versées à partir de 2027. Si vous saisissez la prévision de FCTVA 2027, elle remplace la base de dépenses.',
-  note:(vol?'Attention : vos dépenses d’équipement 2025 ('+F1.format(equip)+' M€) sont '+(volPct<0?'inférieures':'supérieures')+' de '+F0.format(Math.abs(volPct))+' % à celles de 2024 ('+F1.format(D.equip24)+' M€) : la base est volatile. Testez la moyenne 2024-2025, ou saisissez la prévision de votre service financier. ':'')+'BP Avocats, sur le FCTVA encaissé en 2025 et une part bonifiée de 15 % : '+mM1(-b.fctva)+'. Les départements consacrent en médiane '+F0.format(META.tend.voirie)+' % de leur équipement à la voirie : la part de 13 % souvent retenue surestime la perte. Pèse sur le besoin d’emprunt, pas sur l’épargne. Le détail de l’écart avec BP Avocats figure dans la page Scénarios.',alert:vol,fiab:sur?'etaye':'verif'},
+  note:(vol?'Attention : vos dépenses d’équipement 2025 ('+F1.format(equip)+' M€) sont '+(volPct<0?'inférieures':'supérieures')+' de '+F0.format(Math.abs(volPct))+' % à celles de 2024 ('+F1.format(D.equip24)+' M€) : la base est volatile. Testez la moyenne 2024-2025, ou saisissez la prévision de votre service financier. ':'')+'BP Avocats, sur le FCTVA encaissé en 2025 et une part bonifiée de 15 % : '+mM1(-b.fctva)+'. Les départements consacrent en médiane '+F0.format(META.tend.voirie)+' % de leur équipement à la voirie : la part de 13 % souvent retenue surestime la perte. Pèse sur le besoin d’emprunt, pas sur l’épargne.',alert:vol,fiab:sur?'etaye':'verif'},
  {id:'csg',grp:'plfss',sect:'F',chart:'CSG nette',title:'Fraction de CSG affectée aux départements (APA, PCH)',ref:'PLFSS, article 13',short:'Supprimée, PLFSS rejeté',
   chip:'Article supprimé par les députés le 23/10, puis PLFSS rejeté : l’article reste dans la copie du Gouvernement. Neutre en 2027 : la contrepartie CNSA est de même montant',nature:'Nouvelle recette fiscale',
   params:[{k:'nat',l:'Fraction nationale de CSG',u:'M€',v:300},{k:'qp',l:'Quote-part',u:'%',v:Math.round(qpCnsa*1e4)/1e4,src:'Poids dans les concours CNSA 2025 (OFGL).',ou:'Tableau annexé à l’article 13 du PLFSS'}],
@@ -1808,7 +1806,7 @@ function isSheet(){return window.matchMedia&&matchMedia('(max-width:1180px)').ma
 function readStore(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){return {};}}
 function writeStore(s){try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}}
 function save(){if(!cur.code||!state||TOUR.snap)return;var s=readStore();if(cur.chosen)s.last=cur.code;s.per=s.per||{};s.per[cur.code]=state;writeStore(s);}
-function natFor(MEAS,REFS){var p={},inc={},r={};MEAS.forEach(function(ms){p[ms.id]={};ms.params.forEach(function(x){p[ms.id][x.k]=x.v;});inc[ms.id]=true;});REFS.forEach(function(x){r[x.k]=x.v;});return {scen:'depose',p:p,r:r,inc:inc,sel:null,conj:'bdf'};}
+function natFor(MEAS,REFS){var p={},inc={},r={};MEAS.forEach(function(ms){p[ms.id]={};ms.params.forEach(function(x){p[ms.id][x.k]=x.v;});inc[ms.id]=true;});REFS.forEach(function(x){r[x.k]=x.v;});return {scen:'a49',p:p,r:r,inc:inc,sel:null,conj:'bdf'};}
 
 /* Calcul */
 function inc0(id,scen,st){if(scen==='perso')return !!st.inc[id];return SCEN[scen].off.indexOf(id)<0;}
@@ -1891,7 +1889,6 @@ function rangeOf(){
  /* plusieurs lectures d'une même mesure (par exemple l'écrêtement de TVA) ne se cumulent pas : on garde la plus marquée */
  L.forEach(function(x){var b=x.delta<0?neg:pos,k=x.grp||x.id;if(!b[k]||Math.abs(x.delta)>Math.abs(b[k].delta))b[k]=x;});
  Object.keys(neg).forEach(function(k){lo+=neg[k].delta;loF+=neg[k].dF;});Object.keys(pos).forEach(function(k){hi+=pos[k].delta;hiF+=pos[k].dF;});
- if(state.scen==='a49'){var ta=totals('sen');if(ta.T>hi)hi=ta.T;if(ta.F>hiF)hiF=ta.F;}   /* 49.3 : valeur centrale = textes engagés les 11 et 14 décembre ; borne favorable = version du Sénat */
  return {t:t,lo:lo,hi:hi,loF:loF,hiF:hiF};
 }
 /* Trajectoire jusqu'en 2027 : évolution spontanée (effet ciseaux) puis effet des mesures */
@@ -2064,7 +2061,7 @@ function placeThumb(){var b=q('#seg button[aria-pressed="true"]'),th=byId('segTh
 function buildLedger(){
  var h='';
  GROUPS.forEach(function(g){
-  var ms=cur.MEAS.filter(function(x){return x.grp===g.id;});if(!ms.length)return;
+  var ms=cur.MEAS.filter(function(x){return x.grp===g.id;});if(!ms.length||g.id==='an')return;
   h+='<tr class="grp"><td></td><td colspan="3">'+g.label+'</td><td class="amt num" id="g-'+g.id+'"></td></tr>';
   ms.forEach(function(x){
    h+='<tr class="row" data-id="'+x.id+'" id="r-'+x.id+'"'+(x.id==='tva'?' data-tuto="mesures"':'')+'><td class="c-sw"><input type="checkbox" class="switch" data-inc="'+x.id+'" aria-label="Retenir : '+esc(x.title)+'"></td>'+
@@ -2080,7 +2077,7 @@ function renderLedger(){
  var mx=0.5,sub={};GROUPS.forEach(function(g){sub[g.id]=0;});
  cur.MEAS.forEach(function(ms){mx=Math.max(mx,Math.abs(amount(ms)));});
  cur.MEAS.forEach(function(ms){
-  var inc=included(ms.id),a=amount(ms),row=byId('r-'+ms.id);
+  var inc=included(ms.id),a=amount(ms),row=byId('r-'+ms.id);if(!row)return;
   row.classList.toggle('off',!inc);row.classList.toggle('sel',state.sel===ms.id);
   qa('[data-inc="'+ms.id+'"]').forEach(function(c){c.checked=inc;});
   var v=byId('a-'+ms.id),sm=ms.id==='sauv'&&sauvMissing();row.classList.toggle('missrow',sm);if(sm){v.innerHTML='<span class="miss">À SAISIR</span>';v.className='v';}else{v.textContent=m(a,1);v.className='v '+cls(a);}
@@ -2108,12 +2105,11 @@ function buildInspector(anim){
   var x=cur.MAP[id],g=GMAP[x.grp];
   h='<div data-tuto="detail"><div class="ins-top"><div><div class="ins-grp">'+g.label+'</div><h3 class="ins-title">'+x.title+'</h3><div class="ins-ref">'+x.ref+'</div></div>'+close+'</div>'+
    '<div class="ins-amt"><span class="v" id="insAmt"></span><span class="u">M€ en 2027, '+(x.sect==='I'?'investissement':'fonctionnement')+'</span></div><div class="ins-hint" id="insHint"></div></div>'+
-   '<div class="ins-row"><label for="insInc">Retenue dans la version affichée</label><input type="checkbox" class="switch" id="insInc" data-inc="'+x.id+'"></div>'+
+   '<div class="ins-row"><label for="insInc">Retenue dans le calcul</label><input type="checkbox" class="switch" id="insInc" data-inc="'+x.id+'"></div>'+
    '<div class="ins-sec"><h4>Formule</h4><p class="formula">'+x.formula+'</p></div>'+
    (x.params.length?'<div class="ins-sec"><h4>Paramètres</h4>'+x.params.map(function(p){return paramHtml(x.id,p);}).join('')+'</div>':'<div class="ins-sec"><p class="note">Calculée à partir de la ligne précédente.</p></div>')+
    (x.note?'<div class="ins-sec"><h4>À savoir</h4><p class="note'+(x.alert?' alert':'')+'">'+x.note+'</p></div>':'')+
-   '<div class="ins-sec"><h4>Examen parlementaire</h4><p class="note">'+x.chip+'</p></div>'+
-   '<div class="ins-sec"><h4>Présence dans les versions</h4><div class="vers" id="insVers"></div></div>'+
+   '<div class="ins-sec"><h4>Dans le texte adopté</h4><p class="note">'+(((SCEN.a49||{}).short||{})[x.id]||x.chip)+'</p></div>'+
    '<div class="ins-sec"><span class="fb '+x.fiab+'">Fiabilité : '+FIAB[x.fiab]+'</span></div>';
  }
  var box=byId('insIn');box.innerHTML=h;
@@ -2127,7 +2123,7 @@ function refreshInspector(){
  e.className='v num '+cls(a);tweenNum(e,a,function(v){return m(v,1);},380);
  byId('insHint').textContent=x.hint(state.p[x.id],state.p);
  var c=byId('insInc');if(c)c.checked=included(x.id);
- byId('insVers').innerHTML=[['depose','Textes déposés'],['bp','Périmètre BP'],['an','Assemblée'],['perso','Mes choix']].map(function(v){return '<span class="'+(included(x.id,v[0])?'in':'out')+'">'+v[1]+'</span>';}).join('');
+ var iv=byId('insVers');if(iv)iv.innerHTML=[['depose','Textes déposés'],['bp','Périmètre BP'],['an','Assemblée'],['perso','Mes choix']].map(function(v){return '<span class="'+(included(x.id,v[0])?'in':'out')+'">'+v[1]+'</span>';}).join('');
 }
 function select(id,o){o=o||{};var ch=state.sel!==id;state.sel=id;qa('tr.row').forEach(function(r){r.classList.toggle('sel',r.dataset.id===id);});buildInspector(ch&&!o.silent);if(!o.silent)renderBridge(false);if(o.open&&isSheet())byId('inspector').classList.add('open');save();}
 function closeSheet(){byId('inspector').classList.remove('open');}
@@ -2148,10 +2144,10 @@ function renderSauv(t){
 function renderLead(t){
  var D=cur.D,F=t.F,I=t.I,T=t.T,pop=state.r.pop||D.pop,rg=rangeOf(),miss=sauvMissing();
  byId('depLine').innerHTML='<b>'+D.nom+'</b>, '+F0.format(D.pop)+' habitants, '+decLabel(D.dec)+' d’indice de fragilité sociale. '+SCEN[state.scen].label+'.'+(SPECIAL[cur.code]?'<span class="special">'+SPECIAL[cur.code]+'</span>':'');
- var who=state.scen==='depose'?'Les textes déposés':(state.scen==='ord'?'Par ordonnance (texte initial du Gouvernement), les textes':(state.scen==='a49'?'Avec les textes engagés par 49.3 les 11 et 14 décembre, les textes':(state.scen==='bp'?'Au périmètre de BP Avocats, les textes déposés':(state.scen==='an'?'Avec les votes de l’Assemblée (sans effet juridique), les textes':(state.scen==='sen'?'Avec la version du Sénat (1re lecture), les textes':'Avec vos choix, les textes')))));
+ var who=state.scen==='depose'?'Les textes déposés':(state.scen==='ord'?'Par ordonnance (texte initial du Gouvernement), les textes':(state.scen==='a49'?'Avec le budget adopté, les mesures':(state.scen==='bp'?'Au périmètre de BP Avocats, les textes déposés':(state.scen==='an'?'Avec les votes de l’Assemblée (sans effet juridique), les textes':(state.scen==='sen'?'Avec la version du Sénat (1re lecture), les textes':'Avec vos choix, les mesures')))));
  var hl=byId('headline');
- if(Math.abs(F)<0.05)hl.textContent=who+' laisseraient l’épargne brute 2027 presque inchangée.';
- else{hl.innerHTML=esc(who+(F<0?' réduiraient':' augmenteraient')+' l’épargne brute 2027 d’environ ')+'<span class="num" id="hlNum"></span>\u00a0M€.';tweenNum(byId('hlNum'),Math.abs(F),function(v){return F1.format(v);},520);}
+ if(Math.abs(F)<0.05)hl.textContent=who+' laissent l’épargne brute 2027 presque inchangée.';
+ else{hl.innerHTML=esc(who+(F<0?' réduisent':' augmentent')+' l’épargne brute 2027 d’environ ')+'<span class="num" id="hlNum"></span>\u00a0M€.';tweenNum(byId('hlNum'),Math.abs(F),function(v){return F1.format(v);},520);}
  var tot=(T<0?'L’effet total est une perte d’environ ':'L’effet total est un gain d’environ ')+F1.format(Math.abs(T))+'\u00a0M€ ('+F1.format(Math.abs(T)*1e6/pop)+'\u00a0€ par habitant)';
  byId('lede').innerHTML=esc((I<-0.04?'S’y ajoute une baisse du FCTVA d’investissement d’environ '+F1.format(-I)+'\u00a0M€, à financer par l’emprunt. ':'')+tot+', dans une fourchette de '+m(rg.lo,1)+' à '+m(rg.hi,1)+'\u00a0M€.')+
   (miss?' <span class="hors">HORS FONDS DE SAUVEGARDE (donnée non publiée par département) : <button class="linkbtn" type="button" data-page="donnees">à renseigner</button>.</span>':'');
@@ -2260,7 +2256,7 @@ function mapColors(vals){
  return {br:br,col:function(v){if(v>=0){return v<5?PC[0]:(v<15?PC[1]:PC[2]);}var a=-v,i=0;while(i<4&&a>br[i])i++;return NC[i];},NC:NC,PC:PC};
 }
 function renderMap(){
- var E=natEffort(state?state.scen:'depose'),vals=DATA.deps.map(function(d){return E[d.code].hab;}),C=mapColors(vals);
+ var E=natEffort(state?state.scen:'a49'),vals=DATA.deps.map(function(d){return E[d.code].hab;}),C=mapColors(vals);
  var svg=byId('map'),W=GEO.w,H=GEO.h,IS=GEO.inset,ix=W+16,iy=14;
  if(!svg.dataset.built){
   var s='<defs><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="var(--tint-2)"/><line x1="0" y1="0" x2="0" y2="5" stroke="var(--rule-2)" stroke-width="2"/></pattern></defs>';GEO.shapes.forEach(function(sh){s+='<path data-c="'+sh.c+'" d="'+sh.d+'"/>';});
@@ -2275,7 +2271,7 @@ function renderMap(){
  paintMap();
 }
 function paintMap(){
- var E=natEffort(state?state.scen:'depose'),vals=DATA.deps.filter(function(d){return !SPECIAL[d.code];}).map(function(d){return E[d.code].hab;}),C=mapColors(vals);
+ var E=natEffort(state?state.scen:'a49'),vals=DATA.deps.filter(function(d){return !SPECIAL[d.code];}).map(function(d){return E[d.code].hab;}),C=mapColors(vals);
  qa('#map path').forEach(function(p){var c=p.dataset.c,e=E[c],sp=!!SPECIAL[c];p.classList.toggle('spec',sp);p.style.fill=sp?'':(e?C.col(e.hab):'var(--tint-2)');p.classList.toggle('sel',cur.chosen&&(c===cur.code||(cur.code==='MET69'&&c==='69')));});
  var lab=function(v){return F0.format(v);};
  byId('mapScale').innerHTML='<span>Effort par habitant, en euros</span>'+C.NC.map(function(c,i){var a=i===0?'moins de '+lab(C.br[0]):(i===4?'plus de '+lab(C.br[3]):lab(C.br[i-1])+' à '+lab(C.br[i]));return '<span><i style="background:'+c+'"></i>'+a+'</span>';}).join('')+'<span><i style="background:'+C.PC[1]+'"></i>gain</span><span><i style="background:repeating-linear-gradient(45deg,var(--rule-2) 0 2px,transparent 2px 5px);border:1px solid var(--rule-2)"></i>statut particulier</span>';
@@ -2286,7 +2282,7 @@ function paintMap(){
 function renderFrCard(code){
  var box=byId('frCard');
  if(!code||!DEPS[code]){box.innerHTML='<h2 style="font-size:16px">Choisissez votre département</h2><p class="sub">Survolez la carte, cliquez un département, ou utilisez le bouton « Département » en haut.</p><button class="btn pri" type="button" id="frPick" style="margin-top:14px">Choisir dans la liste</button>';return;}
- var E=natEffort(state?state.scen:'depose'),D=DEPS[code],e=E[code],sp=SPECIAL[code];
+ var E=natEffort(state?state.scen:'a49'),D=DEPS[code],e=E[code],sp=SPECIAL[code];
  var cmpL=DATA.deps.filter(function(d){return !SPECIAL[d.code];}),rk=cmpL.slice().sort(function(a,b){return E[a.code].hab-E[b.code].hab;}).map(function(d){return d.code;}).indexOf(code)+1;
  box.innerHTML='<div class="sub" style="margin:0">'+depCode(D)+'</div><h2 style="font-size:20px;color:var(--ink)">'+D.nom+'</h2><div class="big '+cls(e.T)+'"><span id="frBig"></span>\u00a0€</div><div class="meta">par habitant, soit '+mM1(e.T)+' ; '+rk+(rk===1?'er':'e')+' département le plus touché sur '+DATA.deps.length+'.</div><button class="btn pri" type="button" data-open="'+code+'" style="margin-top:14px">Simuler ce département</button>';
  tweenNum(byId('frBig'),e.hab,function(v){return m(v,1);},420);
@@ -2359,7 +2355,7 @@ function sensList(){
 }
 function renderSens(){
  var L=sensList();sensCache=L;
- if(!L.length){byId('sens').innerHTML='<div class="empty">Aucune hypothèse sensible dans la version affichée.</div>';return;}
+ if(!L.length){byId('sens').innerHTML='<div class="empty">Aucune hypothèse sensible.</div>';return;}
  var mx=Math.max.apply(null,L.map(function(x){return Math.abs(x.delta);}));
  byId('sens').innerHTML=L.map(function(x){return '<div class="srow"><div class="lab">'+x.label+'<small>'+x.detail+'</small></div><div class="strack" aria-hidden="true"><b class="'+(x.delta<0?'neg':'pos')+'" style="width:'+(Math.abs(x.delta)/mx*50).toFixed(1)+'%"></b></div><div class="val num '+cls(x.delta)+'">'+mM1(x.delta)+'</div><button class="btn" type="button" data-sens="'+x.id+'">Appliquer</button></div>';}).join('');
 }
@@ -2421,7 +2417,7 @@ function renderBpRec(){
  h+='<ul class="bpnote">';
  if(Math.abs(ef)>=0.05)h+='<li><b>FCTVA, écart de '+m(ef,2)+' M€.</b> Base de dépenses : '+F1.format(bT)+' M€ dans l’outil'+(pf.fa>0?' (prévision saisie)':'')+' contre '+F1.format(bB)+' M€ implicites chez BP Avocats, soit '+m(eBase,2)+' M€. Part gardant le taux de 16,404 % : '+F1.format(s)+' % dans l’outil, '+F0.format(BP_PART)+' % chez BP Avocats pour tous les départements, soit '+m(ePart,2)+' M€.</li>';
  var et=amount(A.tva)+b.tva,tp=state.p.tva,tl=tp.g<=0?0:tp.g-Math.max(0,tp.g-tp.i),tb=D.tfpb26+(D.cvae26||0);
- if(Math.abs(et)>=0.1&&tb>0)h+='<li><b>Écrêtement de TVA, écart de '+m(et,2)+'\u00a0M€.</b> BP Avocats applique à la fraction de foncier bâti et de CVAE ('+F1.format(tb)+'\u00a0M€) un taux implicite de '+F2.format(b.tva/tb*100)+'\u00a0%. L’outil retient par défaut la lecture du Comité des finances locales : '+F1.format(tl)+'\u00a0% d’une fraction de '+F1.format(tp.base)+'\u00a0M€. L’écart est le plus fort pour les départements à forte CVAE ; la page Scénarios propose les deux lectures.</li>';
+ if(Math.abs(et)>=0.1&&tb>0)h+='<li><b>Écrêtement de TVA, écart de '+m(et,2)+'\u00a0M€.</b> BP Avocats applique à la fraction de foncier bâti et de CVAE ('+F1.format(tb)+'\u00a0M€) un taux implicite de '+F2.format(b.tva/tb*100)+'\u00a0%. L’outil retient par défaut la lecture du Comité des finances locales : '+F1.format(tl)+'\u00a0% d’une fraction de '+F1.format(tp.base)+'\u00a0M€. L’écart est le plus fort pour les départements à forte CVAE ; la page « Calendrier et hypothèses » propose les deux lectures.</li>';
  var o=fctvaNational();
  if(o.n&&Math.abs(o.eBase+o.ePart)>1)h+='<li><b>Sur les '+o.n+' départements comparables</b> (hors statuts particuliers), l’outil chiffre le FCTVA à '+m(o.outil,0)+' M€ contre '+m(o.bp,0)+' M€ chez BP Avocats : '+m(o.ePart,0)+' M€ de l’écart viennent de la part gardant le taux de 16,404 % (médiane de '+F1.format(META.tend.voirie)+' % dans l’outil), et '+m(o.eBase,0)+' M€ de la base de dépenses.</li>';
  h+='<li>Qui a raison sur cette part ? Les textes publiés ne le tranchent pas : cela dépend du périmètre exact des dépenses qui gardent le taux de 16,404 % (voirie, transition écologique). Votre service financier peut le trancher en isolant ces dépenses dans son programme d’investissement, puis en saisissant la prévision de FCTVA 2027 (Vos données, FCTVA).</li>';
@@ -2432,7 +2428,7 @@ function renderBpRec(){
 function testReport(){
  var D=cur.D,t=totals(),rg=rangeOf(),tj=trajectory(t.F),P=prospective(),last=P[P.length-1],L=[];
  L.push('COMPTE RENDU DE TEST — Simulateur PLF et PLFSS 2027 des départements');
- L.push('Date : '+new Date().toLocaleDateString('fr-FR')+' · Département : '+D.nom+' ('+depCode(D)+') · Version du texte : '+SCEN[state.scen].label+' · état des textes vérifié le '+isoD(ETAT.date).toLocaleDateString('fr-FR'));
+ L.push('Date : '+new Date().toLocaleDateString('fr-FR')+' · Département : '+D.nom+' ('+depCode(D)+') · '+SCEN[state.scen].label+' · état des textes vérifié le '+isoD(ETAT.date).toLocaleDateString('fr-FR'));
  L.push('');
  L.push('RÉSULTAT DE L’OUTIL');
  L.push('Effet total 2027 : '+m(t.T,2)+' M€ (fourchette '+m(rg.lo,1)+' à '+m(rg.hi,1)+'), dont fonctionnement '+m(t.F,2)+' M€ et FCTVA d’investissement '+m(t.I,2)+' M€');
@@ -2532,12 +2528,11 @@ function renderNote(){
  if(!byId('noteBody'))return;
  var D=cur.D,t=totals(),rg=rangeOf(),tj=trajectory(t.F),P=prospective(),r=state.r,s=solidity(),today=new Date();
  var dateS=today.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
- var h='<div class="nh"><h1>Effet du PLF et du PLFSS 2027 sur le budget du département : '+D.nom+'</h1><p>Note établie le '+dateS+' avec le simulateur départemental. Version du texte : '+SCEN[state.scen].label+' (état des textes vérifié le '+dFrA(ETAT.date)+' : PLFSS : adopté au Sénat le 18 novembre, puis 49.3 à l’Assemblée en nouvelle lecture les 8, 11 et 14 décembre (motions de censure rejetées les 11, 14 et 16) ; PLF : adopté au Sénat le 9 décembre (188 voix contre 123), échec de la commission mixte paritaire le même soir, 49.3 sur la partie recettes le 11 décembre (adoptée le 14 après le rejet des motions de censure), puis sur la partie dépenses le 14 décembre ; textes adoptés en nouvelle lecture le 16 (motions de censure rejetées) et rejetés par le Sénat le même jour ; derniers 49.3 en lecture définitive le 16 au soir, ultimes motions de censure le 18 décembre à 16 h, adoption définitive attendue). '+({an:'Cette version n’a plus d’effet juridique : elle montre ce que le Sénat ou la commission mixte paritaire pourraient reprendre. ',ord:'Cette lecture suppose une ordonnance de l’article 47, voie jamais utilisée et contestée : les chiffres sont ceux de la copie du Gouvernement. ',a49:'Lecture 49.3 : textes engagés les 11 et 14 décembre (FCTVA rétabli, CPEB au niveau initial restituée en 2028, fonds de sauvegarde non abondé, CNRACL à 3 points) ; borne favorable sur la version du Sénat. '}[state.scen]||'')+'Montants en millions d’euros, arrondis à 0,1.</p></div>';
+ var h='<div class="nh"><h1>Effet du PLF et du PLFSS 2027 sur le budget du département : '+D.nom+'</h1><p>Note établie le '+dateS+' avec le simulateur départemental. '+SCEN[state.scen].label+' (état des textes vérifié le '+dFrA(ETAT.date)+' : PLF et PLFSS 2027 adoptés par 49.3 en nouvelle lecture le 16 décembre ; lecture définitive le 18 décembre (ultimes motions de censure à 16 h), puis Conseil constitutionnel s’il est saisi et promulgation : le texte ne peut plus être modifié). '+({an:'Cette version n’a plus d’effet juridique : elle montre ce que le Sénat ou la commission mixte paritaire pourraient reprendre. ',ord:'Cette lecture suppose une ordonnance de l’article 47, voie jamais utilisée et contestée : les chiffres sont ceux de la copie du Gouvernement. ',a49:'Lecture 49.3 : textes engagés les 11 et 14 décembre (FCTVA rétabli, CPEB au niveau initial restituée en 2028, fonds de sauvegarde non abondé, CNRACL à 3 points) ; borne favorable sur la version du Sénat. '}[state.scen]||'')+'Montants en millions d’euros, arrondis à 0,1.</p></div>';
  var Lc=lecture(),popN=r.pop||D.pop;
- h+='<div class="retenir"><b>À retenir</b><ul><li>Effet estimé sur 2027 : <b>'+m(t.T,1)+'\u00a0M€</b> ('+m(t.T*1e6/popN,1)+'\u00a0€ par habitant), fourchette de '+m(rg.lo,1)+' à '+m(rg.hi,1)+'\u00a0M€, dont '+m(t.F,1)+'\u00a0M€ sur l’épargne brute.</li><li>Rien n’est voté. '+esc(prochaineTxt())+' Mode d’adoption inconnu : accord en commission mixte paritaire, 49.3, loi spéciale ou ordonnance (jamais utilisée).</li><li>Lecture prudente : la copie du Gouvernement ('+m(Lc.g.t.T,1)+'\u00a0M€). Les votes de l’Assemblée ('+m(Lc.a.t.T,1)+'\u00a0M€) n’ont plus d’effet juridique.</li></ul></div>';
+ h+='<div class="retenir"><b>À retenir</b><ul><li>Effet estimé sur 2027 : <b>'+m(t.T,1)+'\u00a0M€</b> ('+m(t.T*1e6/popN,1)+'\u00a0€ par habitant), fourchette de '+m(rg.lo,1)+' à '+m(rg.hi,1)+'\u00a0M€, dont '+m(t.F,1)+'\u00a0M€ sur l’épargne brute.</li><li>Budget adopté par 49.3 ; lecture définitive le 18 décembre. '+esc(prochaineTxt())+' Les montants de chaque département restent à notifier.</li></ul></div>';
  h+='<h2>Le résultat</h2><div class="big '+cls(t.T)+'">'+m(t.T,1)+'\u00a0M€</div><p style="margin:0;font-size:14px">Effet total 2027, dans une fourchette de '+m(rg.lo,1)+' à '+m(rg.hi,1)+'\u00a0M€. Dont '+m(t.F,1)+'\u00a0M€ sur la section de fonctionnement et '+m(t.I,1)+'\u00a0M€ sur le FCTVA d’investissement.'+' Solidité du chiffrage : '+F0.format(s.solide)+' % du résultat repose sur des données saisies, établies ou étayées.</p>'+(sauvMissing()?'<p class="hors" style="display:block;margin:10px 0 0;padding:8px 10px">ATTENTION : ce résultat ne comprend pas le fonds de sauvegarde 2026, non renseigné. Si le département en a bénéficié, la perte réelle est plus lourde.</p>':'');
  h+='<div class="grid3"><div><div class="k">Épargne brute 2027 projetée</div><div class="v">'+(tj.ep<0?m(tj.ep,1):F1.format(tj.ep))+'\u00a0M€</div></div><div><div class="k">Taux d’épargne brute 2027</div><div class="v">'+pct(tj.tx,1)+'</div></div><div><div class="k">Capacité de désendettement 2027</div><div class="v">'+(isFinite(tj.cd)?F1.format(tj.cd)+' ans':'—')+'</div></div></div>';
- h+='<h2>Trois lectures du même texte</h2><table><thead><tr><th>Lecture</th><th>Effet 2027</th><th>Épargne brute 2027</th><th>Désendettement 2027</th></tr></thead><tbody>'+[['Copie du Gouvernement (référence prudente)',Lc.g],['Périmètre BP Avocats (repère de comparaison)',Lc.bp],['Votes de l’Assemblée (sans effet juridique)',Lc.a]].map(function(x){return '<tr><td>'+x[0]+'</td><td class="'+cls(x[1].t.T)+'">'+m(x[1].t.T,1)+'\u00a0M€</td><td>'+F1.format(x[1].tj.ep)+'\u00a0M€</td><td>'+(isFinite(x[1].tj.cd)?F1.format(x[1].tj.cd)+' ans':'—')+'</td></tr>';}).join('')+'</tbody></table>';
  h+='<h2>Les mesures retenues</h2><table><thead><tr><th>Mesure</th><th>Texte</th><th>Fiabilité</th><th>2027</th></tr></thead><tbody>'+cur.MEAS.filter(function(ms){return included(ms.id)&&Math.abs(amount(ms))>=0.05;}).map(function(ms){var a=amount(ms);return '<tr><td>'+ms.title+(measLocal(ms)?' (vos données)':'')+'</td><td>'+ms.ref+'</td><td>'+FIAB[ms.fiab]+'</td><td class="'+cls(a)+'">'+m(a,1)+'</td></tr>';}).join('')+'<tr><td><b>Total</b></td><td></td><td></td><td class="'+cls(t.T)+'"><b>'+m(t.T,1)+'</b></td></tr></tbody></table>';
  h+='<h2>La trajectoire 2027-2029</h2><table><thead><tr><th>M€</th>'+P.map(function(y){return '<th>'+y.y+'</th>';}).join('')+'</tr></thead><tbody>'+
   [['Épargne brute',function(y){return y.eb<0?m(y.eb,1):F1.format(y.eb);}],['Épargne nette',function(y){return y.en<0?m(y.en,1):F1.format(y.en);}],['Emprunt d’équilibre',function(y){return F1.format(y.emprunt);}],['Encours de dette',function(y){return F1.format(y.dette);}],['Capacité de désendettement',function(y){return isFinite(y.cd)?F1.format(y.cd)+' ans':'—';}],['Économies pour '+F0.format(r.cibleCd)+' ans de capacité',function(y){return y.effortCd>0.05?F1.format(y.effortCd):'cible tenue';}]].map(function(x){return '<tr><td>'+x[0]+'</td>'+P.map(function(y){return '<td>'+x[1](y)+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table>';
@@ -2546,7 +2541,7 @@ function renderNote(){
  h+='<h2>Données propres au département</h2>'+(loc.length?'<ul>'+loc.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>':'<p style="font-size:13.5px;color:var(--ink-2)">Aucune : la note repose sur les seules données publiques. Le fonds de sauvegarde 2026 et le FCTVA de fonctionnement ne sont pas pris en compte.</p>');
  var vgl=vigilance().filter(function(x){return x.n!=='info';}).slice(0,6);
  if(vgl.length)h+='<h2>Points de vigilance</h2><ul class="vig">'+vgl.map(function(x){return '<li class="'+x.n+'">'+esc(x.t)+'</li>';}).join('')+'</ul>';
- h+='<h2>Sources et limites</h2><ul class="src"><li>BP Avocats, chiffrage du PLF 2027 par département (data.gouv.fr, texte déposé, Licence Ouverte 2.0) ; OFGL, comptes 2022-2025 et dotations 2025-2026 des départements ; textes du PLF n° 3210, du PLFSS 2027 et décret n° 2025-86 ; Constitution (articles 47, 47-1 et 49) et LOLF (article 45) sur Légifrance ; calendrier : Public Sénat et NosParlementaires.</li><li>Estimations sur des textes en navette : elles ne valent pas notification. Les montants répartis au prorata d’une enveloppe nationale (DTCE, pacte des solidarités, APA, CSG, ajouts de l’Assemblée) attendent les notifications.</li><li>La prospective projette des tendances : elle n’intègre ni décision nouvelle ni retournement conjoncturel.</li></ul>';
+ h+='<h2>Sources et limites</h2><ul class="src"><li>BP Avocats, chiffrage du PLF 2027 par département (data.gouv.fr, texte déposé, Licence Ouverte 2.0) ; OFGL, comptes 2022-2025 et dotations 2025-2026 des départements ; textes du PLF n° 3210, du PLFSS 2027 et décret n° 2025-86 ; Constitution (articles 47, 47-1 et 49) et LOLF (article 45) sur Légifrance ; calendrier : Public Sénat et NosParlementaires.</li><li>Estimations : elles ne valent pas notification. Les montants répartis au prorata d’une enveloppe nationale (DTCE, pacte des solidarités, APA, CSG, concours PCH) attendent les notifications.</li><li>La prospective projette des tendances : elle n’intègre ni décision nouvelle ni retournement conjoncturel.</li></ul>';
  byId('noteBody').innerHTML=h;
 }
 /* ===== Profil financier : chaque repère situé parmi les départements ===== */
@@ -2614,7 +2609,7 @@ function renderAll(o){try{renderTrace();renderChips();}catch(_e){}
  qa('.nav [data-page]').forEach(function(b){var need=['resultat','donnees','scenarios','prospective','perspective','note','presse','profil'].indexOf(b.dataset.page)>=0;b.setAttribute('aria-disabled',String(need&&!cur.chosen));});
  qa('.nav [data-page="france"]').forEach(function(b){b.classList.toggle('done',cur.chosen);});
  byId('sum').hidden=!cur.chosen;byId('mobsum').style.visibility=cur.chosen?'visible':'hidden';
- byId('foot').innerHTML='État des textes vérifié le '+dFrA(ETAT.date)+'. Montants arrondis à 0,1 M€. Données : BP Avocats (Licence Ouverte 2.0), OFGL et IGN, extraites le '+META.genere.split('-').reverse().join('/')+'. Estimations sur des textes en navette : elles ne valent pas notification. Aucune donnée saisie ne quitte votre navigateur. Outil gratuit, sans collecte de données.'+(AUTEUR?' Auteur : '+esc(AUTEUR)+'.':'');
+ byId('foot').innerHTML='État des textes vérifié le '+dFrA(ETAT.date)+'. Montants arrondis à 0,1 M€. Données : BP Avocats (Licence Ouverte 2.0), OFGL et IGN, extraites le '+META.genere.split('-').reverse().join('/')+'. Estimations : elles ne valent pas notification. Aucune donnée saisie ne quitte votre navigateur. Outil gratuit, sans collecte de données.'+(AUTEUR?' Auteur : '+esc(AUTEUR)+'.':'');
  save();
 }
 function setScen(s){state.scen=s;renderAll({anim:true,map:true});}
@@ -2649,7 +2644,7 @@ function presseData(){
   {k:'cnracl',l:'Hausse des cotisations retraite des agents (CNRACL, décret de 2025)',v:a('cnracl')},
   {k:'cpeb',l:'Contribution à l’effort budgétaire (CPEB)',v:a('cpeb')},
   {k:'autres',l:'Autres ponctions (DILICO, DTCE, pacte des solidarités)',v:a('dilico')+a('dtce')+a('pacte')},
-  {k:'apa',l:'Recentrage de l’APA à domicile (moindres dépenses, moins la part reprise par l’État)',v:a('apa')+a('apac')},
+  {k:'apa',l:'Recentrage de l’APA à domicile (moindres dépenses, moins la part reprise par la CNSA)',v:a('apa')+a('apac')},
   {k:'csg',l:'CSG affectée, moins la baisse des concours CNSA',v:a('csg')+a('csgc')},
   {k:'pch',l:'Hausse du concours de la CNSA pour la PCH',v:a('pchc')},
   {k:'urgence',l:'Aide exceptionnelle de l’article 86 (montant saisi)',v:a('urgence')},
@@ -2673,7 +2668,7 @@ function presseChapo(x){
  if(x.t.T>-0.5)return 'Dans la version « '+SCEN[x.sc].label+' », l’effet net pour '+x.E.n+' est de '+m(x.t.T,1)+' M€.'+(x.sc==='an'?' Cette version n’a plus d’effet juridique : elle montre ce que le Parlement pourrait reprendre.':'');
  var tot=frNb(x.T,1)+' M€';
  var intro={
-  a49:'Avec le texte engagé par le Gouvernement (49.3 des 11 et 14 décembre) et la hausse des cotisations retraite décidée par décret, '+x.E.n+' perd '+tot+' en 2027.',
+  a49:'Les budgets 2027 de l’État et de la Sécurité sociale, adoptés par 49.3, et la hausse des cotisations retraite décidée par décret retirent '+tot+' '+x.E.a+' en 2027.',
   depose:'Le projet du Gouvernement retire '+tot+' au budget 2027 '+x.E.de+'.',
   sen:'Même dans la version du Sénat, la plus favorable aux départements, '+x.E.n+' perd '+tot+' en 2027.',
   ord:'Si le budget était adopté par ordonnance, sur la copie du Gouvernement, '+x.E.n+' perdrait '+tot+' en 2027.',
@@ -2703,7 +2698,7 @@ function presseTiles(x){
  if(x.F<0.05)return T;
  if(x.r12>0){var mR=x.F/x.r12*12,fe=x.parFoyer>0?Math.round(x.F*1e6/x.parFoyer/10)*10:0;
   T.push({tt:'Insertion – RSA',eq:dureeTxt(mR)+' d’allocations',p:(fe>0?'ou une année d’allocations pour environ <b>'+F0.format(fe)+' foyers</b>. ':'')+(x.foy>0?F0.format(x.foy)+' foyers allocataires ('+(x.rc.mois?moisAnFr(x.rc.mois):'2026')+(x.rc.foyGl!=null?', '+(x.rc.foyGl>=0?'+':'')+frNb(x.rc.foyGl,1)+' % en un an':'')+'), ':'')+frNb(x.r12,1)+' M€ versés sur 12 mois'+(x.rc.r12?' (Cnaf)':' (compte 2025)')+'.'});}
- if(c.apa>0)T.push({tt:'Personnes âgées – APA',eq:dureeTxt(x.F/c.apa*12)+' d’APA',p:'Dépense 2025 : '+frNb(c.apa,1)+' M€'+(h15.apa>0?', en hausse de '+pct((c.apa/h15.apa-1)*100,0)+' depuis 2015':'')+'.'+(x.apaBrut>0.05?' Le PLFSS réduit aussi l’APA à domicile : ≈ '+frNb(x.apaBrut,1)+' M€ d’aide en moins (mesure non définitive).':'')});
+ if(c.apa>0)T.push({tt:'Personnes âgées – APA',eq:dureeTxt(x.F/c.apa*12)+' d’APA',p:'Dépense 2025 : '+frNb(c.apa,1)+' M€'+(h15.apa>0?', en hausse de '+pct((c.apa/h15.apa-1)*100,0)+' depuis 2015':'')+'.'+(x.apaBrut>0.05?' Le budget de la Sécurité sociale recentre aussi l’APA à domicile : environ '+frNb(x.apaBrut,1)+' M€ d’aide en moins (décret à paraître).':'')});
  if(c.pch>0)T.push({tt:'Handicap – PCH',eq:dureeTxt(x.F/c.pch*12)+' de PCH',p:'Dépense 2025 : '+frNb(c.pch,1)+' M€'+(h15.pch>0?', '+frNb(c.pch/h15.pch,1)+' fois le niveau de 2015 ('+frNb(h15.pch,1)+' M€)':'')+'.'});
  if(c.sdis>0)T.push({tt:'Secours – SDIS',eq:dureeTxt(x.F/c.sdis*12)+' de contribution',p:'au service d’incendie et de secours : '+frNb(c.sdis,1)+' M€ en 2025.'});
  if(c.perso>0)T.push({tt:'Agents',eq:pct(x.F/c.perso*100,1)+' des frais de personnel',p:'Frais de personnel 2025 : '+frNb(c.perso,1)+' M€, dont la hausse des cotisations retraite (CNRACL) comprise dans la perte.'});
@@ -2727,10 +2722,10 @@ function renderPresse(){
  if(!(c.eb>0)&&!(x.ep>0)){el.innerHTML='<p>Les comptes 2025 '+esc(E.de)+' ne sont pas publiés dans les données de l’outil : le communiqué ne peut pas être chiffré. Renseignez l’épargne de référence dans « Vos données ».</p>';return;}
  var today=new Date(),dateS=today.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}),h22=h['2022']||{};
  var o=alertesPresse(x)+'<div class="cp-top"><span class="cp-draft">Projet – à valider avant diffusion</span><span class="cp-org">'+esc(E.org)+' · Communiqué de presse · '+dateS+'</span></div>';
- o+='<div class="cp-kick">Projet de loi de finances et de financement de la Sécurité sociale 2027</div>';
+ o+='<div class="cp-kick">Budgets 2027 de l’État et de la Sécurité sociale</div>';
  o+='<h2 class="cp-t">'+esc(presseTitre(x))+'</h2>';
  o+='<p class="chapo">'+esc(presseChapo(x))+'</p>';
- o+='<div class="hero"><div class="n">'+m(x.t.T,1)+'<small> M€</small></div><p><b>Effet sur le budget 2027</b>, par rapport aux règles en vigueur et aux recettes de 2026 (version : '+esc(SCEN[x.sc].label)+'). '+(x.F>=0.05&&x.ep>0?'Dont <b>'+frNb(x.F,1)+' M€</b> sur le fonctionnement, soit <b>'+pct(x.F/x.ep*100,1)+'</b> de l’'+x.epLab+' ('+frNb(x.ep,1)+' M€). ':'')+(cur.D.pop>0?'Soit '+m(x.t.T*1e6/cur.D.pop,0)+' € par habitant. ':'')+'Fourchette : '+m(x.rg.lo,1)+' M€ (hypothèses défavorables cumulées) à '+m(x.rg.hi,1)+' M€ ('+(x.sc==='a49'?'version du Sénat':'hypothèses favorables')+').</p></div>';
+ o+='<div class="hero"><div class="n">'+m(x.t.T,1)+'<small> M€</small></div><p><b>Effet sur le budget 2027</b>, par rapport aux règles en vigueur et aux recettes de 2026. '+(x.F>=0.05&&x.ep>0?'Dont <b>'+frNb(x.F,1)+' M€</b> sur le fonctionnement, soit <b>'+pct(x.F/x.ep*100,1)+'</b> de l’'+x.epLab+' ('+frNb(x.ep,1)+' M€). ':'')+(cur.D.pop>0?'Soit '+m(x.t.T*1e6/cur.D.pop,0)+' € par habitant. ':'')+'</p></div>';
  o+='<div class="two"><div><h3>Ce que perd '+esc(E.inst)+' en 2027</h3><table class="pl"><tbody>'+x.L.map(function(r){return '<tr><td>'+r.l+'</td><td class="v '+cls(r.v)+'">'+m(r.v,1)+' M€</td></tr>';}).join('')+'<tr class="tot"><td>Total</td><td class="v '+cls(x.t.T)+'">'+m(x.t.T,1)+' M€</td></tr></tbody></table>'+(x.sauvVide&&included('sauv')?'<p class="ph" style="font-size:12px;margin-top:6px">Fonds de sauvegarde perçu en 2026 non saisi (compte 7358) : la perte est sous-estimée si le département en a bénéficié.</p>':'')+'</div>';
  var ratio=h22.eb>0&&c.eb>0?h22.eb/c.eb:0;
  o+='<div><h3>'+(ratio>=1.2?'Une épargne déjà divisée par '+frNb(ratio,1).replace(/,0$/,'')+' depuis 2022':'L’épargne brute depuis 2019')+'</h3>'+epargneSvg(x)+'<p style="font-size:12.5px;margin:4px 0 0;color:var(--ink-2)">Épargne brute (M€) : ce qui reste chaque année pour investir et rembourser la dette.'+(h22.eb!=null?' 2022 : '+frNb(h22.eb,1)+' M€ ;':'')+' 2025 : '+frNb(c.eb,1)+' M€ (réalisés, OFGL)'+(x.epSaisie?' ; référence saisie : '+frNb(x.ep,1)+' M€ (pointillés)':'')+'.</p></div></div>';
@@ -2741,15 +2736,12 @@ function renderPresse(){
  o+='<h3>Fonds d’urgence et CPEB : où en est '+esc(E.inst)+' ?</h3><div class="statrow">';
  o+='<div class="stat"><b class="lab">Fonds d’urgence (fonds de sauvegarde)</b><span class="verdict mid">'+(x.m26>0?'Bénéficiaire en 2026':'Non saisi')+'</span><ul>'+
   '<li><b>2026 :</b> '+(x.m26>0?frNb(x.m26,1)+' M€ saisis (compte 7358), dont '+frNb(exc,1)+' M€ d’abondement exceptionnel (enveloppe nationale de 600 M€).':'montant perçu à saisir dans « Vos données » (compte 7358) ; 58 départements bénéficiaires.')+'</li>'+
-  '<li><b>2027, Gouvernement :</b> aide de 100 M€ pour les départements « en difficulté » engagés dans un redressement ; critères par décret (art. 86).</li>'+
-  '<li><b>Sénat :</b> article supprimé ; fonds de sauvegarde alimenté par la CPEB des départements, 300 M€ au plus.</li>'+
-  '<li><b>49.3 du 14 décembre :</b> fonds non abondé, aides au cas par cas.</li>'+
+  '<li><b>2027 :</b> fonds non reconduit. Aides exceptionnelles aux départements « en difficulté » engagés dans un redressement : enveloppe annoncée de 100 M€, attribuée au cas par cas (article 86).</li>'+
   '<li>'+(x.urg>0.05?'Aide saisie : '+frNb(x.urg,1)+' M€.':'Aucune aide comptée, par prudence.')+'</li></ul></div>';
  var dec=cur.D.dec,dt=(META.decTaux||{})[String(dec)];
- o+='<div class="stat"><b class="lab">CPEB (contribution progressive à l’effort budgétaire)</b><span class="verdict '+(x.cpebV<-0.05?'ko':'ok')+'">'+(x.cpebV<-0.05?'Due : '+frNb(-x.cpebV,1)+' M€':'Non contributeur dans cette version')+'</span><ul>'+
-  '<li><b>Gouvernement :</b> taux nul pour les départements les plus fragiles (déciles 7 à 10 de l’indice de fragilité sociale), jusqu’à 2 % pour les autres. '+(dec?cap1(E.n)+' est classé au '+decLabel(dec)+(dt!=null?' (taux moyen '+pct(dt,2)+')':'')+' selon BP Avocats.':'')+'</li>'+
-  '<li><b>Sénat :</b> '+(x.cpebSen<-0.05?frNb(-x.cpebSen,1)+' M€ (taux plafonné à 1 %).':'0 € (taux nul dès le 6e décile).')+'</li>'+
-  '<li><b>49.3 du 14 décembre :</b> niveau initial, restituée en 2028.</li>'+
+ o+='<div class="stat"><b class="lab">CPEB (contribution progressive à l’effort budgétaire)</b><span class="verdict '+(x.cpebV<-0.05?'ko':'ok')+'">'+(x.cpebV<-0.05?'Due : '+frNb(-x.cpebV,1)+' M€':'Non contributeur')+'</span><ul>'+
+  '<li><b>Barème :</b> taux nul pour les départements les plus fragiles (déciles 7 à 10 de l’indice de fragilité sociale), jusqu’à 2 % pour les autres. '+(dec?cap1(E.n)+' est classé au '+decLabel(dec)+(dt!=null?' (taux moyen '+pct(dt,2)+')':'')+' selon BP Avocats.':'')+'</li>'+
+  '<li><b>Texte adopté :</b> prélevée en 2027, reversée à 90 % en 2028 (article 87).</li>'+
   '<li>L’indice de fragilité sociale 2026, qui fixe le rang, n’est pas publié.</li></ul></div></div>';
  o+='<h3>Les messages</h3><ul class="pts">';
  if(h22.eb>0&&c.eb>0)o+='<li><b>'+esc(cap1(E.inst))+' a déjà absorbé le choc :</b> une épargne brute passée de '+frNb(h22.eb,0)+' M€ en 2022 à '+frNb(c.eb,0)+' M€ en 2025.</li>';
@@ -2757,10 +2749,10 @@ function renderPresse(){
  o+='<li><b>Ce que demande '+esc(E.inst)+' :</b> <span class="ph">[demandes à rédiger par le cabinet]</span></li></ul>';
  o+='<div class="quote"><span class="ph">[Citation de l’exécutif, à rédiger et à valider par le cabinet]</span></div>';
  o+='<p style="font-size:12px;margin:4px 0 0"><b>Contact presse :</b> <span class="ph">[direction de la communication]</span></p>';
- o+='<div class="src"><b>Sources et méthode.</b> Chiffrage : simulateur PLF/PLFSS 2027 des départements, version du texte « '+esc(SCEN[x.sc].label)+' », état des textes au '+dFrA(ETAT.date)+'. Montants par rapport au droit en vigueur, arrondis à 0,1 M€.'+
+ o+='<div class="src"><b>Sources et méthode.</b> Chiffrage : simulateur PLF/PLFSS 2027 des départements, budget 2027 adopté, état des textes au '+dFrA(ETAT.date)+'. Montants par rapport au droit en vigueur, arrondis à 0,1 M€.'+
   ' Comptes 2015-2025 du budget principal : OFGL.'+(rc.mois?' Foyers et allocations RSA : Cnaf, données '+moisAnFr(rc.mois)+'.':'')+
   ' CPEB : évaluation préalable de l’article 37 du PLF ; BP Avocats (data.gouv.fr).'+
-  ' Article 86 du PLF ; Sénat, texte adopté le 9 décembre 2026 ; Assemblée nationale, amendements des 49.3 des 11 et 14 décembre 2026.</div>';
+  ' Loi de finances 2027 (articles 35, 84, 86 et 87) et loi de financement de la sécurité sociale 2027 (article 13), textes adoptés par l’Assemblée nationale le 16 décembre 2026.</div>';
  o+='<div class="rv noprint"><b>Avant diffusion (non imprimé)</b><ul>'+
   '<li>Vérifier le rejet des ultimes motions de censure du 18 décembre (adoption définitive), puis la décision du Conseil constitutionnel s’il est saisi.</li>'+
   '<li>Aides exceptionnelles retenues à la place du fonds de sauvegarde (enveloppe annoncée de 100 M€) : critères et bénéficiaires à confirmer avant de citer un chiffre.</li>'+
@@ -2801,7 +2793,7 @@ function openPicker(){
 }
 function closePicker(){byId('picker').hidden=true;byId('depBtn').setAttribute('aria-expanded','false');}
 function filterPicker(txt){
- var t=norm(txt.trim()),E=natEffort(state?state.scen:'depose');
+ var t=norm(txt.trim()),E=natEffort(state?state.scen:'a49');
  pickItems=DATA.deps.filter(function(d){return !t||norm(d.nom).indexOf(t)>=0||norm(depCode(d)).indexOf(t)===0;}).sort(function(a,b){var sa=t&&(norm(a.nom).indexOf(t)===0||norm(depCode(a))===t)?0:1,sb=t&&(norm(b.nom).indexOf(t)===0||norm(depCode(b))===t)?0:1;return sa-sb||a.code.localeCompare(b.code,'fr',{numeric:true});});
  pickIdx=0;
  byId('pickList').innerHTML=pickItems.length?pickItems.map(function(d,i){return '<li role="option" id="po-'+i+'" data-dep="'+d.code+'" aria-selected="'+(i===0)+'"><b>'+depCode(d)+' — '+d.nom+'</b><span>'+(SPECIAL[d.code]?'statut particulier':m(E[d.code].hab,0)+' €/hab.')+'</span></li>';}).join(''):'<li class="hint">Aucun département ne correspond.</li>';
@@ -2829,7 +2821,6 @@ var CAL=[
  {k:2,a:'2026-11-04',lab:'4 novembre',c:'rejet de la première partie du PLF',txt:'PLF : première partie rejetée par l’Assemblée (458 voix contre, aucune pour). La seconde partie n’est pas examinée.'},
  {k:3,a:'2026-11-09',b:'2026-11-18',lab:'9 au 18 novembre',c:'PLFSS adopté au Sénat',txt:'PLFSS adopté au Sénat le 18 novembre (201 voix contre 124) : cotisation CNRACL limitée à 40 % en 2027, 400 M€ de plus pour l’autonomie (fin de la minoration des concours CNSA, 100 M€ pour la PCH).'},
  {k:3,a:'2026-11-20',b:'2026-12-09',lab:'20 novembre au 9 décembre',c:'PLF adopté au Sénat',txt:'PLF au Sénat : première partie adoptée le 29 novembre (194 voix contre 119), ensemble adopté le 9 décembre (188 voix contre 123). Collectivités : CPEB ramenée à environ 1,5 Md€ (taux de 1 % à 0 % pour les départements, nul pour la moitié d’entre eux), baisse du FCTVA supprimée, écrêtement de TVA limité à 2027, étalement du DILICO rejeté. Effort des collectivités ramené de 5,5 à environ 2,2 Md€.'},
- {k:5,a:'2026-11-26',lab:'26 novembre',c:'fin du délai de 50 jours sur le PLFSS',txt:'Fin du délai de 50 jours de l’article 47-1 de la Constitution. Passé ce délai, le PLFSS « peut » être mis en œuvre par ordonnance : voie jamais utilisée, et contestée ici puisque l’Assemblée a rejeté le texte.'},
  {k:4,a:'2026-11-26',lab:'26 novembre',c:'échec de la commission mixte paritaire sur le PLFSS',txt:'Échec de la commission mixte paritaire sur le PLFSS. Nouveau rejet en commission à l’Assemblée le 2 décembre ; nouvelle lecture en séance depuis le 7 décembre.'},
  {k:5,a:'2026-12-02',lab:'2 décembre',c:'49.3 autorisé',txt:'Le Conseil des ministres autorise le recours au 49.3 sur le PLF et le PLFSS, sans en fixer la date. Le Premier ministre évoque un « 49.3 négocié » reprenant des apports des groupes.'},
  {k:5,a:'2026-12-08',lab:'8 décembre',c:'49.3 sur le PLFSS',txt:'Le Gouvernement engage sa responsabilité sur la première partie du PLFSS en nouvelle lecture. Motions de censure rejetées le 11 décembre (172 et 125 voix pour, 288 requises).'},
@@ -2838,9 +2829,8 @@ var CAL=[
  {k:5,a:'2026-12-14',lab:'14 décembre',c:'motions rejetées, 49.3 sur les dépenses',txt:'Quatre motions de censure rejetées (PLF : 125 et 166 voix ; PLFSS : 130 et 172 ; 288 requises) : la partie recettes du PLF et la deuxième partie du PLFSS sont considérées comme adoptées. Le Gouvernement engage aussitôt le 49.3 sur les parties dépenses. Amendements retenus pour les collectivités : CPEB à son niveau initial (2,4 Md€), restituée en 2028, seuil de 10 000 € ; fonds de sauvegarde non abondé, aides exceptionnelles à la place ; étalement du DILICO sur cinq ans rétabli ; taux de FCTVA de 16,404 % gardé pour la transition écologique, la voirie, certaines dépenses des bâtiments scolaires et des SDIS (comptes fixés par arrêté).'},
  {k:5,a:'2026-12-15',lab:'15 décembre',c:'texte officiel publié',txt:'L’Assemblée publie le texte sur lequel le Gouvernement a engagé sa responsabilité (seconde partie et ensemble du PLF). Il confirme les mesures retenues le 14 : CPEB (article 87) au barème de la copie initiale, seuil de 10 000 €, mise en réserve en 2027 et reversée en 2028 à 90 % aux contributeurs (10 % au fonds de péréquation des départements) ; aides exceptionnelles aux départements (article 86), sans montant dans la loi (enveloppe annoncée de 100 M€) ; DILICO reversé par cinquièmes jusqu’en 2031 (article 84).'},
  {k:5,a:'2026-12-16',lab:'16 décembre',c:'textes adoptés en nouvelle lecture',txt:'Les quatre motions de censure sur les parties dépenses sont rejetées : PLF et PLFSS sont adoptés en nouvelle lecture. Le Sénat les rejette le jour même ; le Gouvernement engage le soir deux derniers 49.3, en lecture définitive. Le PLFSS adopté relève de 200 M€ le concours PCH de la CNSA et porte à 500 M€ la CSG versée aux départements (article 13).'},
- {k:5,a:'2026-12-17',lab:'17 décembre à minuit',c:'fin du délai de 70 jours sur le PLF',txt:'Fin du délai de 70 jours de l’article 47 de la Constitution. Passé ce délai, le PLF « peut » être mis en vigueur par ordonnance : copie initiale, sans les mesures négociées depuis.'},
  {k:5,a:'2026-12-18',lab:'18 décembre',c:'ultimes motions, adoption définitive attendue',txt:'Examen à 16 h des dernières motions de censure. Si elles sont rejetées, PLF et PLFSS sont définitivement adoptés dans leur version du 16 décembre : le Sénat ayant rejeté les textes, la lecture définitive ne peut plus les modifier. Suivront la saisine probable du Conseil constitutionnel et la promulgation.'},
- {k:5,a:'2026-12-19',lab:'Avant le 19 décembre',c:'date limite de la loi spéciale',txt:'Date limite de dépôt d’un projet de loi spéciale, pour continuer à percevoir l’impôt au 1er janvier.'}
+ {k:5,a:'2026-12-31',lab:'D’ici fin décembre',approx:1,c:'promulgation',txt:'Décision du Conseil constitutionnel s’il est saisi, puis promulgation et publication des deux lois au Journal officiel. Les notifications aux départements suivront début 2027.'}
 ];
 function calEtat(){
  var t=jour0(new Date());
@@ -2867,7 +2857,7 @@ function etatAge(){
 }
 function etatHtml(){
  var pr=prochaineTxt();
- return '<b>État des textes vérifié le '+dFrA(ETAT.date)+'.</b> PLFSS : adopté au Sénat le 18 novembre, puis 49.3 à l’Assemblée en nouvelle lecture les 8, 11 et 14 décembre (motions de censure rejetées les 11, 14 et 16) ; PLF : adopté au Sénat le 9 décembre (188 voix contre 123), échec de la commission mixte paritaire le même soir, 49.3 sur la partie recettes le 11 décembre (adoptée le 14 après le rejet des motions de censure), puis sur la partie dépenses le 14 décembre ; textes adoptés en nouvelle lecture le 16 (motions de censure rejetées) et rejetés par le Sénat le même jour ; derniers 49.3 en lecture définitive le 16 au soir, ultimes motions de censure le 18 décembre à 16 h, adoption définitive attendue.'+(pr?' '+pr:'')+etatAge()+' <button class="linkbtn" type="button" data-page="scenarios">Calendrier détaillé</button>';
+ return '<b>État des textes vérifié le '+dFrA(ETAT.date)+'.</b> PLF et PLFSS 2027 adoptés par 49.3 en nouvelle lecture le 16 décembre ; lecture définitive le 18 décembre (ultimes motions de censure à 16 h), puis Conseil constitutionnel s’il est saisi et promulgation : le texte ne peut plus être modifié.'+(pr?' '+pr:'')+etatAge()+' <button class="linkbtn" type="button" data-page="scenarios">Calendrier détaillé</button>';
 }
 function renderEtat(){
  [byId('etatFr'),byId('etatTextes')].forEach(function(el){if(!el)return;el.className='statebar'+(etatClasse()?' '+etatClasse():'');el.innerHTML=etatHtml();});
@@ -2878,7 +2868,7 @@ function renderCal(){
  el.innerHTML=calEtat().map(function(x){
   var e=x.e,tag=x.s==='now'?'<span class="tag on">en cours</span>':(x.s==='next'?'<span class="tag on">prochaine étape</span>':(e.tag?'<span class="tag">'+esc(e.tag)+'</span>':(e.approx?'<span class="tag">visé</span>':'')));
   return '<li class="'+(x.s==='todo'?'ahead':x.s)+'"><b>'+esc(e.lab)+tag+'</b>'+esc(e.txt)+'</li>';}).join('');
- var w=byId('watchCal');if(w)w.innerHTML='<b>Calendrier.</b> '+esc(prochaineTxt())+' Le détail, dont les dates d’expiration des délais ouvrant la voie des ordonnances, figure dans « Scénarios ».';
+ var w=byId('watchCal');if(w)w.innerHTML='<b>Calendrier.</b> '+esc(prochaineTxt())+' Le détail figure dans « Calendrier ».';
 }
 
 /* Lire une version sans toucher à l'affichage : les fonctions de calcul lisent la version courante */
@@ -2906,15 +2896,12 @@ function vigilance(){
  if(SPECIAL[cur.code])L.push({n:'haute',t:'Collectivité à statut particulier : '+SPECIAL[cur.code]});
  if(sauvMissing())L.push({n:'haute',t:'Fonds de sauvegarde 2026 non renseigné : s’il a été perçu, la perte réelle est plus lourde que celle affichée.'});
  if(state.r.ep<=0)L.push({n:'haute',t:'Épargne brute de référence nulle ou négative : les ratios de trajectoire ne sont pas interprétables.'});
- if(j>10)L.push({n:'haute',t:'État des textes vérifié il y a '+j+' jours : le Sénat et la commission mixte paritaire ont pu le modifier.'});
+ if(j>10)L.push({n:'haute',t:'État des textes vérifié il y a '+j+' jours : revérifier les notifications avant de citer.'});
  else if(j>3)L.push({n:'moy',t:'État des textes vérifié il y a '+j+' jours : revérifier avant de citer.'});
  if(cur.MAP.fctva&&cur.MAP.fctva.alert)L.push({n:'moy',t:'FCTVA : les dépenses d’équipement 2025 s’écartent fortement de 2024, la base est volatile. Saisissez la prévision du service financier.'});
  else if(!isLocal('fctva','fa')&&!isLocal('fctva','base'))L.push({n:'moy',t:'FCTVA : calculé sur le réalisé 2025 et une part « voirie » estimée. La prévision 2027 du service financier est la donnée qui fiabilise le plus ce poste.'});
  if(!isLocal('__ref','ep'))L.push({n:'moy',t:'Épargne de référence : réalisé 2025 (OFGL). Remplacez-la par le voté 2026 pour une lecture budgétaire.'});
  if(!conjOK())L.push({n:'moy',t:'Comptes 2025 incomplets : la prospective repose sur des tendances simples.'});
- if(state.scen==='ord')L.push({n:'haute',t:'Lecture « Ordonnance » : voie jamais utilisée sous la Ve République et contestée juridiquement ; les chiffres sont ceux de la copie du Gouvernement.'});
- if(state.scen==='a49')L.push({n:'moy',t:'Lecture « 49.3 » : textes engagés les 11 et 14 décembre, d’après les amendements retenus par le Gouvernement. Restent à confirmer : le barème détaillé de la CPEB (copie initiale par défaut) et le montant des aides exceptionnelles aux départements (non comptées). Borne favorable : la version du Sénat.'});
- L.push({n:'moy',t:'Mode d’adoption inconnu (accord en commission mixte paritaire, 49.3, loi spéciale ou ordonnance) : le résultat peut encore bouger.'});
  var d=prioDone();if(d<PRIO.length)L.push({n:'info',t:d+' donnée'+(d>1?'s':'')+' prioritaire'+(d>1?'s':'')+' renseignée'+(d>1?'s':'')+' sur '+PRIO.length+'.'});
  return L;
 }
@@ -2937,15 +2924,8 @@ function copyRob(){
 /* Barre d'information quand une lecture « voie d'adoption » est affichée */
 function renderVoie(){
  var el=byId('voieBar');if(!el)return;
- var sc=state.scen;
- if(sc!=='ord'&&sc!=='a49'){el.hidden=true;el.innerHTML='';return;}
- var lien=' <button class="linkbtn" type="button" data-page="scenarios">Voir les voies d’adoption</button>';
- if(sc==='ord'){
-  el.innerHTML='<b>Lecture « Ordonnance » (article 47 de la Constitution).</b> Une ordonnance mettrait en vigueur le texte initial du Gouvernement, sans vote ni amendement : les chiffres sont ceux de la copie déposée. Ce qui change, c’est le risque : voie jamais utilisée sous la Ve République, contestée en droit après les rejets de l’Assemblée, et écartée par le Premier ministre le 17 septembre sous réserve d’absence d’obstruction parlementaire.'+lien;
- }else{
-  var rg=rangeOf(),ts=withScen('sen',function(){return totals().T;});
-  el.innerHTML='<b>Lecture « 49.3 ».</b> Textes engagés les 11 et 14 décembre, d’après les amendements retenus : baisse du FCTVA rétablie (taux de 16,404 % gardé pour certaines dépenses des bâtiments scolaires et des SDIS, la voirie et la transition écologique), CPEB à son niveau initial, restituée en 2028, fonds de sauvegarde non abondé, étalement du DILICO rétabli, hausse de 3 points de la CNRACL rétablie, CSG portée à 500 M€ avec des concours de la CNSA minorés d’autant, concours PCH relevé de 200 M€. Résultat : '+m(rg.t.T,1)+' M€. Borne favorable : la version du Sénat ('+m(ts,1)+' M€). Textes adoptés en nouvelle lecture le 16 décembre ; ultimes motions de censure le 18, adoption définitive attendue.'+lien;
- }
+ if(state.scen!=='perso'){el.hidden=true;el.innerHTML='';return;}
+ el.innerHTML='<b>Vos choix.</b> Des mesures ont été cochées ou décochées à partir du texte adopté. <button class="linkbtn" type="button" data-scen="a49">Revenir au texte adopté</button>';
  el.hidden=false;
 }
 
@@ -2953,17 +2933,18 @@ function renderVoie(){
    Treize diapositives en langage simple, calculées avec les chiffres du département (copie du Gouvernement, données saisies comprises),
    lisibles au clavier, au tactile, en grand texte ou en contraste renforcé, imprimables en PDF. */
 var PL={
- 'CPEB':{t:'Contribution à l’effort budgétaire (CPEB)',d:'Une nouvelle contribution demandée aux collectivités, plus lourde pour les départements les moins fragiles socialement : certains n’y sont pas soumis.',v:'CPEB supprimée'},
- 'Écrêtement TVA':{t:'TVA : une hausse plafonnée',d:'Depuis 2021, les départements reçoivent une part de TVA à la place de la taxe foncière. Le projet limite la progression de cette recette : elle augmente moins que prévu.',v:'Départements exonérés de l’écrêtement de la TVA'},
- 'Étalement DILICO':{t:'Restitution du DILICO étalée',d:'Une partie des prélèvements du DILICO (2025, 2026) doit être restituée aux départements. Le projet étale cette restitution sur cinq ans : elle arrive moins vite.',v:''},
+ 'CPEB':{t:'Contribution à l’effort budgétaire (CPEB)',d:'Une nouvelle contribution demandée aux collectivités, plus lourde pour les départements les moins fragiles socialement : certains n’y sont pas soumis. Prélevée en 2027, elle est reversée à 90 % en 2028.',v:'CPEB supprimée'},
+ 'Écrêtement TVA':{t:'TVA : une hausse plafonnée',d:'Depuis 2021, les départements reçoivent une part de TVA à la place de la taxe foncière. Le budget limite la progression de cette recette en 2027 : elle augmente moins que prévu.',v:'Départements exonérés de l’écrêtement de la TVA'},
+ 'Étalement DILICO':{t:'Restitution du DILICO étalée',d:'Une partie des prélèvements du DILICO (2025, 2026) doit être restituée aux départements. Le budget étale cette restitution sur cinq ans : elle arrive moins vite.',v:''},
  'Minoration DTCE':{t:'Une dotation de compensation rabotée',d:'Une dotation versée en compensation de réformes fiscales passées sert de variable d’ajustement : elle baisse.',v:''},
  'Pacte des solidarités':{t:'Pacte des solidarités : enveloppe réduite',d:'L’État cofinance des actions de prévention et de lutte contre la pauvreté. Son enveloppe baisse.',v:''},
- 'Aide art. 86':{t:'Aide exceptionnelle aux départements en difficulté',d:'Un fonds de soutien de 100 M€ pour l’ensemble des départements, qui remplace le fonds de sauvegarde.',v:'Aide de l’article 86 supprimée'},
- 'FCTVA entretien':{t:'FCTVA sur l’entretien : taux réduit',d:'Le remboursement de TVA sur les dépenses d’entretien baisserait aussi.',v:''},
- 'Fonds de sauvegarde':{t:'Fin du fonds de sauvegarde',d:'En 2026, un fonds de 600 M€ a aidé les départements en difficulté. Il ne serait pas reconduit dans le texte du Gouvernement.',v:'Fonds de sauvegarde maintenu à 600 M€'},
- 'FCTVA':{t:'FCTVA : un remboursement de TVA réduit',d:'L’État rembourse aux départements une part de la TVA payée sur leurs investissements. Le taux passerait de 16,4 % à 11,4 %, sauf pour la voirie et certains investissements verts.',v:'Baisse du taux du FCTVA rejetée'},
+ 'Aide art. 86':{t:'Aide exceptionnelle aux départements en difficulté',d:'Une enveloppe annoncée de 100 M€ pour les départements en difficulté, attribuée au cas par cas, à la place du fonds de sauvegarde.',v:'Aide de l’article 86 supprimée'},
+ 'FCTVA entretien':{t:'FCTVA sur l’entretien : taux réduit',d:'Le remboursement de TVA sur les dépenses d’entretien baisse aussi.',v:''},
+ 'Fonds de sauvegarde':{t:'Fin du fonds de sauvegarde',d:'En 2026, un fonds de 600 M€ a aidé les départements en difficulté. Il n’est pas reconduit en 2027.',v:'Fonds de sauvegarde maintenu à 600 M€'},
+ 'FCTVA':{t:'FCTVA : un remboursement de TVA réduit',d:'L’État rembourse aux départements une part de la TVA payée sur leurs investissements. Le taux passe de 16,4 % à 11,4 %, sauf pour la voirie, la transition écologique et certaines dépenses des bâtiments scolaires et des SDIS.',v:'Baisse du taux du FCTVA rejetée'},
  'CSG nette':{t:'CSG pour l’APA : une opération neutre',d:'L’État affecte aux départements une part de CSG mais réduit d’autant leurs concours de la CNSA : aucun gain net.',v:'Article sur la CSG supprimé'},
- 'Barème APA net':{t:'Allocation APA recentrée',d:'Un projet de décret réduirait l’aide aux personnes âgées à domicile : le département dépense moins, mais la CNSA lui verse aussi moins.',v:''},
+ 'Concours PCH':{t:'Handicap : concours de la CNSA relevé',d:'La CNSA augmente de 200 M€ sa participation au financement de la PCH (prestation de compensation du handicap) des départements, répartie par décret.',v:''},
+ 'Barème APA net':{t:'Allocation APA recentrée',d:'Un décret réduira l’aide aux personnes âgées à domicile : le département dépense moins, mais la CNSA lui verse aussi moins.',v:''},
  'CNRACL +3 pts':{t:'Retraites des agents : cotisation en hausse',d:'La cotisation que le département verse pour la retraite de ses agents (CNRACL) augmente de 3 points, par décret.',v:''},
  'Compensation RSA':{t:'RSA : compensation votée par l’Assemblée',d:'Les députés ont voté une compensation de la revalorisation du RSA. Ce vote est aujourd’hui sans effet.',v:'Compensation de la hausse du RSA ajoutée'},
  'Fonds jeunes majeurs':{t:'Fonds pour les jeunes majeurs',d:'Les députés ont voté un fonds pour l’accompagnement des jeunes majeurs issus de la protection de l’enfance. Ce vote est aujourd’hui sans effet.',v:'Fonds pour les jeunes majeurs ajouté'}
@@ -2976,22 +2957,22 @@ function deckPrefsRead(){try{return JSON.parse(localStorage.getItem('kit-plf2027
 function deckPrefsWrite(){try{localStorage.setItem('kit-plf2027-pres',JSON.stringify({size:DECK.size,hc:DECK.hc,notes:DECK.notes}));}catch(e){}}
 
 function buildDeck(){
- var D=cur.D,nom=D.nom,Lc=lecture(),g=Lc.g,a=Lc.a,pop=Lc.pop,T=g.t.T,F=g.t.F,I=g.t.I,r=state.r,n=localCount();
- var GG=groupes('depose'),GA=groupes('an'),sl=[];
+ var D=cur.D,nom=D.nom,Lc=lecture(),g=(function(){var t=totals();return {t:t,tj:trajectory(t.F),rg:rangeOf(),P:prospective(),sol:solidity()};})(),pop=Lc.pop,T=g.t.T,F=g.t.F,I=g.t.I,r=state.r,n=localCount();
+ var GG=groupes(state.scen),sl=[];
  function add(id,plan,html,notes){sl.push({id:id,t:plan,h:html,n:notes});}
 
  /* 1. Titre */
  add('titre','Titre',
   '<p class="kick">Présentation aux élus</p><h2 class="big-title">Le budget de l’État pour 2027 : ce que cela change pour <span class="hl">'+esc(nom)+'</span></h2>'+
-  '<p class="lead">Projet de loi de finances (PLF) et projet de loi de financement de la sécurité sociale (PLFSS) pour 2027.</p>'+
-  '<p><span class="pill warn">Aucun de ces textes n’est encore voté</span></p>'+
+  '<p class="lead">Budgets 2027 de l’État (loi de finances) et de la Sécurité sociale (loi de financement).</p>'+
+  '<p><span class="pill">Budgets adoptés par 49.3 : lecture définitive le 18 décembre 2026</span></p>'+
   '<p class="small">État des textes vérifié le '+dFrA(ETAT.date)+'. Estimations du simulateur départemental, fondées sur des données publiques'+(n?' et sur '+n+' donnée'+(n>1?'s':'')+' propre'+(n>1?'s':'')+' au département':'')+'. Elles ne valent pas notification.</p>'+
   (SPECIAL[cur.code]?'<p class="callout warn">'+esc(SPECIAL[cur.code])+'</p>':''),
-  '<p>Durée indicative : quinze minutes, questions comprises. Cette présentation s’appuie sur la copie initiale du Gouvernement, parce que c’est le seul texte que le Sénat examine aujourd’hui, quel que soit l’onglet affiché dans le simulateur.</p><p>Message d’ouverture : on ne connaît pas encore le budget définitif ; on chiffre le texte de départ pour savoir de quel ordre de grandeur on parle.</p>');
+  '<p>Durée indicative : quinze minutes, questions comprises. Cette présentation s’appuie sur le texte adopté par 49.3, que la lecture définitive ne peut plus modifier.</p><p>Message d’ouverture : le budget 2027 est connu ; il reste à en recevoir les notifications. On chiffre ce qu’il change pour le département.</p>');
 
  /* 2. L'essentiel */
- var phr=Math.abs(T)<0.05?'Le texte du Gouvernement laisserait le budget de '+esc(nom)+' presque inchangé en 2027.':
-  'Si le texte du Gouvernement était voté tel quel, <b>'+esc(nom)+(T<0?' perdrait':' gagnerait')+' environ '+fM(T)+' M€ en 2027</b>.';
+ var phr=Math.abs(T)<0.05?'Le budget adopté laisse celui de '+esc(nom)+' presque inchangé en 2027.':
+  'Avec le budget adopté, <b>'+esc(nom)+(T<0?' perd':' gagne')+' environ '+fM(T)+' M€ en 2027</b>.';
  add('essentiel','L’essentiel',
   '<h2>L’essentiel : un budget 2027 '+(T<-0.05?'plus contraint':'à suivre de près')+'</h2><p class="lead">'+phr+'</p>'+
   '<div class="stats">'+
@@ -3004,33 +2985,20 @@ function buildDeck(){
   '<p>Trois chiffres à retenir : l’effet total, le même chiffre ramené à l’habitant (pour se comparer aux autres départements), et son poids dans l’épargne brute, qui est la marge de manœuvre du département.</p><p>La fourchette cumule les hypothèses défavorables et favorables documentées dans le simulateur : elle dit que le chiffre n’est pas exact au dixième de million.</p>'+(sauvMissing()?'<p>Le fonds de sauvegarde est la grande inconnue du chiffre : son montant par département n’est pas publié. Le service financier le connaît ; le renseigner dans « Vos données » fiabilise le résultat.</p>':''));
 
  /* 3. Où en est-on ? */
- var CE=calEtat(),steps=[{k:1,t:'Dépôt',d:'1er octobre'},{k:2,t:'Assemblée',d:'rejet le 23 octobre et le 4 novembre'},{k:3,t:'Sénat',d:'9 novembre au 9 décembre'},{k:4,t:'Commission mixte paritaire',d:'fin novembre et mi-décembre'},{k:5,t:'Sans accord',d:'49.3, loi spéciale ou ordonnance'}];
+ var CE=calEtat(),steps=[{k:1,t:'Dépôt',d:'1er octobre'},{k:2,t:'Assemblée',d:'rejet le 23 octobre et le 4 novembre'},{k:3,t:'Sénat',d:'9 novembre au 9 décembre'},{k:4,t:'Commission mixte paritaire',d:'échec le 26 novembre et le 9 décembre'},{k:5,t:'49.3',d:'du 8 au 18 décembre'}];
  var first=-1;steps.forEach(function(s,i){var L=CE.filter(function(x){return x.e.k===s.k;});s.s=L.every(function(x){return x.s==='done';})?'done':(L.some(function(x){return x.s==='now';})?'now':'todo');if(first<0&&s.s!=='done')first=i;});
  if(first>=0&&steps[first].s==='todo')steps[first].s='next';
  var lbl={done:'terminé',now:'en cours',next:'prochaine étape',todo:'à venir'};
  add('calendrier','Où en est-on ?',
-  '<h2>Où en est le budget ? Rien n’est voté</h2>'+
+  '<h2>Où en est le budget ? Adopté, bientôt promulgué</h2>'+
   '<ol class="dsteps">'+steps.map(function(s,i){return '<li class="'+(s.s==='todo'?'ahead':s.s)+'"><span class="dot" aria-hidden="true">'+(s.s==='done'?'✓':(i+1))+'</span><b>'+esc(s.t)+'</b><span class="when">'+esc(s.d)+'</span><span class="st">'+lbl[s.s]+'</span></li>';}).join('')+'</ol>'+
-  '<ul class="pts"><li>L’Assemblée a rejeté le PLFSS (23 octobre) puis la première partie du PLF (4 novembre) : <b>le Sénat repart du texte initial du Gouvernement</b>, pas des votes des députés.</li>'+
-  '<li>La <b>commission mixte paritaire</b> (sept députés, sept sénateurs) cherchera un texte commun.</li>'+
-  '<li>Sans accord : nouvelle lecture, peut-être <b>49.3</b> ou <b>loi spéciale</b> pour continuer à percevoir l’impôt. Une <b>ordonnance</b> est possible sur le papier, mais elle n’a jamais été utilisée (diapositive suivante).</li></ul>'+
+  '<ul class="pts"><li>Faute d’accord entre députés et sénateurs, le Gouvernement a fait adopter les deux budgets par <b>49.3</b> : toutes les motions de censure ont été rejetées.</li>'+
+  '<li>Le Sénat ayant rejeté les textes le 16 décembre, la <b>lecture définitive</b> du 18 décembre reprend la version adoptée le 16, sans changement possible.</li>'+
+  '<li>Restent la décision du <b>Conseil constitutionnel</b> s’il est saisi, la <b>promulgation</b>, puis les notifications de l’État début 2027.</li></ul>'+
   '<p class="callout">'+esc(prochaineTxt())+'</p>',
-  '<p>Le calendrier se met à jour tout seul selon la date du jour ; l’état des textes, lui, a été vérifié le '+dFrA(ETAT.date)+'. Si cette date est ancienne, un bandeau l’indique dans le simulateur.</p><p>Points de repère : vote du Sénat sur le PLFSS le 18 novembre, sur le PLF le 9 décembre ; 49.3 engagés les 8, 11 et 14 décembre ; motions de censure rejetées les 11, 14 et 16 décembre ; délai de 70 jours sur le PLF, achevé le 17 décembre à minuit ; ultimes motions de censure et adoption définitive attendue le 18 décembre. Les ordonnances n’ont jamais été utilisées sous la Ve République.</p>');
+  '<p>Le calendrier se met à jour tout seul selon la date du jour ; l’état des textes, lui, a été vérifié le '+dFrA(ETAT.date)+'. Si cette date est ancienne, un bandeau l’indique dans le simulateur.</p><p>Points de repère : vote du Sénat sur le PLFSS le 18 novembre, sur le PLF le 9 décembre ; 49.3 engagés les 8, 11 et 14 décembre ; motions de censure rejetées les 11, 14 et 16 décembre ; lecture définitive le 18 décembre.</p>');
 
 
- /* 3 bis. Les voies d'adoption */
- var tOrd=withScen('ord',function(){return totals().T;}),rg49=withScen('a49',function(){return rangeOf();}),tS49=withScen('sen',function(){return totals().T;});
- add('voies','Comment le budget est adopté',
-  '<h2>Comment le budget peut-il être adopté ?</h2>'+
-  '<ul class="cards">'+
-  '<li class="card"><div class="ch"><b>Accord entre l’Assemblée et le Sénat</b><span class="ctag">La règle</span></div><p>Une commission mixte paritaire cherche un texte commun, puis chaque assemblée vote. C’est la seule voie où les élus amendent et votent le texte final.</p></li>'+
-  '<li class="card"><div class="ch"><b>Le 49.3</b><span class="ctag">Précédent : 2026</span></div><p>Le Gouvernement engage sa responsabilité : le texte est adopté sans vote, sauf motion de censure votée par la majorité des députés. C’est le Gouvernement qui choisit le texte.</p></li>'+
-  '<li class="card"><div class="ch"><b>L’ordonnance (article 47)</b><span class="ctag w">Jamais utilisée</span></div><p>Si le Parlement ne s’est pas prononcé dans les 70 jours (50 pour la sécurité sociale), le Gouvernement peut mettre son texte en vigueur par ordonnance : ni vote ni amendement. Contestée ici, car l’Assemblée a rejeté les textes.</p></li>'+
-  '<li class="card"><div class="ch"><b>La loi spéciale</b><span class="ctag">Précédent : décembre 2025</span></div><p>Un texte très court autorise à percevoir l’impôt au 1er janvier. Aucune mesure nouvelle : le budget est voté plus tard.</p></li></ul>'+
-  '<div class="duo"><div class="stat"><span class="lab">Si ordonnance</span><span class="big '+cls(tOrd)+'">'+m(tOrd,1)+' M€</span><span class="sub">le texte initial, tel quel : les chiffres de cette présentation</span></div>'+
-  '<div class="stat dim"><span class="lab">Avec les 49.3 des 11 et 14 décembre</span><span class="big '+cls(rg49.t.T)+'">'+m(rg49.t.T,1)+' M€</span><span class="sub">FCTVA rétabli, CPEB restituée en 2028, CNRACL à 3 points ; '+m(tS49,1)+' M€ avec la version du Sénat</span></div></div>'+
-  '<p class="callout warn">Le 49.3 a été engagé cinq fois : les 8, 11 et 14 décembre sur le PLFSS, les 11 et 14 décembre sur le PLF. Toutes les motions de censure ont été rejetées les 11 et 14 décembre ; les dernières, sur les dépenses, sont examinées le 16 décembre ; la lecture définitive est visée le 18 décembre.</p>',
-  '<p>Une ordonnance de l’article 47 n’est pas un vote : elle ne passe ni par un amendement ni par une ratification, et il n’existe aucun précédent depuis 1958. Le texte concerné serait, selon l’avis dominant, la copie initiale du Gouvernement ; la question reste ouverte, comme l’effet des rejets de l’Assemblée (« ne pas s’être prononcé » n’est pas « avoir rejeté »).</p><p>49.3 : article 49, alinéa 3 de la Constitution ; la motion de censure doit réunir la majorité des membres de l’Assemblée. Loi spéciale : article 45 de la LOLF ; elle ne sert qu’à percevoir l’impôt, et les crédits de l’État sont ouverts par décret au niveau des « services votés ». Le chiffre « si 49.3 » est une fourchette illustrative : la loi de finances 2026, adoptée par 49.3, comportait des concessions aux collectivités.</p>');
  /* 4. L'épargne brute */
  var haveEq=r.rrf>0&&!isLocal('__ref','ep')&&!isLocal('__ref','rrf'),cd0=r.ep>0?r.dette/r.ep:null;
  add('epargne','Lire un budget',
@@ -3049,7 +3017,7 @@ function buildDeck(){
  var vides=GG.filter(function(x){return Math.abs(x.a)<0.05&&!(x.neg<-0.05||x.pos>0.05);});
  var shown=gs.slice(0,6),reste=gs.slice(6),fiabTxt=function(x){return x.loc?'vos données':FIAB[x.fiab].toLowerCase();};
  add('mesures','Les mesures',
-  '<h2>Les mesures du projet qui comptent pour '+esc(nom)+'</h2>'+
+  '<h2>Les mesures du budget qui comptent pour '+esc(nom)+'</h2>'+
   (shown.length?'<ul class="cards">'+shown.map(function(x){var p=PL[x.k]||{t:x.k,d:''};return '<li class="card '+(x.a<0?'cneg':'cpos')+'"><div class="ch"><b>'+esc(p.t)+'</b><span class="amt '+cls(x.a)+'">'+m(x.a,1)+' M€</span></div><p>'+esc(p.d)+'</p><span class="cfb">Estimation : '+esc(fiabTxt(x))+(x.sect==='I'?' · investissement':'')+'</span></li>';}).join('')+'</ul>':'<p class="lead">Aucune mesure n’a d’effet chiffré significatif pour ce département.</p>')+
   (reste.length?'<p class="small">Et '+reste.length+' autre'+(reste.length>1?'s':'')+' mesure'+(reste.length>1?'s':'')+' plus petite'+(reste.length>1?'s':'')+' : '+m(reste.reduce(function(s,x){return s+x.a;},0),1)+' M€ au total.</p>':'')+
   (neutres.length?'<p class="small"><b>Opérations neutres :</b> '+neutres.map(function(x){return esc(plT(x.k))+' ('+m(x.pos,1)+' et '+m(x.neg,1)+' M€ s’annulent)';}).join(' ; ')+'.</p>':'')+
@@ -3066,66 +3034,53 @@ function buildDeck(){
   '<p class="small">En rouge, ce qui réduit les moyens du département ; en bleu, ce qui les augmente. '+(I<-0.04?'Le FCTVA pèse sur l’investissement, pas sur l’épargne : il se compense par l’emprunt ou par des travaux reportés.':'')+'</p>',
   '<p>Cette diapositive répond à « combien au total ? ». Elle s’appuie sur le même calcul que la page Résultat du simulateur, avec le même détail mesure par mesure.</p>');
 
- /* 7. Les votes de l'Assemblée */
- var keys={};GG.concat(GA).forEach(function(x){keys[x.k]=1;});
- var diffs=Object.keys(keys).map(function(k){var ag=GA.filter(function(x){return x.k===k;})[0],gg=GG.filter(function(x){return x.k===k;})[0];return {k:k,d:(ag?ag.a:0)-(gg?gg.a:0),inA:!!ag,inG:!!gg};}).filter(function(x){return Math.abs(x.d)>=0.05;}).sort(function(p,q){return Math.abs(q.d)-Math.abs(p.d);});
- var vot=function(k){return (PL[k]&&PL[k].v)||plT(k);};
- var extra=[];if(GG.some(function(x){return x.k==='Fonds de sauvegarde';})&&!GA.some(function(x){return x.k==='Fonds de sauvegarde';})&&!diffs.some(function(x){return x.k==='Fonds de sauvegarde';}))extra.push('Fonds de sauvegarde maintenu à 600 M€ : montant pour '+esc(nom)+' non publié, donc non chiffré');
- add('assemblee','Les votes de l’Assemblée',
-  '<h2>Et les votes de l’Assemblée ? Un signal, pas une loi</h2>'+
-  '<p><span class="pill warn">Sans valeur juridique aujourd’hui</span></p>'+
-  '<div class="duo"><div class="stat"><span class="lab">Copie du Gouvernement</span><span class="big '+cls(T)+'">'+m(T,1)+' M€</span><span class="sub">le texte que le Sénat examine</span></div>'+
-  '<div class="stat dim"><span class="lab">Si le Sénat reprenait les votes de l’Assemblée</span><span class="big '+cls(a.t.T)+'">'+m(a.t.T,1)+' M€</span><span class="sub">un scénario, pas un texte</span></div></div>'+
-  ((diffs.length||extra.length)?'<ul class="pts">'+diffs.map(function(x){return '<li>'+esc(vot(x.k))+' : <b class="'+cls(x.d)+'">'+m(x.d,1)+' M€</b></li>';}).join('')+extra.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ul>':'')+
-  '<p class="small">Depuis le rejet du 4 novembre, ces amendements ne reviennent que si le Sénat ou la commission mixte paritaire les reprend. Il serait imprudent de les inscrire au budget. Un 49.3 pourrait en reprendre une partie : c’est alors le Gouvernement qui choisit.</p>',
-  '<p>Message clé : l’écart entre les deux chiffres est ce que les députés avaient obtenu, et qui n’est plus acquis. Il montre ce qui est en jeu dans la suite de la navette, pas ce qui arrivera.</p><p>Les sénateurs, majoritairement attachés aux ressources des collectivités, pourraient reprendre certains de ces points : c’est possible, ce n’est pas certain, et le simulateur ne le chiffre pas.</p>');
 
  /* 8. 2027-2029 */
  var P=g.P,cib=r.cibleCd,last=P[P.length-1];
  add('trajectoire','2027 à 2029',
-  '<h2>Dans la durée : 2027 à 2029</h2><p class="lead">Épargne brute, taux d’épargne et capacité de désendettement, avec le texte du Gouvernement.</p>'+
+  '<h2>Dans la durée : 2027 à 2029</h2><p class="lead">Épargne brute, taux d’épargne et capacité de désendettement, avec le budget adopté.</p>'+
   '<div class="years">'+P.map(function(y){var okc=isFinite(y.cd)&&y.cd<=cib;return '<div class="yr"><b class="yy">'+y.y+'</b><span class="lab">épargne brute</span><span class="big2">'+(y.eb<0?m(y.eb,1):F1.format(y.eb))+' M€</span><span class="lab">taux d’épargne</span><span class="mid2">'+F1.format(y.tx)+' %'+(y.tx<7?' <i class="flag">sous 7 %</i>':'')+'</span><span class="lab">capacité de désendettement</span><span class="mid2 '+(okc?'okc':'koc')+'">'+(isFinite(y.cd)?F1.format(y.cd)+' ans':'épargne négative')+'</span><span class="stt">'+(okc?'sous le repère de '+F0.format(cib)+' ans':'au-dessus du repère de '+F0.format(cib)+' ans')+'</span></div>';}).join('')+'</div>'+
   '<p>'+(last.effortCd>0.05?'Pour revenir à '+F0.format(cib)+' ans de capacité de désendettement en '+last.y+', il faudrait dégager environ <b>'+F1.format(last.effortCd)+' M€ par an</b> d’économies ou de recettes nouvelles.':'Le repère de '+F0.format(cib)+' ans de capacité de désendettement serait tenu en '+last.y+'.')+'</p>'+
   '<p class="small">Hypothèses : '+(methodePoste()?'conjoncture « '+esc(CONJ[state.conj].label)+' »':'tendances 2023-2025')+' ; équipement '+F1.format(r.inv)+' M€ par an ; CPEB '+(r.recCpeb?'reconduite':'limitée à 2027')+'. 7 % : seuil de grande difficulté cité par Départements de France. Ordre de grandeur, pas une prévision.</p>',
   '<p>Cette projection prolonge les tendances du département et y ajoute l’effet des mesures. Elle sert à situer l’ordre de grandeur de l’effort, pas à prédire les comptes.</p><p>Le repère de 10 ans est le plafond national de référence de la loi de programmation 2018-2022 ; le seuil de 7 % d’épargne est celui que Départements de France retient pour parler de « grande difficulté » (conférence de presse du 7 octobre 2026).</p>');
 
  /* 9. Ce que l'on sait, ce que l'on ignore */
- var decide=GG.filter(function(x){return x.k==='CNRACL +3 pts'&&Math.abs(x.a)>=0.05;}),chiffre=gs.filter(function(x){return x.k!=='CNRACL +3 pts';}).slice(0,5);
+ var chiffre=gs.slice(0,6);
  var vg=vigilance().filter(function(x){return x.n!=='info';}).slice(0,4);
  add('savoir','Ce que l’on sait',
-  '<h2>Ce que l’on sait, et ce que l’on ignore encore</h2>'+
-  '<div class="cols3"><section><h3 class="c1">Déjà décidé</h3><ul>'+(decide.length?decide.map(function(x){return '<li>'+esc(plT(x.k))+' : <b class="'+cls(x.a)+'">'+m(x.a,1)+' M€</b></li>';}).join(''):'<li>Aucune mesure chiffrée n’est déjà en vigueur pour ce département.</li>')+'</ul></section>'+
-  '<section><h3 class="c2">Chiffré, mais pas voté</h3><ul>'+(chiffre.length?chiffre.map(function(x){return '<li>'+esc(plT(x.k))+' : <b class="'+cls(x.a)+'">'+m(x.a,1)+' M€</b></li>';}).join(''):'<li>Pas de mesure significative.</li>')+'</ul></section>'+
-  '<section><h3 class="c3">Encore inconnu</h3><ul><li>Le montant et les critères des aides exceptionnelles aux départements, le barème détaillé de la CPEB et l’issue des motions de censure du 16 décembre.</li><li>L’issue de la commission mixte paritaire, d’un éventuel 49.3, d’une loi spéciale ou d’une ordonnance.</li><li>Le fonds de sauvegarde perçu en 2026 par le département.</li><li>La DGF : l’Assemblée a voté son indexation, sans effet à ce jour et non répartie par département.</li></ul></section></div>'+
+  '<h2>Ce que l’on sait, et ce qui reste à préciser</h2>'+
+  '<div class="cols3"><section><h3 class="c1">Adopté</h3><ul>'+(chiffre.length?chiffre.map(function(x){return '<li>'+esc(plT(x.k))+' : <b class="'+cls(x.a)+'">'+m(x.a,1)+' M€</b></li>';}).join(''):'<li>Pas de mesure significative.</li>')+'</ul></section>'+
+  '<section><h3 class="c2">À préciser par décret ou notification</h3><ul><li>La CPEB de chaque département (arrêté de notification).</li><li>La répartition du concours PCH et le barème de l’APA (décrets).</li><li>Les comptes ouvrant droit au FCTVA à taux plein (arrêté).</li><li>Les aides exceptionnelles aux départements : enveloppe annoncée de 100 M€, au cas par cas.</li></ul></section>'+
+  '<section><h3 class="c3">Encore inconnu</h3><ul><li>La décision du Conseil constitutionnel, s’il est saisi.</li><li>Le fonds de sauvegarde perçu en 2026 par le département.</li><li>Ce que demanderont les budgets 2028 et 2029 : la projection repose sur des hypothèses.</li></ul></section></div>'+
   (vg.length?'<div class="callout warn"><b>À vérifier chez nous :</b><ul>'+vg.map(function(x){return '<li>'+esc(x.t)+'</li>';}).join('')+'</ul></div>':''),
   '<p>Trois colonnes pour séparer le certain du probable et de l’inconnu. Les élus retiennent souvent un chiffre sans sa part d’incertitude : cette diapositive la rend visible.</p>'+(vg.length?'<p>Le cadre « À vérifier chez nous » liste les données que les services peuvent fiabiliser avant le débat d’orientation budgétaire.</p>':''));
 
  /* 10. Glossaire */
- var G=[['Épargne brute','Recettes courantes moins dépenses courantes, avant remboursement de la dette.'],['Capacité de désendettement','Années d’épargne brute nécessaires pour rembourser toute la dette.'],['PLF et PLFSS','Projets de loi de finances (budget de l’État) et de financement de la sécurité sociale.'],['FCTVA','Remboursement par l’État d’une part de la TVA payée sur les investissements.'],['DILICO','Prélèvement sur les collectivités, restitué ensuite : un « lissage » des recettes.'],['CPEB','Contribution progressive à l’effort budgétaire : prélèvement proposé en 2027.'],['Fonds de sauvegarde','Aide de 600 M€ en 2026 aux départements les plus en difficulté.'],['Commission mixte paritaire','Sept députés et sept sénateurs chargés de trouver un texte commun.'],['49.3','Procédure qui permet au Gouvernement de faire adopter un texte sans vote, sauf motion de censure.'],['Loi spéciale','Texte court qui permet de percevoir l’impôt au 1er janvier si le budget n’est pas voté.'],['Ordonnance budgétaire','Si le Parlement n’a pas voté à temps, le Gouvernement peut mettre son budget en vigueur par ordonnance (article 47). Jamais utilisé.'],['Services votés','Minimum de crédits de l’État pour fonctionner en attendant le budget, plafonné au niveau de l’année précédente.']];
+ var G=[['Épargne brute','Recettes courantes moins dépenses courantes, avant remboursement de la dette.'],['Capacité de désendettement','Années d’épargne brute nécessaires pour rembourser toute la dette.'],['PLF et PLFSS','Projets de loi de finances (budget de l’État) et de financement de la sécurité sociale.'],['FCTVA','Remboursement par l’État d’une part de la TVA payée sur les investissements.'],['DILICO','Prélèvement sur les collectivités, restitué ensuite : un « lissage » des recettes.'],['CPEB','Contribution progressive à l’effort budgétaire : prélèvement proposé en 2027.'],['Fonds de sauvegarde','Aide de 600 M€ en 2026 aux départements les plus en difficulté.'],['49.3','Procédure qui permet au Gouvernement de faire adopter un texte sans vote, sauf motion de censure.'],['Concours de la CNSA','Participation de la Caisse nationale de solidarité pour l’autonomie au financement de l’APA et de la PCH.']];
  add('mots','Les mots du budget',
   '<h2>Les mots du budget</h2><dl class="gloss">'+G.map(function(x){return '<div><dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd></div>';}).join('')+'</dl>',
-  '<p>À garder ouverte pendant les questions. En cas de doute d’un élu sur un sigle, revenir ici.</p><p>Ordonnances : si le Parlement ne s’est pas prononcé dans les 70 jours, le Gouvernement peut mettre le budget en vigueur par ordonnance. Cela n’a jamais été utilisé sous la Ve République, et son application à un texte rejeté par l’Assemblée est contestée.</p>');
+  '<p>À garder ouverte pendant les questions. En cas de doute d’un élu sur un sigle, revenir ici.</p>');
 
  /* 11. Questions fréquentes */
  add('faq','Questions fréquentes',
   '<h2>Les questions que l’on pose souvent</h2><dl class="faq">'+
-  '<div><dt>Ce chiffre est-il définitif ?</dt><dd>Non. C’est une estimation sur le texte initial du Gouvernement, qui doit encore passer au Sénat et en commission mixte paritaire. Elle ne vaut pas notification.</dd></div>'+
-  '<div><dt>Pourquoi d’autres chiffres circulent-ils ?</dt><dd>Les périmètres diffèrent : mesures retenues, hypothèses sur le FCTVA. Pour l’ensemble des départements, Départements de France chiffre le manque à gagner à 1,87 milliard d’euros. Le simulateur détaille l’écart mesure par mesure.</dd></div>'+
-  '<div><dt>Pourquoi les votes de l’Assemblée ne comptent-ils pas ?</dt><dd>L’Assemblée a rejeté le budget le 4 novembre : le Sénat repart du texte initial. Ses amendements ne reviennent que si le Sénat ou la commission mixte les reprend.</dd></div>'+
-  '<div><dt>Un budget par ordonnance, est-ce possible ?</dt><dd>Sur le papier, oui (article 47 de la Constitution) si le Parlement ne s’est pas prononcé dans les délais. Dans les faits, cela n’a jamais été fait depuis 1958, c’est contesté après les rejets de l’Assemblée, et le Premier ministre dit n’en vouloir pas. Ce serait le texte initial, sans vote ni amendement.</dd></div><div><dt>Que peut-on faire dès maintenant ?</dt><dd>Préparer le débat d’orientation budgétaire avec deux hypothèses (texte du Gouvernement et compromis), suivre le calendrier, et fiabiliser les données locales : fonds de sauvegarde 2026, FCTVA.</dd></div></dl>',
-  '<p>Cinq questions qui reviennent presque toujours. La deuxième renvoie à la page « Scénarios » du simulateur, qui rapproche le chiffre de celui d’un cabinet extérieur.</p>');
+  '<div><dt>Ce chiffre est-il définitif ?</dt><dd>Le texte, oui : il est adopté et la lecture définitive ne peut plus le modifier. Les montants de chaque département restent à notifier (CPEB, concours de la CNSA, aides exceptionnelles) : c’est une estimation, qui ne vaut pas notification.</dd></div>'+
+  '<div><dt>Pourquoi d’autres chiffres circulent-ils ?</dt><dd>Les périmètres diffèrent : mesures retenues, hypothèses sur le FCTVA. Le simulateur détaille son chiffre mesure par mesure.</dd></div>'+
+  '<div><dt>Et la version du Sénat ?</dt><dd>Faute d’accord entre les deux assemblées, c’est le Gouvernement qui a choisi le texte, par 49.3 : il a repris l’essentiel de sa copie initiale, avec quelques concessions (FCTVA à taux plein pour certaines dépenses, CPEB reversée en 2028, concours PCH relevé).</dd></div>'+
+  '<div><dt>Que faire maintenant ?</dt><dd>Inscrire au budget 2027 les mesures du texte adopté, fiabiliser les données locales (fonds de sauvegarde 2026, FCTVA) et suivre les notifications de l’État.</dd></div></dl>',
+  '<p>Quatre questions qui reviennent presque toujours.</p>');
 
  /* 12. À retenir */
  add('retenir','À retenir',
   '<h2>À retenir</h2><ol class="keys">'+
-  '<li><b>'+(Math.abs(T)<0.05?'Un effet limité en 2027':'Un effort estimé à '+fM(T)+' M€ en 2027')+'</b> pour '+esc(nom)+', sur le texte du Gouvernement, dans une fourchette de '+m(g.rg.lo,1)+' à '+m(g.rg.hi,1)+' M€.</li>'+
-  '<li><b>Rien n’est définitif.</b> Les textes engagés par 49.3 les 11 et 14 décembre rétablissent la baisse du FCTVA et la hausse de la CNRACL ; la CPEB revient à son niveau initial, restituée en 2028 ; le fonds de sauvegarde n’est pas abondé ; le concours PCH augmente de 200 M€. Textes adoptés en nouvelle lecture le 16 décembre ; adoption définitive attendue le 18.</li>'+
-  '<li><b>Les chiffres seront actualisés</b> une fois la loi adoptée et publiée.</li></ol>'+
+  '<li><b>'+(Math.abs(T)<0.05?'Un effet limité en 2027':'Un effort estimé à '+fM(T)+' M€ en 2027')+'</b> pour '+esc(nom)+', avec le budget adopté, dans une fourchette de '+m(g.rg.lo,1)+' à '+m(g.rg.hi,1)+' M€.</li>'+
+  '<li><b>Le texte est fixé.</b> Le budget adopté par 49.3 baisse le FCTVA et relève la cotisation CNRACL ; la CPEB revient à son niveau initial, reversée en 2028 ; le fonds de sauvegarde n’est pas reconduit ; le concours PCH augmente de 200 M€.</li>'+
+  '<li><b>Les chiffres seront affinés</b> avec les notifications de l’État.</li></ol>'+
   '<p class="callout">'+esc(prochaineTxt())+'</p>'+
   '<p class="small">Simulateur PLF et PLFSS 2027 des départements. Sources : projet de loi de finances n° 3210, PLFSS 2027, OFGL, BP Avocats, Départements de France ; calendrier et droit : Public Sénat, NosParlementaires, Légifrance (Constitution, articles 47, 47-1 et 49).</p>',
-  '<p>Terminer sur trois messages et sur la prochaine échéance. Proposer aux élus de revenir vers eux après l’adoption définitive, avec les chiffres actualisés.</p>');
+  '<p>Terminer sur trois messages et sur la prochaine échéance. Proposer de revenir vers eux après les notifications, avec les chiffres affinés.</p>');
  var TL=traceList();
- add('hyp','D’où viennent ces chiffres','<p class="kick">Méthode</p><h2>D’où viennent ces chiffres</h2><p class="lead">Version du texte : '+esc(SCEN[state.scen].label.toLowerCase())+'. Chiffrage des mesures : BP Avocats ; comptes : OFGL ; état des textes au '+dFrA(ETAT.date)+'.</p>'+(TL.length?'<table class="stab">'+TL.slice(0,8).map(function(x){return '<tr><td>'+esc(x.l)+'</td><td><b>'+traceFmt(x.v,x.u)+'</b> <small>(national : '+traceFmt(x.nat,x.u)+')</small></td></tr>';}).join('')+'</table>'+(TL.length>8?'<p class="small">… et '+(TL.length-8)+' autres, détaillées dans la note.</p>':''):'<p class="callout">Aucune hypothèse modifiée : toutes les valeurs sont les données nationales publiques.</p>'),'<p>Montrer que les chiffres sont traçables : version du texte, sources, et ce qui a été adapté au département.</p>');
+ add('hyp','D’où viennent ces chiffres','<p class="kick">Méthode</p><h2>D’où viennent ces chiffres</h2><p class="lead">'+esc(SCEN[state.scen].label.toLowerCase())+'. Chiffrage des mesures : BP Avocats ; comptes : OFGL ; état des textes au '+dFrA(ETAT.date)+'.</p>'+(TL.length?'<table class="stab">'+TL.slice(0,8).map(function(x){return '<tr><td>'+esc(x.l)+'</td><td><b>'+traceFmt(x.v,x.u)+'</b> <small>(national : '+traceFmt(x.nat,x.u)+')</small></td></tr>';}).join('')+'</table>'+(TL.length>8?'<p class="small">… et '+(TL.length-8)+' autres, détaillées dans la note.</p>':''):'<p class="callout">Aucune hypothèse modifiée : toutes les valeurs sont les données nationales publiques.</p>'),'<p>Montrer que les chiffres sont traçables : texte retenu, sources, et ce qui a été adapté au département.</p>');
  var tl=traceLine();sl.forEach(function(x){x.h+='<p class="sfoot">'+esc(tl)+'</p>';});
  return sl;
 }
@@ -3262,7 +3217,7 @@ window.addEventListener('resize',function(){placeThumb();if(!byId('picker').hidd
 /* ===== Prise en main : démonstrations en direct, puis remise en état ===== */
 var TOUR={snap:null};
 function tourStart(){if(!TOUR.snap)TOUR.snap=JSON.stringify({state:state,code:cur.code,chosen:cur.chosen,page:page});if(!cur.chosen){cur.chosen=true;}}
-function tourReset(p){tourStart();var S=JSON.parse(TOUR.snap);state=S.state;state.scen='depose';lastSnap=null;byId('toast').hidden=true;closeSheet();closePicker();setPage(p||'resultat',{force:true});buildInspector();syncInputs();renderAll({});}
+function tourReset(p){tourStart();var S=JSON.parse(TOUR.snap);state=S.state;state.scen='a49';lastSnap=null;byId('toast').hidden=true;closeSheet();closePicker();setPage(p||'resultat',{force:true});buildInspector();syncInputs();renderAll({});}
 function tourEnd(){if(TOUR.snap){var S=JSON.parse(TOUR.snap);TOUR.snap=null;state=S.state;cur.chosen=S.chosen;closeSheet();buildInspector();syncInputs();renderAll({anim:true});setPage(S.page,{force:true});}}
 function initAide(){
  if(!window.PriseEnMain)return;
@@ -3278,17 +3233,16 @@ function initAide(){
    {titre:'Bienvenue',texte:'<p>Cette visite montre chaque fonction en direct, puis rétablit vos réglages. Flèches du clavier pour avancer, Échap pour quitter. Tant que vous n’avez pas choisi votre département, elle s’appuie sur l’Ain, à titre d’illustration.</p>',avant:function(){tourReset('france');}},
    {cible:'carte',titre:'La France en un coup d’œil',texte:'<p>Sur la carte, chaque département est coloré selon l’effort par habitant. Un clic affiche ici sa fiche et son rang ; « Simuler ce département » l’ouvre.</p>',avant:function(){tourReset('france');}},
    {cible:'choix',titre:'Choisir son département',texte:'<p>Ou directement par la liste : tapez le nom ou le numéro.</p>',avant:function(){tourReset('france');}},
-   {cible:'versions',titre:'Choisir la version du texte',texte:'<p>En direct : la version « Assemblée » est affichée, avec ses suppressions et ses ajouts, devenus sans effet depuis le rejet du 4 novembre. « Ordonnance » et « 49.3 » complètent la liste : deux voies d’adoption possibles, aux chiffres identiques ou en fourchette.</p>',avant:function(){tourReset('resultat');setScen('an');}},
    {cible:'elus',titre:'Présenter aux élus',texte:'<p>Ce bouton ouvre une présentation de treize diapositives en langage simple, calculée avec les chiffres de votre département. Elle se pilote au clavier ou au doigt, se lit en grand texte ou en contraste renforcé, et s’imprime en PDF.</p>',avant:function(){tourReset('resultat');}},
    {cible:'lecture',titre:'Le résultat en une phrase',texte:'<p>L’effet sur l’épargne brute 2027, puis la baisse du FCTVA et l’effet par habitant.</p>',avant:function(){tourReset('resultat');}},
    {cible:'solidite',titre:'La solidité du chiffrage',texte:'<p>La part du résultat fondée sur vos données ou sur des données établies. Elle progresse à chaque saisie.</p>',avant:function(){tourReset('resultat');}},
    {cible:'pont',titre:'Le pont d’épargne',texte:'<p>De l’épargne de référence à l’épargne 2027, une barre par mesure. Un clic ouvre la mesure.</p>',avant:function(){tourReset('resultat');setTimeout(function(){pulse(biggestKey());},300);}},
    {cible:'trajectoire',titre:'La trajectoire jusqu’en 2027',texte:'<p>Les ratios 2027 projetés : l’évolution spontanée du budget (effet ciseaux) s’ajoute à l’effet des textes.</p>',avant:function(){tourReset('resultat');}},
    {cible:'conjoncture',titre:'Choisir la conjoncture',texte:'<p>Banque de France, gouvernement, dégradé ou tendances. En direct : le scénario dégradé est affiché, la trajectoire et la prospective se recalculent.</p>',avant:function(){tourReset('resultat');state.conj='degr';renderAll({});}},
-   {cible:'mesures',titre:'Composer sa version',texte:'<p>En direct : l’écrêtement de la TVA est écarté et la version passe sur « Mes choix ».</p>',avant:function(){tourReset('resultat');toggleInc('tva',false);}},
+   {cible:'mesures',titre:'Cocher ou décocher une mesure',texte:'<p>En direct : l’écrêtement de la TVA est écarté ; un bandeau « Vos choix » permet de revenir au texte adopté.</p>',avant:function(){tourReset('resultat');toggleInc('tva',false);}},
    {cible:'detail',titre:'Régler une hypothèse',texte:'<p>Formule, sources, donnée nationale et valeurs de rechange. En direct : la CPEB passe à un décile plus contributif.</p>',avant:function(){tourReset('resultat');select('cpeb',{open:true});var r=nextDecRate();if(r!==null)applyPreset('cpeb','taux',r);}},
    {cible:'donnees',titre:'Vos données',texte:'<p>Cinq données prioritaires, avec l’endroit où les trouver et l’effet de chaque saisie sur le résultat.</p>',avant:function(){tourReset('donnees');}},
-   {cible:'navette',titre:'La navette parlementaire',texte:'<p>Où en sont les textes, puis la comparaison des versions et les hypothèses qui pèsent le plus.</p>',avant:function(){tourReset('scenarios');}},
+   {cible:'navette',titre:'Le calendrier',texte:'<p>Les dernières étapes jusqu’à la promulgation, puis les hypothèses qui peuvent encore faire bouger le résultat.</p>',avant:function(){tourReset('scenarios');}},
    {cible:'prospective',titre:'Se projeter jusqu’en 2029',texte:'<p>Année par année : effet ciseaux, mécanique des mesures, programme d’investissement, emprunt, encours et capacité de désendettement, avec l’effort de redressement pour tenir les cibles.</p>',avant:function(){tourReset('prospective');}},
    {cible:'persp',titre:'La perspective du BP 2027',texte:'<p>Votre BP 2026, vos propositions 2027 saisies, collées ou importées d’Excel ou d’un CSV, le reste du budget et les mesures du texte choisi : épargne brute, emprunt d’équilibre et capacité de désendettement du BP 2027 en préparation.</p>',avant:function(){tourReset('perspective');}},
    {cible:'note',titre:'La note de synthèse',texte:'<p>Deux à trois pages prêtes pour un exécutif ou le débat d’orientation budgétaire, à imprimer, et un paragraphe à coller dans le rapport d’orientation budgétaire.</p>',avant:function(){tourReset('note');}},
@@ -3297,7 +3251,7 @@ function initAide(){
   ],
   surFin:tourEnd,
   guide:[
-   {titre:'L’essentiel',intro:'Le simulateur en une page.',html:'<ol><li>Choisissez votre département sur la carte ou dans la liste.</li><li>Lisez le résultat, sa fourchette, sa solidité et le pont d’épargne.</li><li>Renseignez les cinq données prioritaires dans « Vos données ».</li><li>Comparez les versions du texte dans « Scénarios », puis projetez-vous dans « Prospective 2027-2029 ».</li><li>Imprimez la note de synthèse, ou copiez le détail pour Excel.</li><li>Pour un conseil ou une commission, ouvrez « Pour les élus » : une présentation prête, calculée avec vos chiffres.</li></ol>'},
+   {titre:'L’essentiel',intro:'Le simulateur en une page.',html:'<ol><li>Choisissez votre département sur la carte ou dans la liste.</li><li>Lisez le résultat, sa fourchette, sa solidité et le pont d’épargne.</li><li>Renseignez les cinq données prioritaires dans « Vos données ».</li><li>Suivez les dernières étapes dans « Calendrier », puis projetez-vous dans « Prospective 2027-2029 ».</li><li>Imprimez la note de synthèse, ou copiez le détail pour Excel.</li><li>Pour un conseil ou une commission, ouvrez « Pour les élus » : une présentation prête, calculée avec vos chiffres.</li></ol>'},
    {titre:'Perspective BP 2027',intro:'Projeter le BP 2027 à partir de vos propositions.',html:'<ol><li>Saisissez votre BP 2026 : sept montants, préremplis par le réalisé 2025.</li><li>Ajoutez vos propositions 2027 : à la main, en collant un tableau copié depuis Excel, ou en important un fichier .xlsx ou CSV.</li><li>À l’import, vérifiez la correspondance des colonnes et le contrôle des totaux.</li><li>Réglez le reste du budget et décochez les mesures déjà intégrées dans vos propositions.</li><li>Lisez l’épargne brute, l’emprunt d’équilibre et la capacité de désendettement 2027.</li></ol>'},
    {titre:'Vos données',intro:'Ce qu’il faut renseigner en priorité.',html:'<ul><li><b>Fonds de sauvegarde 2026</b> (compte 7358) et sa part pérenne.</li><li><b>Dépenses d’équipement</b> de l’année de référence du FCTVA.</li><li><b>FCTVA de fonctionnement</b> (compte 744).</li><li><b>Épargne de référence</b> : votre voté 2026.</li></ul>'},
    {titre:'Lire les résultats',intro:'Épargne, investissement, solidité.',html:'<p>Les mesures de fonctionnement modifient l’épargne brute ; la baisse du FCTVA sur l’équipement augmente le besoin d’emprunt. La jauge de solidité indique la part du résultat fondée sur vos données ou sur des données établies.</p>'},
@@ -3542,7 +3496,7 @@ function renderPg(){
  var R=pgCalc(),P=PG,B=P.bp,nom=cur.D.nom,T=R.T,cdC=state.r.cibleCd||10,txC=state.r.cibleTx||10;
  var sp=byId('sumPersp');if(sp){sp.textContent=f1s(R.eb27)+'\u00a0M€';sp.className=R.eb27<R.eb26?'neg':'';}
  byId('pgState').innerHTML='<b>'+esc(nom)+'.</b> '+(R.n?R.n+' regroupement'+(R.n>1?'s':'')+' de propositions 2027, soit '+F0.format(R.cov)+'&nbsp;% des dépenses de fonctionnement du BP 2026. ':'Aucune proposition 2027 saisie : le BP 2027 est pour l’instant le BP 2026 reconduit, corrigé du reste du budget et des mesures. ')+
-  (R.approx?'<span class="hors">BP 2026 approché par le réalisé 2025 (OFGL) : remplacez-le par votre BP 2026.</span> ':'')+'Version du texte : '+SCEN[state.scen].label+'.';
+  (R.approx?'<span class="hors">BP 2026 approché par le réalisé 2025 (OFGL) : remplacez-le par votre BP 2026.</span> ':'')+''+SCEN[state.scen].label+'.';
  byId('pgKpi').innerHTML=
   '<div><div class="k">Épargne brute du BP 2027</div><div class="v'+(R.eb27<0?' neg':'')+'">'+f1s(R.eb27)+'&nbsp;M€</div><div class="r">'+dlt(R.eb27-R.eb26)+'&nbsp;M€ par rapport au BP 2026</div></div>'+
   '<div><div class="k">Taux d’épargne brute</div><div class="v'+(R.tx27<txC?' neg':'')+'">'+f1s(R.tx27)+'&nbsp;%</div><div class="r">BP 2026 : '+f1s(R.tx26)+'&nbsp;% ; cible '+F0.format(txC)+'&nbsp;%</div></div>'+
@@ -3575,7 +3529,7 @@ function renderPg(){
   fld('aRI','Recettes d’investissement hors propositions et hors FCTVA : écart avec le BP 2026','M€','Cessions, subventions attendues…',[['0',0]])+
   '<div class="pfld"><label><span>Remboursement du capital en 2027</span>'+pgIn('data-pgp="remb27"',R.remb27,'Remboursement 2027')+'<em>M€</em></label><p>Par défaut, celui du BP 2026 ; reprenez le profil de votre état de la dette.</p></div>';
  /* mesures */
- var mh='<div class="cmp"><table><thead><tr><th style="text-align:left">Mesure, version « '+esc(SCEN[state.scen].label)+' »</th><th>2027, M€</th><th>Comptée</th></tr></thead><tbody>';
+ var mh='<div class="cmp"><table><thead><tr><th style="text-align:left">Mesure, texte adopté</th><th>2027, M€</th><th>Comptée</th></tr></thead><tbody>';
  R.meas.forEach(function(x){var note=x.id==='sauv'?'<br><small>Décochez si votre BP 2026 n’inscrivait pas l’abondement 2026 du fonds de sauvegarde (inscription en décision modificative) : la perte serait alors déjà dans le point de départ.</small>':(x.id==='cnracl'?'<br><small>Décochez si vos propositions de masse salariale intègrent déjà la hausse de 3 points.</small>':(x.id==='apa'||x.id==='apac'?'<br><small>Décochez si vos propositions d’APA intègrent déjà le nouveau barème.</small>':''));
   mh+='<tr><td style="text-align:left">'+esc(x.t)+note+'</td><td class="num '+cls(x.a)+'">'+m(x.a,1)+'</td><td style="text-align:center"><input type="checkbox" data-pgmx="'+x.id+'"'+(x.on?' checked':'')+' aria-label="Compter : '+esc(x.t)+'"></td></tr>';});
  byId('pgMeas').innerHTML=mh+'<tr class="ptot"><td style="text-align:left">Total compté</td><td class="num '+cls(R.mF)+'">'+m(R.mF,1)+'</td><td></td></tr></tbody></table></div>';
@@ -3752,11 +3706,11 @@ function traceInfo(){
  return rows;
 }
 function traceTsv(){return '\n\nTraçabilité\n'+traceInfo().map(function(r){return r.join('\t');}).join('\n');}
-function traceLine(){var n=traceList().length;return 'Version du texte : '+SCEN[state.scen].label.toLowerCase()+' ; chiffres au '+dFrA(ETAT.date)+' ; '+(n?n+' hypothèse'+(n>1?'s':'')+' modifiée'+(n>1?'s':''):'données nationales, aucune hypothèse modifiée')+'.';}
+function traceLine(){var n=traceList().length;return ''+SCEN[state.scen].label.toLowerCase()+' ; chiffres au '+dFrA(ETAT.date)+' ; '+(n?n+' hypothèse'+(n>1?'s':'')+' modifiée'+(n>1?'s':''):'données nationales, aucune hypothèse modifiée')+'.';}
 function renderTrace(){
  var cc=byId('ctxCur');if(cc&&cur.D)cc.innerHTML=cur.chosen===false?'':'Calcul pour <b>'+esc(cur.D.nom)+'</b> ; '+esc(traceList().length?traceList().length+' hypothèse'+(traceList().length>1?'s':'')+' modifiée'+(traceList().length>1?'s':''):'données nationales');
  var el=byId('traceBar');if(!el||!cur.D)return;var L=traceList(),open=el.open;
- el.innerHTML='<summary><b>D’où vient ce résultat ?</b> '+esc(traceLine())+'</summary><div class="tracebody"><p>Version du texte : <b>'+esc(SCEN[state.scen].label)+'</b>. Chiffrage des mesures : BP Avocats (texte déposé), comptes OFGL. État des textes vérifié le '+dFrA(ETAT.date)+'.</p>'+
+ el.innerHTML='<summary><b>D’où vient ce résultat ?</b> '+esc(traceLine())+'</summary><div class="tracebody"><p>Texte : <b>'+esc(SCEN[state.scen].label)+'</b>. Chiffrage des mesures : BP Avocats (texte déposé), comptes OFGL. État des textes vérifié le '+dFrA(ETAT.date)+'.</p>'+
   (L.length?'<table class="ttab"><thead><tr><th>Hypothèse modifiée</th><th>Donnée nationale</th><th>Retenu</th></tr></thead><tbody>'+L.map(function(x){return '<tr><td>'+esc(x.l)+'</td><td class="num">'+traceFmt(x.nat,x.u)+'</td><td class="num"><b>'+traceFmt(x.v,x.u)+'</b></td></tr>';}).join('')+'</tbody></table>':'<p>Aucune hypothèse modifiée : toutes les valeurs sont les données nationales.</p>')+
   '<p class="sub">Ces informations figurent aussi dans la note, la présentation pour les élus et les exports Excel.</p></div>';
  el.open=open;
