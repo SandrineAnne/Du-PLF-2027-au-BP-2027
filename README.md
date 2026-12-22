@@ -122,6 +122,12 @@ L’état des textes est daté dans chaque outil. Les chiffres seront revus apr�
 
 Sources : textes définitifs de l’Assemblée nationale, [n° 412](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf) (financement de la sécurité sociale) et [n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf) (finances), avant publication au Journal officiel.
 
+**22 décembre 2026, après-midi** : départements.
+
+- Conseil constitutionnel : page Calendrier, l’outil chiffre ce que changerait, pour chaque département, une censure de la baisse du FCTVA (article 107), de l’étalement du DILICO (174) ou de la CPEB (177). Les saisines publiées (2026-919 DC) les contestent ; celles sur la sécurité sociale (2026-918 DC) ne visent ni la CSG et le concours PCH, ni les Ehpad. Ce cas n’est pas compris dans la fourchette.
+- APA à domicile : le [décret n° 2026-1095 du 26 novembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150598) est publié et s’applique au 1er janvier 2027, aux droits nouveaux et en cours. L’hypothèse d’une application en cours d’année est retirée : la borne basse de la fourchette remonte un peu. Les effets 2027 affichés ne changent pas.
+- Réformes à suivre, sans montant par département : protection des enfants, taxe sur les assurances fléchée vers les SDIS, logement.
+
 **22 décembre 2026, corrections** : relecture complète sur les textes définitifs.
 
 - Ehpad : la première rédaction disait que l’ARS « finance seule » les soins et la dépendance et que le reversement était « figé ». C’était inexact : les résidents gardent une participation, et le reversement est calculé sur la moyenne des dépenses 2025 à 2027. Le Gouvernement n’indique pas que les 155 M€ sont annuels : c’est une hypothèse de l’outil.
