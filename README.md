@@ -19,7 +19,7 @@ Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) e
 |---|---|---|
 | **Ehpad : qui paiera quoi ?** La dépendance sort du budget direct des départements. | **Qui teste déjà ?** 23 territoires depuis juillet 2025. | **La CPEB fait l’aller-retour** : 90 % rendus l’année suivante. |
 
-| ![Pour un département de 620 000 habitants, 4,7 M€ de perte : 2 semaines de RSA, 3 semaines d’APA, 1,1 mois de PCH ou 1,3 mois de contribution aux pompiers](visuels/en-images/4-impacts-departement.png) | ![Pour une ville de 120 000 habitants, 5,8 M€ de perte : 3 semaines de salaires, 14 % de l’épargne ou 20 % de l’équipement d’une année](visuels/en-images/5-impacts-ville.png) |
+| ![Pour un département de 620 000 habitants, 5,9 M€ de perte : 2 semaines de RSA, 3 semaines d’APA, 1,5 mois de PCH ou 1,8 mois de contribution aux pompiers](visuels/en-images/4-impacts-departement.png) | ![Pour une ville de 120 000 habitants, 5,8 M€ de perte : 3 semaines de salaires, 14 % de l’épargne ou 20 % de l’équipement d’une année](visuels/en-images/5-impacts-ville.png) |
 |---|---|
 | **Pour un département** : la perte traduite en mois de solidarité. | **Pour une ville** : la perte traduite en salaires et en travaux. |
 
@@ -31,9 +31,9 @@ Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) e
 
 ## En un coup d’œil
 
-![Effort estimé des collectivités en 2027 selon la version du texte](visuels/effort-par-version.png)
+![Effort estimé en 2027 : communes 2 917 M€, intercommunalités 1 444 M€, départements 1 278 M€, soit 5 639 M€ au total](visuels/effort-2027.png)
 
-*Le budget adopté revient presque à la copie du Gouvernement : environ 5,4 Md€ d’effort en 2027, contre 2,2 Md€ dans la version du Sénat. Totaux des simulateurs, au 22 décembre 2026.*
+*Environ 5,6 Md€ d’effort en 2027, hors fin du fonds de sauvegarde des départements. Totaux des simulateurs, au 22 décembre 2026, TVA corrigée.*
 
 | | |
 |---|---|
@@ -121,6 +121,15 @@ L’état des textes est daté dans chaque outil. Les chiffres seront revus apr�
 | Sécurité sociale : objectif de dépenses de la branche autonomie | 48 | 79 |
 
 Sources : textes définitifs de l’Assemblée nationale, [n° 412](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf) (financement de la sécurité sociale) et [n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf) (finances), avant publication au Journal officiel.
+
+**22 décembre 2026, soir : correction de la TVA (article 108).** Les pertes affichées jusqu’ici étaient trop faibles pour les départements et les intercommunalités. **Si vous avez déjà diffusé un chiffre, une note ou un communiqué, refaites-les.**
+
+- Ce qui était faux : l’outil des départements ne comptait que la fraction de TVA liée au foncier bâti, pas celle qui remplace la CVAE, et retenait la prévision d’octobre pour la TVA de 2026 (+1,8 %).
+- Ce qui change : les deux fractions sont comptées. La loi de finances de fin de gestion du 3 décembre relève la TVA de 2026, soit environ +2,5 % (estimation). C’est plus que l’inflation (2,1 %), qui est donc retirée en entier.
+- Départements : la perte de TVA passe de 296 à 447 M€ au total, l’effet 2027 de 1 127 à 1 278 M€. L’analyse faite pour Départements de France (15 décembre) donne 459 M€, sur un périmètre un peu plus large.
+- Intercommunalités : le chiffrage public d’octobre est multiplié par 1,47 pour la même raison. L’effet total 2027 passe de 1 353 à 1 444 M€. Estimation à confirmer avec la TVA définitive de 2026. Communes : rien ne change.
+- Projections 2028-2029 des départements recalculées. Les réglages de TVA enregistrés dans votre navigateur avant cette correction sont remplacés ; les autres sont gardés.
+- Visuels refaits. Le graphique ne montre plus que le budget adopté : les anciennes versions du texte avaient été chiffrées avec la TVA d’octobre.
 
 **22 décembre 2026, après-midi** : départements.
 

@@ -1242,7 +1242,7 @@ tr.row.missrow .rowbtn .t::after{content:"Donnée manquante";margin-left:8px;bac
         <h2>Hypothèses mesure par mesure</h2>
         <div id="methCards"></div>
         <h2>Vérification des calculs</h2>
-        <p>Chaque mesure est recoupée avec le chiffrage national de BP Avocats, dont le repère figure dans la page « Méthode », et les calculs sont contrôlés par un jeu de tests automatiques (valeurs saisies, fourchette, trajectoire, versions du texte). Agrégées sur les 95 départements, les formules redonnent la CPEB chiffrée par Départements de France (562 M€ contre 551 M€) et le FCTVA (279 M€ contre 258 M€). L’écrêtement de TVA dépend de la lecture : 296 M€ en lecture centrale, 447 M€ en lecture de Départements de France, qui le chiffre à 459 M€. Cette vérification est interne : elle ne remplace pas la confrontation aux notifications de 2027.</p>
+        <p>Chaque mesure est recoupée avec le chiffrage national de BP Avocats, dont le repère figure dans la page « Méthode », et les calculs sont contrôlés par un jeu de tests automatiques (valeurs saisies, fourchette, trajectoire, versions du texte). Agrégées sur les 95 départements, les formules redonnent la CPEB chiffrée par Départements de France (562 M€ contre 551 M€) et le FCTVA (279 M€ contre 258 M€). L’écrêtement de TVA ressort à 447 M€ sur ces 95 départements, contre 459 M€ pour Départements de France, dont le périmètre est plus large. Cette vérification est interne : elle ne remplace pas la confrontation aux notifications de 2027.</p>
         <h2>La perspective BP 2027</h2>
         <p>Elle part du BP 2026 que vous saisissez (prérempli, en attendant, par le réalisé 2025 de l’OFGL) et y ajoute, regroupement par regroupement, l’écart entre le BP 2026 et vos propositions 2027 ; pour le reste du budget, une évolution et des ajustements ponctuels ; enfin les mesures de fonctionnement du texte choisi, chacune décochable pour éviter les doubles comptes. Le FCTVA 2027 découle des dépenses éligibles de la mesure FCTVA, l’emprunt d’équilibre boucle le financement et l’encours de fin 2027 en découle.</p>
         <p>Les propositions se saisissent à la main, se collent depuis un tableur ou s’importent d’un fichier Excel (.xlsx) ou CSV. L’import propose une correspondance des colonnes, détecte l’unité des montants, écarte les lignes de total et affiche un contrôle des totaux avant validation. Les fichiers sont lus dans le navigateur, sans envoi ni bibliothèque externe.</p>
@@ -1695,12 +1695,12 @@ function defsFor(D,META){
  {id:'tva',grp:'plf_f',sect:'F',chart:'Écrêtement TVA',title:'Écrêtement de la dynamique des fractions de TVA',ref:'Loi de finances, article 108 (36 du projet)',short:'Exonérée, texte rejeté',out:1,
   chip:'Départements exonérés en séance le 19/10, mais texte rejeté le 4/11 : l’écrêtement reste dans la copie du Gouvernement',nature:'Moindre recette fiscale',
   params:[
-   {k:'base',l:'Fraction de TVA compensant le foncier bâti (base 2026)',u:'M€',v:D.tfpb26,presets:D.cvae26?[['Foncier bâti + CVAE : '+F1.format(D.tfpb26+D.cvae26)+' M€',Math.round((D.tfpb26+D.cvae26)*1000)/1000]]:null,src:'Fraction retenue au potentiel fiscal 2026 (OFGL, dotations des départements). Fraction CVAE : '+F1.format(D.cvae26)+' M€.',ou:'Compte 7351 au BP 2026 (notification de l’automne 2025)'},
-   {k:'g',l:'Dynamique nationale de la TVA',u:'%',v:1.8,presets:[['Au moins l’inflation : 2,1 % (lecture de Départements de France)',2.1]],src:'TVA nationale 2026, base de la fraction 2027 (présentation au Comité des finances locales).'},
-   {k:'i',l:'Inflation de l’année précédente',u:'%',v:2.1,src:'Inflation 2026 retenue par le PLF 2027.'}],
+   {k:'base',l:'Fractions de TVA compensant le foncier bâti et la CVAE (base 2026)',u:'M€',v:Math.round((D.tfpb26+(D.cvae26||0))*1000)/1000,presets:D.cvae26?[['Foncier bâti seul : '+F1.format(D.tfpb26)+' M€',D.tfpb26]]:null,src:'Les deux fractions sont visées par l’article 108, qui renvoie à l’article 16 de la loi de finances 2020 (foncier bâti : '+F1.format(D.tfpb26)+' M€) et à l’article 55, XXV, de la loi de finances 2023 (CVAE des départements : '+F1.format(D.cvae26)+' M€). Montants du potentiel fiscal 2026 (OFGL).',ou:'Comptes 7351 et 7352 : douzièmes versés en 2026'},
+   {k:'g',l:'Dynamique nationale de la TVA',u:'%',v:2.5,presets:[['Prévision d’octobre 2026 : 1,8 %',1.8]],src:'Croissance de la TVA nationale en 2026, base de la fraction 2027. Le PLF prévoyait 215,5 Md€ après 211,7 Md€ (+1,8 %) ; la loi de fin de gestion du 3 décembre 2026 relève la part de l’État de 1,4 Md€ : environ +2,5 % (déduction de l’outil). Produit définitif connu début 2027.'},
+   {k:'i',l:'Inflation de l’année précédente',u:'%',v:2.1,src:'Inflation 2026 hors tabac retenue par le PLF 2027. Les indices de l’Insee, connus jusqu’en novembre, donnent 2,1 à 2,2 %.'}],
   calc:function(p){if(p.g<=0)return 0;return -p.base*(p.g-Math.max(0,p.g-p.i))/100;},hint:function(p){var l=p.g<=0?0:p.g-Math.max(0,p.g-p.i);return F1.format(p.base)+' M€ × '+pct(l);},
-  formula:'<b>Fraction × (dynamique de la TVA − dynamique conservée).</b> La fraction ne progresse plus que de la TVA diminuée de l’inflation, si c’est positif. Avec +1,8 % et 2,1 %, elle est gelée en 2027.',
-  note:'Deux lectures coexistent. Lecture centrale, celle du Comité des finances locales et de BP Avocats : 1,8 % de la seule fraction foncier bâti (284 M€ au niveau national ; BP Avocats pour ce département : '+mM1(-b.tva)+'). Lecture de Départements de France : 2,1 % du foncier bâti et de la CVAE (459 M€ au niveau national). La fourchette couvre la seconde.',fiab:'etaye'},
+  formula:'<b>Fraction × (dynamique de la TVA − dynamique conservée).</b> La fraction ne progresse plus que de la TVA diminuée de l’inflation, si c’est positif. Avec +2,5 % et 2,1 %, elle ne garde que 0,4 % ; elle ne peut pas, du fait de cette mesure, passer sous le montant de 2026.',
+  note:'Corrigé le 22 décembre 2026 : l’outil ne comptait que la fraction foncier bâti, avec une TVA à +1,8 %. L’assiette et le taux sont désormais ceux de l’analyse de Départements de France (459 M€ au niveau national). Le Gouvernement affichait 284 M€ en octobre ; BP Avocats, sur cette base, '+mM1(-b.tva)+' pour ce département.',fiab:'etaye'},
  {id:'dilico',grp:'plf_f',sect:'F',chart:'Étalement DILICO',title:'Étalement sur cinq ans du reversement du DILICO',ref:'Loi de finances, article 174 (84 du projet)',short:'Non examinée (2e partie)',
   chip:'Seconde partie : non examinée par l’Assemblée après le rejet de la première partie',nature:'Moindre recette 2027',
   params:[
@@ -1885,6 +1885,7 @@ function loadDep(code,o){
  cur.code=code;cur.D=DEPS[code];cur.MEAS=defsFor(cur.D,META);cur.MAP={};cur.MEAS.forEach(function(m){cur.MAP[m.id]=m;});cur.REFS=refsFor(cur.D);cur.NAT=natFor(cur.MEAS,cur.REFS);
  if(o.chosen)cur.chosen=true;
  var st=clone(cur.NAT),sv=(readStore().per||{})[code];
+ st.tvaMaj='2026-12-22';if(sv&&sv.tvaMaj!==st.tvaMaj&&sv.p)delete sv.p.tva;/* correction de la TVA : un réglage enregistré avant cette date est ignoré */
  if(sv){
   Object.keys(st.p).forEach(function(id){Object.keys(st.p[id]).forEach(function(k){if(sv.p&&sv.p[id]&&typeof sv.p[id][k]==='number')st.p[id][k]=sv.p[id][k];});});
   Object.keys(st.r).forEach(function(k){if(sv.r&&typeof sv.r[k]==='number')st.r[k]=sv.r[k];});
@@ -1964,11 +1965,11 @@ function prospective(){
    2026 : estimation par poste testée sur le passé (DMTO de janvier à septembre, RSA versé par les CAF, tendances propres).
    2027-2029 : scénarios de conjoncture sourcés. La méthode « tendances » reste disponible. */
 var CONJ={
- bdf:{label:'Banque de France',infl:{2026:2.3,2027:1.9,2028:1.6,2029:1.6},tva:{2026:1.8,2027:1.8,2028:2.5,2029:2.5},dmto:{2027:0,2028:1,2029:1},rsaVol:{2027:0,2028:-1.5,2029:-1},perso:1.5,taux:4.84,apap:0,
+ bdf:{label:'Banque de France',infl:{2026:2.3,2027:1.9,2028:1.6,2029:1.6},tva:{2026:1.8,2027:2.5,2028:2.5,2029:2.5},dmto:{2027:0,2028:1,2029:1},rsaVol:{2027:0,2028:-1.5,2029:-1},perso:1.5,taux:4.84,apap:0,
   src:'Projections de la Banque de France du 15/09/2026 : inflation 2,3 % en 2026, 1,9 % en 2027 et 1,6 % en 2028 ; chômage stable à 8,3 % en 2026 et 2027, puis 8,0 % en 2028. Taux à 10 ans observé le 7/10/2026 : 4,84 %. DMTO, volumes du RSA et masse salariale : hypothèses du kit cohérentes avec ce scénario.'},
- gouv:{label:'Gouvernement',infl:{2026:2.1,2027:1.8,2028:1.8,2029:1.8},tva:{2026:1.8,2027:1.8,2028:2.8,2029:2.8},dmto:{2027:2,2028:2,2029:2},rsaVol:{2027:0,2028:-1,2029:-1},perso:1.5,taux:4.2,apap:0,
+ gouv:{label:'Gouvernement',infl:{2026:2.1,2027:1.8,2028:1.8,2029:1.8},tva:{2026:1.8,2027:2.5,2028:2.8,2029:2.8},dmto:{2027:2,2028:2,2029:2},rsaVol:{2027:0,2028:-1,2029:-1},perso:1.5,taux:4.2,apap:0,
   src:'Prévisions du gouvernement associées au PLF 2027 : croissance 0,5 % en 2026 et 1 % en 2027, inflation 2,1 % puis 1,8 %, taux à 10 ans de 4,2 % en fin d’année ; prolongées par le kit au-delà de 2027. Le Haut Conseil des finances publiques juge la croissance 2027 optimiste.'},
- degr:{label:'Dégradé',infl:{2026:2.6,2027:3.0,2028:2.5,2029:2.0},tva:{2026:1.8,2027:1.8,2028:1.0,2029:1.5},dmto:{2027:-10,2028:-3,2029:0},rsaVol:{2027:4,2028:2,2029:0},perso:2.5,taux:5.8,apap:0.5,
+ degr:{label:'Dégradé',infl:{2026:2.6,2027:3.0,2028:2.5,2029:2.0},tva:{2026:1.8,2027:2.5,2028:1.0,2029:1.5},dmto:{2027:-10,2028:-3,2029:0},rsaVol:{2027:4,2028:2,2029:0},perso:2.5,taux:5.8,apap:0.5,
   src:'Hypothèse du kit : inflation de 3 % en 2027, DMTO en recul de 10 % en 2027 puis de 3 %, chômage en hausse (volumes du RSA +4 % puis +2 %), taux d’emprunt nouveau de 6,4 %, masse salariale +2,5 % par an.'},
  tend:{label:'Tendances 2023-2025',src:'Ancienne méthode : recettes et dépenses à une évolution annuelle unique (médiane des départements 2023-2025 par défaut, réglable dans la référence).'}
 };
@@ -2350,10 +2351,8 @@ function sensList(){
  var nr=nextDecRate();
  if(included('cpeb')&&nr!==null&&p.cpeb.taux<nr)add('cpeb','CPEB : un décile plus contributif','Taux de '+F2.format(nr)+' % sur '+F1.format(p.cpeb.rrf)+' M€',-p.cpeb.rrf*(nr-p.cpeb.taux)/100,function(){p.cpeb.taux=nr;},'cpeb');
  if(included('tva')){
-  /* base élargie à la CVAE si elle ne l'inclut pas déjà ; la lecture de Départements de France retient en outre un écrêtement égal à l'inflation */
-  var withC=p.tva.base<D.tfpb26+D.cvae26-0.5,full=withC?p.tva.base+(D.cvae26||0):p.tva.base,l=p.tva.g<=0?0:p.tva.g-Math.max(0,p.tva.g-p.tva.i);
-  if(withC&&D.cvae26)add('tvacvae','Écrêtement étendu à la fraction CVAE','Base de '+F1.format(full)+' M€ au taux de '+F1.format(l)+' %',-1,function(){p.tva.base=Math.round(full*1000)/1000;},'tva','tva');
-  if(full>p.tva.base+0.01||p.tva.g<p.tva.i)add('tvadf','Lecture de Départements de France : écrêtement de '+F1.format(p.tva.i)+' % sur le foncier bâti et la CVAE','Base de '+F1.format(full)+' M€ ; au niveau national, 459 M€ au lieu de 284 M€',-1,function(){p.tva.base=Math.round(full*1000)/1000;if(p.tva.g<p.tva.i)p.tva.g=p.tva.i;},'tva','tva');
+  if(p.tva.g>1.8&&p.tva.i>1.8)add('tvaoct','TVA nationale 2026 : +1,8 %, prévision d’octobre','Fractions gelées au lieu de progresser de '+F1.format(Math.max(0,p.tva.g-p.tva.i))+' % ; retenue de 1,8 %',1,function(){p.tva.g=1.8;},'tva','tva');
+  if(p.tva.i<2.2&&p.tva.g>=2.2)add('tvainfl','Inflation 2026 : 2,2 % au lieu de '+F1.format(p.tva.i)+' %','Haut de l’estimation tirée des indices de l’Insee',-1,function(){p.tva.i=2.2;},'tva','tva');
  }
  if(included('sauv')&&p.sauv.m1>0)add('fs1','Part pérenne du fonds de sauvegarde non reconduite','Aucune attribution en 2027',-p.sauv.m1,function(){p.sauv.m1=0;},'sauv');
  if(included('urgence')){var v86=Math.max(0,p.sauv.m26-p.sauv.m1)/6;if(v86>0.005&&p.urgence.mt<v86-0.005)add('art86','Aide de l’article 176 répartie comme le fonds 2026','Un sixième de l’abondement exceptionnel',v86-p.urgence.mt,function(){p.urgence.mt=Math.round(v86*1000)/1000;},'urgence');}
@@ -2435,7 +2434,7 @@ function renderBpRec(){
  h+='<ul class="bpnote">';
  if(Math.abs(ef)>=0.05)h+='<li><b>FCTVA, écart de '+m(ef,2)+' M€.</b> Base de dépenses : '+F1.format(bT)+' M€ dans l’outil'+(pf.fa>0?' (prévision saisie)':'')+' contre '+F1.format(bB)+' M€ implicites chez BP Avocats, soit '+m(eBase,2)+' M€. Part gardant le taux de 16,404 % : '+F1.format(s)+' % dans l’outil, '+F0.format(BP_PART)+' % chez BP Avocats pour tous les départements, soit '+m(ePart,2)+' M€.</li>';
  var et=amount(A.tva)+b.tva,tp=state.p.tva,tl=tp.g<=0?0:tp.g-Math.max(0,tp.g-tp.i),tb=D.tfpb26+(D.cvae26||0);
- if(Math.abs(et)>=0.1&&tb>0)h+='<li><b>Écrêtement de TVA, écart de '+m(et,2)+'\u00a0M€.</b> BP Avocats applique à la fraction de foncier bâti et de CVAE ('+F1.format(tb)+'\u00a0M€) un taux implicite de '+F2.format(b.tva/tb*100)+'\u00a0%. L’outil retient par défaut la lecture du Comité des finances locales : '+F1.format(tl)+'\u00a0% d’une fraction de '+F1.format(tp.base)+'\u00a0M€. L’écart est le plus fort pour les départements à forte CVAE ; la page « Calendrier et hypothèses » propose les deux lectures.</li>';
+ if(Math.abs(et)>=0.1&&tb>0)h+='<li><b>Écrêtement de TVA, écart de '+m(et,2)+'\u00a0M€.</b> BP Avocats applique à la fraction de foncier bâti et de CVAE ('+F1.format(tb)+'\u00a0M€) un taux implicite de '+F2.format(b.tva/tb*100)+'\u00a0%. L’outil applique une retenue de '+F1.format(tl)+'\u00a0% à '+F1.format(tp.base)+'\u00a0M€ : la TVA de 2026 dépasse désormais l’inflation, toute l’inflation est donc retirée.</li>';
  var o=fctvaNational();
  if(o.n&&Math.abs(o.eBase+o.ePart)>1)h+='<li><b>Sur les '+o.n+' départements comparables</b> (hors statuts particuliers), l’outil chiffre le FCTVA à '+m(o.outil,0)+' M€ contre '+m(o.bp,0)+' M€ chez BP Avocats : '+m(o.ePart,0)+' M€ de l’écart viennent de la part gardant le taux de 16,404 % (médiane de '+F1.format(META.tend.voirie)+' % dans l’outil), et '+m(o.eBase,0)+' M€ de la base de dépenses.</li>';
  h+='<li>Qui a raison sur cette part ? Les textes publiés ne le tranchent pas : cela dépend du périmètre exact des dépenses qui gardent le taux de 16,404 % (voirie, transition écologique). Votre service financier peut le trancher en isolant ces dépenses dans son programme d’investissement, puis en saisissant la prévision de FCTVA 2027 (Vos données, FCTVA).</li>';
