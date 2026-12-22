@@ -956,6 +956,7 @@ body{--top-h:112px}
 @media (max-width:1180px){.top2 .prod span{display:none}.top2 .ctxcur{display:none}}
 @media (max-width:900px){body{--top-h:0px}.top.top2{position:static}.top2 .trow{flex-wrap:wrap;height:auto!important;padding:8px 12px;gap:8px}.top2 .prod{display:none}.top2 .qbox{flex:1 1 100%;max-width:none;order:2}.top2 .tacts{order:1;margin-left:0}.top2 .ctx{flex-wrap:wrap;gap:6px}.top2 .ctxk,.top2 .ctxcur{display:none}.top2 .ctx .lseg{order:1;flex:1 1 100%;display:flex}.top2 .ctx .lseg button{flex:1;padding:7px 4px;font-size:13px}.top2 .ctx .vsel{order:2;flex:1 1 100%;max-width:none;margin:0}}
 .chk2{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:14px;margin-top:4px}.chk2 input{margin-top:3px}
+.agebar{margin:0 0 18px;padding:10px 14px;border-left:4px solid var(--yellow);background:var(--yellow-bg);color:var(--yellow-ink);border-radius:8px;font-size:14px;line-height:1.5}.agebar.old{border-left-color:var(--salmon);background:var(--chip-out);color:var(--chip-out-ink)}.agebar[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -1007,6 +1008,7 @@ body{--top-h:112px}
       <div class="row"><span>Épargne BP 2027, perspective</span><b id="sumPersp"></b></div></div>
   </aside>
   <main class="main">
+    <p class="agebar" id="ageTextes" hidden></p>
     <section class="page" id="p-france" aria-labelledby="h-fr">
       <h1 id="h-fr">Le PLF 2027, commune par commune</h1>
       <p class="lede">Effort 2027 par habitant du budget principal, CNRACL comprise, d’après le chiffrage public du texte initial, proche du texte adopté (qui allège le FCTVA et ne prélève pas la CPEB sous 10 000 €). Recherchez une collectivité en haut de l’écran, ou choisissez un département sur la carte.</p>
@@ -1527,6 +1529,15 @@ var SCEN={depose:{label:'Texte déposé',d:'Copie initiale du Gouvernement (1er 
  ord:{label:'Ordonnance (art. 47)',d:'Faute de vote dans les délais, le Gouvernement peut mettre en vigueur sa copie initiale par ordonnance : mêmes chiffres que le texte déposé, sans les mesures négociées depuis. Voie jamais utilisée. Possible pour le PLF après le 17 décembre à minuit ; devenue improbable depuis l’engagement du 49.3, le Premier ministre l’ayant écartée le 9 décembre.'},
  a49:{label:'Texte adopté',d:'Budgets 2027 de l’État et de la Sécurité sociale adoptés par 49.3 (adoption définitive le 18 décembre, Conseil constitutionnel saisi le 21). Pour le bloc communal : baisse du FCTVA (taux de 16,404 % gardé pour la voirie, la transition écologique et certaines dépenses des bâtiments scolaires et des SDIS, comptes fixés par arrêté), CPEB au barème initial (2,4 Md€, 3 % pour les 2 % de communes les plus favorisées) avec un seuil de 10 000 €, mise en réserve en 2027 et reversée à 90 % en 2028 (10 % au FPIC), DILICO reversé par cinquièmes jusqu’en 2031, fonds de soutien de l’article 177 ouvert aux intercommunalités (80 M€ selon la Banque des Territoires), dotation « ressources durables » de 50 M€ pour les communes rurales à habitat dispersé, hausse de 3 points de la cotisation CNRACL (décret de 2025).'}};
 var ETAT_TXT='PLF et PLFSS 2027 définitivement adoptés le 18 décembre par 49.3 ; Conseil constitutionnel saisi des deux textes le 21 décembre ; lois non promulguées (état vérifié le 22 décembre 2026).';
+/* Âge de l'état des textes : même règle que l'outil des départements (plus de 3 jours, puis plus de 10 jours). Date à changer avec ETAT_TXT. */
+var ETAT_DATE='2026-12-22';
+function etatAgeTxt(){
+ var a=ETAT_DATE.split('-'),n=new Date(),j=Math.round((new Date(n.getFullYear(),n.getMonth(),n.getDate())-new Date(+a[0],+a[1]-1,+a[2]))/864e5);
+ if(j>10)return {c:'old',t:'Attention : l’état des textes a '+j+' jours ; la décision du Conseil constitutionnel ou la promulgation ont pu intervenir depuis. Vérifiez avant de citer.'};
+ if(j>3)return {c:'',t:'État des textes vérifié il y a '+j+' jours : revérifiez avant de citer.'};
+ return null;
+}
+(function(){var e=etatAgeTxt(),b=document.getElementById('ageTextes');if(!e||!b)return;b.textContent=e.t;b.className='agebar '+e.c;b.hidden=false;if(e.c)ETAT_TXT+=' '+e.t;})();
 var state={scen:'a49',p:{fctva:{fa:0,base:0}},r:{cibleCd:12,cibleTx:8}},cur={code:null,D:null,MEAS:[],MAP:{}};
 var S={code:null,L:'bp',gR:0,gD:0,page:'france',fdptpCut:false,gDmto:0,mapT:'C',mapDep:null,scen:'a49',a85:false,a87:0,fctvaM:'inv',cnrM:'auto',dgf:0,inc26:true,incN:true,o26:0};
 try{var sv=JSON.parse(localStorage.getItem('plf2027-bloc')||'{}');if(sv&&IDX[sv.code]){S.code=sv.code;}if(sv&&LECT[sv.L])S.L=sv.L;}catch(e){}
