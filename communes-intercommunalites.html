@@ -1647,7 +1647,7 @@ function renderPresse(){
  var x=presseB(),d=x.d,y=x.y,R=x.R,b=d.bpa;
  if(d.noData){el.innerHTML='<p>Les comptes 2025 '+esc(deN(d.nom))+' ne sont pas publiés : le communiqué ne peut pas être chiffré.</p>';return;}
  var o=alertesHtml(R,true)+'<div class="cp-top"><span class="cp-draft">Projet – à valider avant diffusion</span><span class="cp-org">'+esc(d.nom)+' · Communiqué de presse · '+dateFr()+'</span></div>';
- o+='<div class="cp-kick">Projet de loi de finances 2027</div>';
+ o+='<div class="cp-kick">Budgets 2027 de l’État et de la Sécurité sociale</div>';
  o+='<h2 class="cp-t">'+esc(presseTitreB(x))+'</h2><p class="chapo">'+esc(presseChapoB(x))+'</p>';
  o+='<div class="hero"><div class="n">'+(x.T<0.0005?'<\u00a01<small>\u00a0k€</small>':(x.T>=1?m(-x.T,1)+'<small> M€</small>':'−'+F0.format(Math.round(x.T*1000))+'<small> k€</small>'))+'</div><p><b>Effet sur le budget 2027</b> par rapport aux comptes 2025 et aux règles en vigueur (lecture : '+esc(LECT[x.L].toLowerCase())+'). '+(x.F>=0.0005?'Dont <b>'+mon(x.F)+'</b> sur le fonctionnement'+(x.I>=0.0005?' et <b>'+mon(x.I)+'</b> sur l’investissement (FCTVA)':'')+'. ':'')+(isFinite(R.eb27)?'Épargne brute projetée pour 2027 : <b>'+mon(R.eb27)+'</b> (2025 : '+mon(R.eb0)+').':'')+'</p></div>';
  o+='<div class="two"><div><h3>Ce que perd '+esc(x.nom)+' en 2027</h3><table class="pl"><tbody>'+(x.Ls.length?x.Ls.map(function(r){return '<tr><td>'+r.l+'</td><td class="v '+cls(r.v)+'">'+monS(r.v)+'</td></tr>';}).join(''):'<tr><td>Aucune mesure chiffrée dans cette version</td><td class="v">0</td></tr>')+'<tr class="tot"><td>Total</td><td class="v '+cls(-x.T)+'">'+monS(-x.T)+'</td></tr></tbody></table></div>';

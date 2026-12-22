@@ -1,6 +1,8 @@
 # Simulateurs PLF 2027 pour les collectivités
 
-Deux outils gratuits pour chiffrer l’effet du projet de loi de finances (PLF) 2027, du PLFSS et de la hausse des cotisations CNRACL sur le budget d’une collectivité, avec les données publiques.
+![Que coûtera le budget 2027 de l’État à votre collectivité ? Carte de l’effort par habitant demandé à chaque département](visuels/couverture.png)
+
+Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) et de la Sécurité sociale (PLFSS), adoptés le 18 décembre 2026, et de la hausse des cotisations CNRACL sur le budget d’une collectivité, avec les données publiques.
 
 | Outil | Fichier | Couverture |
 |---|---|---|
@@ -11,11 +13,27 @@ Deux outils gratuits pour chiffrer l’effet du projet de loi de finances (PLF) 
 
 **Utiliser hors ligne** : téléchargez le fichier HTML et ouvrez-le dans un navigateur récent (Edge, Chrome, Firefox, Safari). Aucune installation, aucune connexion nécessaire.
 
+## Comprendre en cinq images
+
+| ![Schéma d’un Ehpad, un étage par dépense. Aujourd’hui : soins payés par la Sécurité sociale, dépendance par le département et les résidents, hébergement par les résidents. Au 1er janvier 2028 : soins et dépendance réunis dans un forfait versé par la Sécurité sociale, avec une participation des résidents.](visuels/en-images/1-ehpad-qui-paie-quoi.png) | ![Carte des 23 territoires qui testent déjà le nouveau financement des Ehpad ; les autres suivent au 1er janvier 2028](visuels/en-images/2-ehpad-23-territoires.png) | ![Cent pièces d’un euro : 90 sont rendues en 2028, 10 sont redistribuées par un fonds de péréquation](visuels/en-images/3-cpeb-aller-retour.png) |
+|---|---|---|
+| **Ehpad : qui paiera quoi ?** La dépendance sort du budget direct des départements. | **Qui teste déjà ?** 23 territoires depuis juillet 2025. | **La CPEB fait l’aller-retour** : 90 % rendus l’année suivante. |
+
+| ![Pour un département de 620 000 habitants, 4,7 M€ de perte : 2 semaines de RSA, 3 semaines d’APA, 1,1 mois de PCH ou 1,3 mois de contribution aux pompiers](visuels/en-images/4-impacts-departement.png) | ![Pour une ville de 120 000 habitants, 5,8 M€ de perte : 3 semaines de salaires, 14 % de l’épargne ou 20 % de l’équipement d’une année](visuels/en-images/5-impacts-ville.png) |
+|---|---|
+| **Pour un département** : la perte traduite en mois de solidarité. | **Pour une ville** : la perte traduite en salaires et en travaux. |
+
+*Images libres de reprise, avec la mention de la source. Exemples réels anonymisés, budget adopté, chiffres au 22 décembre 2026. Ordres de grandeur, pas des coupes décidées.*
+
+## Où en est le budget ?
+
+![Calendrier : dépôt le 1er octobre, 49.3 le 16 décembre, adoption définitive le 18, Conseil constitutionnel saisi le 21, décision et promulgation attendues d’ici fin décembre, réforme des Ehpad au 1er janvier 2028](visuels/calendrier.png)
+
 ## En un coup d’œil
 
 ![Effort estimé des collectivités en 2027 selon la version du texte](visuels/effort-par-version.png)
 
-*Les textes engagés par 49.3 reviennent presque à la copie du Gouvernement : environ 5,4 Md€ d’effort en 2027, contre 2,2 Md€ dans la version du Sénat. Totaux des simulateurs, état au 18 décembre 2026.*
+*Le budget adopté revient presque à la copie du Gouvernement : environ 5,4 Md€ d’effort en 2027, contre 2,2 Md€ dans la version du Sénat. Totaux des simulateurs, au 22 décembre 2026.*
 
 | | |
 |---|---|
@@ -24,11 +42,14 @@ Deux outils gratuits pour chiffrer l’effet du projet de loi de finances (PLF) 
 | ![Résultat pour un département](visuels/departements-resultat.png) | ![Perspective BP 2027](visuels/communes-perspective-bp2027.png) |
 | **Les départements** : effet du PLF et du PLFSS, fourchette, solidité du chiffrage, données à renseigner. | **Du BP 2026 au BP 2027** : vos propositions 2027 et les mesures du texte, export Excel. |
 
-![Diapositive de la présentation aux élus](visuels/presentation-elus.png)
+| ![Prospective 2027-2029 d’un département](visuels/departements-prospective.png) | ![Diapositive de la présentation aux élus](visuels/presentation-elus.png) |
+|---|---|
+| **La projection jusqu’en 2029** : épargne, emprunt et désendettement, avec le nouveau financement des Ehpad à partir de 2028. | **Une présentation prête pour les élus**, calculée avec les chiffres de la collectivité : ici, d’où vient l’effort. |
 
-*Une présentation prête pour les élus, calculée avec les chiffres de la collectivité : ici, l’effort selon chaque version du texte.*
+<details>
+<summary><b>Archives : les images du 15 décembre, avant l’adoption définitive</b></summary>
 
-## Nouveautés du 15 décembre en images
+Chiffres et textes de cette date, conservés pour mémoire. Ils ne tiennent pas compte des mesures ajoutées ensuite, comme la hausse du concours PCH.
 
 | | |
 |---|---|
@@ -40,6 +61,8 @@ Deux outils gratuits pour chiffrer l’effet du projet de loi de finances (PLF) 
 | **Les alertes à l’ouverture** : ce qui manque pour un chiffrage fiable, avec un bouton pour le compléter. | |
 
 *Exemples réels anonymisés (un département de 620 000 habitants, une ville de 120 000 habitants), version 49.3, état des textes au 15 décembre 2026. Ordres de grandeur, pas des coupes décidées.*
+
+</details>
 
 ## Ce que font les outils
 
@@ -105,6 +128,8 @@ Sources : textes définitifs de l’Assemblée nationale, [n° 412](https://www.
 - Corse : la DREES publie sa dépense d’APA en établissement (11,0 M€ en 2024). Elle remplace l’estimation de 14,3 M€ ; le gain supposé des autres départements varie de moins de 0,2 %.
 - Paragraphe pour le rapport d’orientation budgétaire (départements) : il reprenait encore les chiffres et la situation du texte déposé. Il est désormais calculé sur le texte adopté. **Si vous l’avez copié avant cette date, remplacez-le.**
 - Communes et intercommunalités : même correction du paragraphe de rapport, qui parlait encore d’un texte « en navette ». La projection 2028-2029 compte désormais le reversement de 90 % de la CPEB l’année suivante, prévu par la loi et déjà compté pour les départements. L’épargne projetée des collectivités contributrices augmente d’autant ; rien ne change pour les autres.
+- Page d’accueil du site : elle présentait encore les textes comme « en cours d’examen » (état du 12 décembre).
+- Visuels : captures refaites sur les outils à jour, calendrier et cinq images explicatives.
 - Aide intégrée : elle proposait encore de comparer des versions du texte retirées le 18 décembre.
 - Numéros d’articles, calendrier et saisine du Conseil constitutionnel mis à jour dans les deux outils. Effets 2027 affichés inchangés.
 
