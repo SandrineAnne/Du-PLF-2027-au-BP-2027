@@ -49,7 +49,7 @@ Deux outils gratuits pour chiffrer l’effet du projet de loi de finances (PLF) 
 - Note de synthèse imprimable, paragraphe pour le rapport d’orientation budgétaire, présentation pour les élus.
 - Projet de communiqué de presse chiffré, avec des équivalences concrètes tirées des comptes publics de la collectivité (mois d’allocations RSA, d’APA ou de PCH pour un département ; salaires, investissement, DGF pour une commune ou une intercommunalité) ; citation et demandes à rédiger.
 - Alertes dès l’ouverture sur les données à compléter pour un chiffrage fiable (fonds de sauvegarde 2026 pour un département ; DGF 2027, évolution du budget, effets 2026, fonds de soutien pour une commune).
-- Communes et intercommunalités : budget principal, budgets annexes ou consolidé ; commune et part de l’intercommunalité ; FDPTP et fonds départemental des droits de mutation ; dotations nouvelles (articles 85 et 87) ; mode simplifié pour les petites communes.
+- Communes et intercommunalités : budget principal, budgets annexes ou consolidé ; commune et part de l’intercommunalité ; FDPTP et fonds départemental des droits de mutation ; dotations nouvelles (articles 175 et 177) ; mode simplifié pour les petites communes.
 
 ## Confidentialité
 
@@ -67,10 +67,11 @@ Toutes ces données sont publiées sous Licence Ouverte 2.0 (Etalab).
 
 ## Limites
 
-- Estimations sur le texte adopté : elles ne valent pas notification.
+- Estimations sur le texte adopté : elles ne valent pas notification. Le Conseil constitutionnel, saisi le 21 décembre 2026, peut encore censurer des mesures ; la baisse du FCTVA figure parmi celles qui sont contestées.
+- Ehpad (départements, 2028-2029) : seul le chiffre national de 155 M€ vient du Gouvernement. Son caractère annuel, sa répartition et sa stabilité sont des hypothèses de l’outil, réglables page Prospective.
 - Plusieurs mesures sont réparties faute de clé publiée ; leur fiabilité est indiquée dans les outils.
 - Texte adopté : la baisse du FCTVA est appliquée avec la moindre baisse nationale (71 M€ sur 2,1 Md€), faute de détail par collectivité ; la CPEB reprend le barème de la copie initiale (chiffrage BP Avocats), sans prélèvement sous 10 000 €.
-- Les dotations nouvelles du bloc communal (articles 85 et 87) s’ajoutent sur déclaration : leurs critères ne sont pas applicables avec les données publiques.
+- Les dotations nouvelles du bloc communal (articles 175 et 177) s’ajoutent sur déclaration : leurs critères ne sont pas applicables avec les données publiques.
 - Certaines communes comptabilisent le fonds départemental des droits de mutation avec un an de décalage ou sur un autre compte : elles apparaissent sans montant.
 
 ## Retours de test
@@ -79,9 +80,35 @@ Chaque outil propose, dans « Prise en main », un compte rendu de test à copie
 
 ## Mises à jour
 
-L’état des textes est daté dans chaque outil. Les chiffres seront actualisés après l’adoption définitive.
+L’état des textes est daté dans chaque outil. Les chiffres seront revus après la décision du Conseil constitutionnel et la promulgation.
 
-**22 décembre 2026** : projections 2028-2029 des départements. La loi de financement de la Sécurité sociale 2027 (article 38) généralise au 1er janvier 2028 le forfait global unique des Ehpad : l’ARS finance seule les soins et la dépendance, le département ne verse plus l’APA en établissement et reverse à l’État un montant figé. Le Gouvernement chiffre le gain à 155 M€ par an pour les départements (exposé de son amendement n° 1359). L’outil le répartit au prorata de l’APA en établissement 2024 (DREES) entre les départements qui n’expérimentent pas déjà la réforme ; les 23 expérimentateurs restent à 0. Gain supposé stable en 2029, réglable page Prospective. Calendrier : adoption définitive du 18 décembre. Chiffres 2027 inchangés.
+**Numéros d’articles.** Les deux lois ont été renumérotées dans leur texte définitif. Les outils citent les nouveaux numéros ; les mises à jour antérieures au 22 décembre 2026 ci-dessous gardent ceux du projet.
+
+| Mesure | Projet | Texte définitif |
+|---|---|---|
+| Dotations de l’État et variables d’ajustement | 34 | 106 |
+| FCTVA | 35 | 107 |
+| Écrêtement de la TVA | 36 | 108 |
+| DILICO | 84 | 174 |
+| Dotation des communes rurales | 85 | 175 |
+| Aides exceptionnelles aux départements | 86 | 176 |
+| CPEB et fonds de soutien | 37 et 87 | 177 |
+| Sécurité sociale : CSG des départements et concours PCH | 13 | 19 |
+| Sécurité sociale : financement des Ehpad | 38 | 67 |
+| Sécurité sociale : objectif de dépenses de la branche autonomie | 48 | 79 |
+
+Sources : textes définitifs de l’Assemblée nationale, [n° 412](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf) (financement de la sécurité sociale) et [n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf) (finances), avant publication au Journal officiel.
+
+**22 décembre 2026, corrections** : relecture complète sur les textes définitifs.
+
+- Ehpad : la première rédaction disait que l’ARS « finance seule » les soins et la dépendance et que le reversement était « figé ». C’était inexact : les résidents gardent une participation, et le reversement est calculé sur la moyenne des dépenses 2025 à 2027. Le Gouvernement n’indique pas que les 155 M€ sont annuels : c’est une hypothèse de l’outil.
+- Corse : la DREES publie sa dépense d’APA en établissement (11,0 M€ en 2024). Elle remplace l’estimation de 14,3 M€ ; le gain supposé des autres départements varie de moins de 0,2 %.
+- Paragraphe pour le rapport d’orientation budgétaire (départements) : il reprenait encore les chiffres et la situation du texte déposé. Il est désormais calculé sur le texte adopté. **Si vous l’avez copié avant cette date, remplacez-le.**
+- Communes et intercommunalités : même correction du paragraphe de rapport, qui parlait encore d’un texte « en navette ». La projection 2028-2029 compte désormais le reversement de 90 % de la CPEB l’année suivante, prévu par la loi et déjà compté pour les départements. L’épargne projetée des collectivités contributrices augmente d’autant ; rien ne change pour les autres.
+- Aide intégrée : elle proposait encore de comparer des versions du texte retirées le 18 décembre.
+- Numéros d’articles, calendrier et saisine du Conseil constitutionnel mis à jour dans les deux outils. Effets 2027 affichés inchangés.
+
+**22 décembre 2026** : projections 2028-2029 des départements. La loi de financement de la sécurité sociale 2027 (article 67) généralise au 1er janvier 2028 le forfait global unique des Ehpad, pour les soins et la dépendance. Fixé par l’ARS et versé par la Sécurité sociale, il remplace l’APA en établissement payée par le département ; les résidents gardent une participation. Chaque département reverse à l’État une somme calculée sur la moyenne de ses dépenses de 2025 à 2027. Le Gouvernement annonce 155 M€ au bénéfice des départements ([exposé de son amendement n° 1359](https://www.assemblee-nationale.fr/dyn/17/amendements/3488/AN/1359)). L’outil les répartit au prorata de l’APA en établissement 2024 (DREES) entre les départements qui n’expérimentent pas déjà la réforme. Les 23 territoires expérimentateurs, dont 21 figurent dans l’outil, restent à 0. Gain supposé annuel et stable, réglable page Prospective.
 
 **18 décembre 2026, après-midi** : le texte étant stabilisé, les outils ne proposent plus qu’une version, le budget 2027 adopté par 49.3 ; les versions déposée, Assemblée, Sénat et ordonnance sont retirées, ainsi que la borne « Sénat » de la fourchette. Les hypothèses des projections 2028-2029 restent réglables. La présentation pour les élus est calculée sur le texte adopté (elle reprenait la copie initiale) ; communiqués au présent. Chiffres 2027 inchangés.
 
