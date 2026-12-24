@@ -80,7 +80,7 @@ Chiffres et textes de cette date, conservés pour mémoire. Ils ne tiennent pas 
 
 ## Confidentialité
 
-Tout fonctionne dans le navigateur. Les fichiers importés et les saisies restent sur le poste de l’utilisateur ; rien n’est transmis.
+Tout fonctionne dans le navigateur. Les fichiers importés et les saisies restent sur le poste de l’utilisateur ; rien n’est transmis. Chaque page demande en plus au navigateur d’interdire tout envoi.
 
 ## Sources des données
 
@@ -91,6 +91,12 @@ Tout fonctionne dans le navigateur. Les fichiers importés et les saisies resten
 - Fonds de carte : IGN Admin Express.
 
 Toutes ces données sont publiées sous Licence Ouverte 2.0 (Etalab).
+
+## Ce qui est vérifié à chaque modification
+
+[![Essais](https://github.com/SandrineAnne/Du-PLF-2027-au-BP-2027/actions/workflows/essais.yml/badge.svg)](https://github.com/SandrineAnne/Du-PLF-2027-au-BP-2027/actions/workflows/essais.yml)
+
+Un robot calcule les 36 286 collectivités, compare les totaux nationaux à une référence écrite, importe des fichiers abîmés et des textes piégés, puis ouvre les pages sur un écran de téléphone. Il dit que l’outil tient debout et que ses chiffres ne bougent pas tout seuls. **Il ne dit pas que l’estimation est juste** : cela reste une lecture humaine. Le détail est dans [`tests/`](tests/test_simulateurs.py).
 
 ## Limites
 

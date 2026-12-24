@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; media-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Simulateur PLF et PLFSS 2027 des départements</title>
 <style>
@@ -1819,7 +1820,7 @@ function depCode(d){return d.code.replace('MET69','69M');}
 function isSheet(){return window.matchMedia&&matchMedia('(max-width:1180px)').matches;}
 
 /* Mémorisation locale (RG-07) */
-function readStore(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){return {};}}
+function readStore(){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');return o&&typeof o==='object'?o:{};}catch(e){return {};}}
 function writeStore(s){try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}}
 function save(){if(!cur.code||!state||TOUR.snap)return;var s=readStore();if(cur.chosen)s.last=cur.code;s.per=s.per||{};s.per[cur.code]=state;writeStore(s);}
 function natFor(MEAS,REFS){var p={},inc={},r={};MEAS.forEach(function(ms){p[ms.id]={};ms.params.forEach(function(x){p[ms.id][x.k]=x.v;});inc[ms.id]=true;});REFS.forEach(function(x){r[x.k]=x.v;});return {scen:'a49',p:p,r:r,inc:inc,sel:null,conj:'bdf'};}
@@ -3317,7 +3318,7 @@ function initAide(){
    ========================================================================== */
 var PG_KEY='kit-plf2027-perspective-v1';
 var PBK=['rrf','drf','di','ri','fctva','remb','enc'];
-function pgStore(){try{return JSON.parse(localStorage.getItem(PG_KEY)||'{}')||{};}catch(e){return {};}}
+function pgStore(){try{var o=JSON.parse(localStorage.getItem(PG_KEY)||'{}');return o&&typeof o==='object'?o:{};}catch(e){return {};}}
 function pgDefaults(D){
  var c=D.c25||{},rrf=c.rrf||0,drf=c.drf||0,di=(c.equip||0)+(c.subeq||0),ri=c.rinv||0,fct=c.fctva||0,remb=c.remb||0;
  var emp26=Math.max(0,di+remb-(rrf-drf)-ri);
@@ -3502,7 +3503,7 @@ function pgRenderImport(){
 }
 function pgReadFiles(files){
  var f=files&&files[0];if(!f)return;var rd=new FileReader(),name=f.name;
- if(/\.xlsx$/i.test(name)){rd.onload=function(){pgXlsx(rd.result).then(function(sh){sh=sh.filter(function(s){return s.rows.length;});if(!sh.length){toast('Aucune donnée dans ce classeur.');return;}pgStartImport(sh,name);}).catch(function(e){toast(e.message||'Classeur illisible : enregistrez-le en CSV.');});};rd.readAsArrayBuffer(f);return;}
+ if(/\.xlsx$/i.test(name)){rd.onload=function(){Promise.resolve().then(function(){return pgXlsx(rd.result);}).then(function(sh){sh=sh.filter(function(s){return s.rows.length;});if(!sh.length){toast('Aucune donnée dans ce classeur.');return;}pgStartImport(sh,name);}).catch(function(e){toast(e.message||'Classeur illisible : enregistrez-le en CSV.');});};rd.readAsArrayBuffer(f);return;}
  if(/\.xls$/i.test(name)){toast('Ancien format .xls : enregistrez le fichier en .xlsx ou en CSV.');return;}
  if(/\.(ods|pdf)$/i.test(name)){toast('Format non lu : enregistrez le tableau en .xlsx ou en CSV.');return;}
  rd.onload=function(){var rows=pgCsv(String(rd.result||''));if(!rows.length){toast('Aucune donnée dans ce fichier.');return;}pgStartImport([{nom:name,rows:rows}],name);};

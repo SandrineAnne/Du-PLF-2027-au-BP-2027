@@ -1,0 +1,8 @@
+{
+ "date": "2026-12-24",
+ "a_savoir": "Totaux nationaux en M€ calculés par les simulateurs. Quand un texte ou une donnée change exprès, mettre ces chiffres à jour dans la même modification, après les avoir vérifiés.",
+ "ecart_tolere_pourcent": 0.1,
+ "departements": {"nombre": 95, "effort": -1277.7},
+ "communes": {"nombre": 34961, "effort": 2919},
+ "intercommunalites": {"nombre": 1230, "effort": 1444}
+}
