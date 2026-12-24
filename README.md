@@ -9,7 +9,7 @@ Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) e
 | Départements | `departements.html` | 95 départements de métropole |
 | Communes et intercommunalités | `communes-intercommunalites.html` | 34 961 communes, 1 230 intercommunalités, budgets annexes compris |
 
-> 🟢 **Utilisable dès maintenant, en estimation.** Les montants ne valent pas notification, et le Conseil constitutionnel peut encore censurer des mesures.
+> 🟢 **Utilisable dès maintenant, en estimation.** Des estimations, pas une boule de cristal : les montants ne valent pas notification, et le Conseil constitutionnel peut encore censurer des mesures.
 >
 > Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/Du-PLF-2027-au-BP-2027/issues) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
 
