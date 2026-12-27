@@ -132,6 +132,8 @@ L’état des textes est daté dans chaque outil. Les chiffres seront revus apr�
 
 Sources : textes définitifs de l’Assemblée nationale, [n° 412](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf) (financement de la sécurité sociale) et [n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf) (finances), avant publication au Journal officiel.
 
+**27 décembre 2026** : état des textes revérifié, **chiffres inchangés**. Au Journal officiel du 27 décembre, aucune des deux lois n’est publiée ; aucune décision du Conseil constitutionnel n’a été trouvée. Un septième recours contre la loi de finances, [enregistré le 23 décembre](https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-4.pdf), ne vise aucune mesure sur les collectivités. Le même groupe a aussi saisi le Conseil du financement de la sécurité sociale : le détail de ce recours n’a pas pu être relu.
+
 **22 décembre 2026, soir : correction de la TVA (article 108).** Les pertes affichées jusqu’ici étaient trop faibles pour les départements et les intercommunalités. **Si vous avez déjà diffusé un chiffre, une note ou un communiqué, refaites-les.**
 
 - Ce qui était faux : l’outil des départements ne comptait que la fraction de TVA liée au foncier bâti, pas celle qui remplace la CVAE, et retenait la prévision d’octobre pour la TVA de 2026 (+1,8 %).
