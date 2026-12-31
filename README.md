@@ -9,7 +9,7 @@ Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) e
 | Départements | `departements.html` | 95 départements de métropole |
 | Communes et intercommunalités | `communes-intercommunalites.html` | 34 961 communes, 1 230 intercommunalités, budgets annexes compris |
 
-> 🟢 **Utilisable dès maintenant, en estimation.** Des estimations, pas une boule de cristal : les montants ne valent pas notification, et le Conseil constitutionnel peut encore censurer des mesures.
+> 🟢 **Utilisable dès maintenant, en estimation.** Des estimations, pas une boule de cristal : les montants ne valent pas notification. Le Conseil constitutionnel a validé les mesures sur les collectivités le 30 décembre 2026.
 >
 > Un défaut, une idée ? [Écrire une carte postale](https://sandrineanne.github.io/ecrire/?outil=plf-2027), sans compte, ou [ouvrir un ticket](https://github.com/SandrineAnne/Du-PLF-2027-au-BP-2027/issues) (compte GitHub gratuit nécessaire) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
 >
@@ -33,7 +33,7 @@ Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) e
 
 ## Où en est le budget ?
 
-![Calendrier : dépôt le 1er octobre, 49.3 le 16 décembre, adoption définitive le 18, Conseil constitutionnel saisi le 21, décision et promulgation attendues d’ici fin décembre, réforme des Ehpad au 1er janvier 2028](visuels/calendrier.png)
+![Calendrier : dépôt le 1er octobre, 49.3 le 16 décembre, adoption définitive le 18, mesures sur les collectivités validées par le Conseil constitutionnel le 30, lois publiées au Journal officiel le 31, réforme des Ehpad au 1er janvier 2028](visuels/calendrier.png)
 
 ## En un coup d’œil
 
@@ -50,7 +50,7 @@ Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) e
 
 | ![Prospective 2027-2029 d’un département](visuels/departements-prospective.png) | ![Diapositive de la présentation aux élus](visuels/presentation-elus.png) |
 |---|---|
-| **La projection jusqu’en 2029** : épargne, emprunt et désendettement, avec le nouveau financement des Ehpad à partir de 2028. | **Une présentation prête pour les élus**, calculée avec les chiffres de la collectivité : ici, d’où vient l’effort. |
+| **La projection jusqu’en 2029** : épargne, emprunt et désendettement selon cinq scénarios de conjoncture, avec le financement des Ehpad et la fin du taux de 5 % des droits de mutation en 2028. | **Une présentation prête pour les élus**, calculée avec les chiffres de la collectivité : ici, d’où vient l’effort. |
 
 <details>
 <summary><b>Archives : les images du 15 décembre, avant l’adoption définitive</b></summary>
@@ -102,8 +102,9 @@ Un robot calcule les 36 286 collectivités, compare les totaux nationaux à une 
 
 ## Limites
 
-- Estimations sur le texte adopté : elles ne valent pas notification. Le Conseil constitutionnel, saisi le 21 décembre 2026, peut encore censurer des mesures ; la baisse du FCTVA figure parmi celles qui sont contestées.
+- Estimations sur le texte adopté : elles ne valent pas notification. Le Conseil constitutionnel a validé le 30 décembre 2026 les mesures sur les collectivités ; les deux lois sont promulguées (n° 2026-1330 et n° 2026-1331).
 - Ehpad (départements, 2028-2029) : seul le chiffre national de 155 M€ vient du Gouvernement. Son caractère annuel, sa répartition et sa stabilité sont des hypothèses de l’outil, réglables page Prospective.
+- Projections 2028-2029 des départements : les droits de mutation au-delà de 2027, le nombre d’allocataires du RSA et la part des premiers achats sont des hypothèses de l’outil, affichées et réglables.
 - Plusieurs mesures sont réparties faute de clé publiée ; leur fiabilité est indiquée dans les outils.
 - Texte adopté : la baisse du FCTVA est appliquée avec la moindre baisse nationale (71 M€ sur 2,1 Md€), faute de détail par collectivité ; la CPEB reprend le barème de la copie initiale (chiffrage BP Avocats), sans prélèvement sous 10 000 €.
 - Les dotations nouvelles du bloc communal (articles 175 et 177) s’ajoutent sur déclaration : leurs critères ne sont pas applicables avec les données publiques.
@@ -115,7 +116,7 @@ Chaque outil propose, dans « Prise en main », un compte rendu de test à copie
 
 ## Mises à jour
 
-L’état des textes est daté dans chaque outil. Les chiffres seront revus après la décision du Conseil constitutionnel et la promulgation.
+L’état des textes est daté dans chaque outil. Les chiffres seront revus après les premières notifications.
 
 **Numéros d’articles.** Les deux lois ont été renumérotées dans leur texte définitif. Les outils citent les nouveaux numéros ; les mises à jour antérieures au 22 décembre 2026 ci-dessous gardent ceux du projet.
 
@@ -133,6 +134,19 @@ L’état des textes est daté dans chaque outil. Les chiffres seront revus apr�
 | Sécurité sociale : objectif de dépenses de la branche autonomie | 48 | 79 |
 
 Sources : textes définitifs de l’Assemblée nationale, [n° 412](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf) (financement de la sécurité sociale) et [n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf) (finances), avant publication au Journal officiel.
+
+**30 et 31 décembre 2026 : projections 2027-2029 des départements refaites.** L’effet du budget 2027 ne change pas (1 278 M€) ; l’épargne projetée, si. **Si vous avez repris une projection, refaites-la.**
+
+- Pourquoi : la conjoncture s’est nettement dégradée. L’outil gardait les prévisions de septembre et d’octobre.
+- Ce qui change : un scénario de référence est proposé par défaut. Il reprend la [Banque de France (18 décembre)](https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026), l’Insee (16 décembre) et les prévisions révisées du Gouvernement ([avis du Haut Conseil des finances publiques du 17 décembre](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298642)) : croissance de 0,5 % en 2027, prix en hausse de 2,9 %, droits de mutation en baisse d’environ 5,5 %. Les scénarios Banque de France, Gouvernement et dégradé sont mis à jour.
+- Nouveau : page Prospective, un tableau compare les scénarios de 2027 à 2029. La présentation pour les élus le reprend.
+- Fin du taux de 5 % des droits de mutation, au 31 mars 2028 ([loi du 14 février 2025, article 116](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053546651)) : comptée pour les départements concernés, réglable. Elle suppose que 30 % des achats, en valeur, sont des premiers achats déjà à l’ancien taux.
+- Erreur corrigée : pour l’Indre, dont la dette est presque nulle, le calcul des intérêts gonflait l’épargne projetée d’environ 50 M€ par an. Les autres départements ne sont pas concernés.
+- Résultat : dans le scénario de référence, 25 départements sur 95 auraient une épargne brute négative en 2029, contre 4 avec les anciennes prévisions. Ce sont des tendances sans décision nouvelle, pas des prévisions.
+- Votre navigateur passe tout seul de l’ancien scénario « Banque de France » au scénario de référence. Vos autres réglages sont gardés.
+- Communes et intercommunalités : les chiffres ne changent pas.
+- Conseil constitutionnel : décisions du 30 décembre sur la loi de finances (2026-919 DC) et le financement de la sécurité sociale (2026-918 DC). Les mesures sur les collectivités sont validées, dont la baisse du FCTVA, qui était contestée. Aucun montant ne change ; les textes des deux outils sont à jour.
+- Lois promulguées le 30 décembre et publiées au [Journal officiel du 31](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620) : loi de finances n° 2026-1330, loi de financement de la sécurité sociale n° 2026-1331. Aucune des mesures censurées n’était comptée dans les outils.
 
 **27 décembre 2026** : état des textes revérifié, **chiffres inchangés**. Au Journal officiel du 27 décembre, aucune des deux lois n’est publiée ; aucune décision du Conseil constitutionnel n’a été trouvée. Un septième recours contre la loi de finances, [enregistré le 23 décembre](https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-4.pdf), ne vise aucune mesure sur les collectivités. Le même groupe a aussi saisi le Conseil du financement de la sécurité sociale : le détail de ce recours n’a pas pu être relu.
 
