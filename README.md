@@ -1,13 +1,22 @@
 # Simulateurs PLF 2027 pour les collectivités
 
+<p align="center">
+<a href="https://sandrineanne.github.io/Du-PLF-2027-au-BP-2027/"><img src="https://sandrineanne.github.io/images/boutons/ouvrir.png" width="205" alt="Ouvrir l'outil, sans compte"></a>
+<a href="https://sandrineanne.github.io/#telecharger-plf-2027"><img src="https://sandrineanne.github.io/images/boutons/telecharger.png" width="205" alt="Télécharger, pour s'en servir sans internet"></a>
+<a href="https://sandrineanne.github.io/mettre-a-jour/#plf-2027"><img src="https://sandrineanne.github.io/images/boutons/mettre-a-jour.png" width="205" alt="Mettre à jour, pas à pas, sans rien casser"></a>
+<a href="https://sandrineanne.github.io/ecrire/?outil=plf-2027"><img src="https://sandrineanne.github.io/images/boutons/aide.png" width="205" alt="Poser une question sur une carte postale"></a>
+</p>
+
+<p align="center"><b>Première visite ici ?</b> Rien à comprendre, rien à casser, pas de compte à créer. <a href="https://sandrineanne.github.io/premiere-visite/">GitHub, en deux minutes</a></p>
+
 ![Que coûtera le budget 2027 de l’État à votre collectivité ? Carte de l’effort par habitant demandé à chaque département](visuels/couverture.png)
 
 Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) et de la Sécurité sociale (PLFSS), adoptés le 18 décembre 2026, et de la hausse des cotisations CNRACL sur le budget d’une collectivité, avec les données publiques.
 
-| Outil | Fichier | Couverture |
+| Outil | L'ouvrir | Couverture |
 |---|---|---|
-| Départements | `departements.html` | 95 départements de métropole |
-| Communes et intercommunalités | `communes-intercommunalites.html` | 34 961 communes, 1 230 intercommunalités, budgets annexes compris |
+| Départements | [Ouvrir](https://sandrineanne.github.io/Du-PLF-2027-au-BP-2027/departements.html) | 95 départements de métropole |
+| Communes et intercommunalités | [Ouvrir](https://sandrineanne.github.io/Du-PLF-2027-au-BP-2027/communes-intercommunalites.html) | 34 961 communes, 1 230 intercommunalités, budgets annexes compris |
 
 > 🟢 **Utilisable dès maintenant, en estimation.** Des estimations, pas une boule de cristal : les montants ne valent pas notification. Le Conseil constitutionnel a validé les mesures sur les collectivités le 30 décembre 2026.
 >
@@ -17,9 +26,9 @@ Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) e
 >
 > **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#plf-2027).
 
-**Utiliser en ligne** : ouvrez la page d’accueil du site (GitHub Pages), puis choisissez l’outil.
+**Utiliser en ligne** : [ouvrir la page d’accueil](https://sandrineanne.github.io/Du-PLF-2027-au-BP-2027/), puis choisir l’outil.
 
-**Utiliser hors ligne** : téléchargez le fichier HTML et ouvrez-le dans un navigateur récent (Edge, Chrome, Firefox, Safari). Aucune installation, aucune connexion nécessaire.
+**Utiliser hors ligne** : [télécharger le fichier](https://sandrineanne.github.io/#telecharger-plf-2027), puis l’ouvrir dans un navigateur récent (Edge, Chrome, Firefox, Safari). Aucune installation, aucune connexion nécessaire.
 
 ## Comprendre en cinq images
 
