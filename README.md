@@ -13,6 +13,8 @@ Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) e
 >
 > Un défaut, une idée ? [Écrire une carte postale](https://sandrineanne.github.io/ecrire/?outil=plf-2027), sans compte, ou [ouvrir un ticket](https://github.com/SandrineAnne/Du-PLF-2027-au-BP-2027/issues) (compte GitHub gratuit nécessaire) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
 >
+> **Déjà téléchargé ?** [Le mettre à jour, pas à pas](https://sandrineanne.github.io/mettre-a-jour/#plf-2027). Rien d'urgent, rien à casser : l'ancien fichier reste là, et le travail se garde.
+>
 > **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#plf-2027).
 
 **Utiliser en ligne** : ouvrez la page d’accueil du site (GitHub Pages), puis choisissez l’outil.
