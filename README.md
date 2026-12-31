@@ -25,11 +25,11 @@ Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) e
 |---|---|---|
 | **Ehpad : qui paiera quoi ?** La dépendance sort du budget direct des départements. | **Qui teste déjà ?** 23 territoires depuis juillet 2025. | **La CPEB fait l’aller-retour** : 90 % rendus l’année suivante. |
 
-| ![Pour un département de 620 000 habitants, 5,9 M€ de perte : 2 semaines de RSA, 3 semaines d’APA, 1,5 mois de PCH ou 1,8 mois de contribution aux pompiers](visuels/en-images/4-impacts-departement.png) | ![Pour une ville de 120 000 habitants, 5,8 M€ de perte : 3 semaines de salaires, 14 % de l’épargne ou 20 % de l’équipement d’une année](visuels/en-images/5-impacts-ville.png) |
+| ![Pour un département de 620 000 habitants, 6,0 M€ de perte : 2 semaines de RSA, 4 semaines d’APA, 1,5 mois de PCH ou 1,8 mois de contribution aux pompiers](visuels/en-images/4-impacts-departement.png) | ![Pour une ville de 120 000 habitants, 5,8 M€ de perte : 3 semaines de salaires, 14 % de l’épargne ou 20 % de l’équipement d’une année](visuels/en-images/5-impacts-ville.png) |
 |---|---|
 | **Pour un département** : la perte traduite en mois de solidarité. | **Pour une ville** : la perte traduite en salaires et en travaux. |
 
-*Images libres de reprise, avec la mention de la source. Exemples réels anonymisés, budget adopté, chiffres au 22 décembre 2026. Ordres de grandeur, pas des coupes décidées.*
+*Images libres de reprise, avec la mention de la source. Exemples réels anonymisés, budget adopté, chiffres au 31 décembre 2026. Ordres de grandeur, pas des coupes décidées.*
 
 ## Où en est le budget ?
 
@@ -37,9 +37,9 @@ Deux outils gratuits pour chiffrer l’effet du budget 2027 de l’État (PLF) e
 
 ## En un coup d’œil
 
-![Effort estimé en 2027 : communes 2 917 M€, intercommunalités 1 444 M€, départements 1 278 M€, soit 5 639 M€ au total](visuels/effort-2027.png)
+![Effort estimé en 2027 : communes 2 916 M€, intercommunalités 1 398 M€, départements 1 094 M€, soit 5 408 M€ au total](visuels/effort-2027.png)
 
-*Environ 5,6 Md€ d’effort en 2027, hors fin du fonds de sauvegarde des départements. Totaux des simulateurs, au 22 décembre 2026, TVA corrigée.*
+*Environ 5,4 Md€ d’effort en 2027, hors fin du fonds de sauvegarde des départements. Totaux des simulateurs, au 31 décembre 2026, après correction. Départements : 1 200 M€ dans l’outil, dont 107 M€ de FCTVA et de CNRACL de Paris et de la métropole de Lyon, déjà comptés avec les communes et les intercommunalités.*
 
 | | |
 |---|---|
@@ -86,10 +86,15 @@ Tout fonctionne dans le navigateur. Les fichiers importés et les saisies resten
 
 ## Sources des données
 
-- Chiffrage du PLF 2027 par collectivité, texte déposé : Bouilland Poilbout Avocats, data.gouv.fr.
-- Comptes 2018-2025 des collectivités : OFGL, data.ofgl.fr.
-- Balances comptables 2025 des communes : DGFiP, data.economie.gouv.fr.
-- Textes et amendements : Assemblée nationale et Sénat (texte adopté par le Sénat, liste des amendements retenus pour le 49.3).
+| Donnée | Source |
+|---|---|
+| CPEB : rang et contribution du bloc communal, rang des départements | [chiffrage de Bouilland Poilbout Avocats](https://www.data.gouv.fr/datasets/chiffrage-du-projet-de-loi-de-finances-pour-2027-pour-chaque-commune-intercommunalite-et-departement), data.gouv.fr |
+| TVA encaissée, traitement des titulaires, personnel facturé, budget par budget | balances comptables 2025, DGFiP, data.economie.gouv.fr |
+| Recettes 2024 et 2025, épargne, dette, investissement | OFGL, data.ofgl.fr |
+| DILICO, DGF, recettes 2024 des départements | montants notifiés, DGCL et OFGL |
+| Inflation 2026 hors tabac | Insee, [série 011814056](https://www.insee.fr/fr/statistiques/serie/011814056) |
+| Règles de calcul | loi de finances 2027, [texte n° 283](https://www.senat.fr/leg/pjl26-283.html) et [article sur la TVA](https://www.senat.fr/leg/tas26-040.html) |
+
 - Fonds de carte : IGN Admin Express.
 
 Toutes ces données sont publiées sous Licence Ouverte 2.0 (Etalab).
@@ -106,7 +111,10 @@ Un robot calcule les 36 286 collectivités, compare les totaux nationaux à une 
 - Ehpad (départements, 2028-2029) : seul le chiffre national de 155 M€ vient du Gouvernement. Son caractère annuel, sa répartition et sa stabilité sont des hypothèses de l’outil, réglables page Prospective.
 - Projections 2028-2029 des départements : les droits de mutation au-delà de 2027, le nombre d’allocataires du RSA et la part des premiers achats sont des hypothèses de l’outil, affichées et réglables.
 - Plusieurs mesures sont réparties faute de clé publiée ; leur fiabilité est indiquée dans les outils.
-- Texte adopté : la baisse du FCTVA est appliquée avec la moindre baisse nationale (71 M€ sur 2,1 Md€), faute de détail par collectivité ; la CPEB reprend le barème de la copie initiale (chiffrage BP Avocats), sans prélèvement sous 10 000 €.
+- Texte adopté : la baisse du FCTVA est appliquée avec la moindre baisse nationale (71 M€ sur 2,1 Md€), faute de détail par collectivité.
+- CPEB : le rang de chaque collectivité vient du chiffrage de BP Avocats, il n’est pas publié par l’État. Pour les départements du 2e au 6e décile, le taux est une moyenne de décile : l’outil trouve 498 M€ au total, le Gouvernement annonce 551 M€.
+- TVA : la retenue de 2,1 % suppose que la TVA nationale de 2026 progresse au moins autant que les prix. Montant définitif début 2027.
+- CNRACL des services industriels et commerciaux (eau, transports…) : les comptes n’isolent pas les titulaires, leur part est estimée. Le personnel refacturé par une autre structure est signalé, pas compté.
 - Les dotations nouvelles du bloc communal (articles 175 et 177) s’ajoutent sur déclaration : leurs critères ne sont pas applicables avec les données publiques.
 - Certaines communes comptabilisent le fonds départemental des droits de mutation avec un an de décalage ou sur un autre compte : elles apparaissent sans montant.
 
@@ -135,7 +143,27 @@ L’état des textes est daté dans chaque outil. Les chiffres seront revus apr�
 
 Sources : textes définitifs de l’Assemblée nationale, [n° 412](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf) (financement de la sécurité sociale) et [n° 413](https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf) (finances), avant publication au Journal officiel.
 
-**30 et 31 décembre 2026 : projections 2027-2029 des départements refaites.** L’effet du budget 2027 ne change pas (1 278 M€) ; l’épargne projetée, si. **Si vous avez repris une projection, refaites-la.**
+**31 décembre 2026 : trois calculs refaits après les retours d’utilisateurs.** Merci à eux. **Si vous avez repris un chiffre d’intercommunalité, de budget annexe, de Paris, de Lyon ou d’un département contributeur à la CPEB, refaites-le.**
+
+| Ce qui était signalé | Ce que montre la vérification | Ce qui change |
+|---|---|---|
+| L’écrêtement de la TVA est plus élevé que dans le chiffrage de BP Avocats | Exact : l’outil le multipliait par 1,47 sans l’expliquer assez. Le chiffrage d’octobre retient 1,44 % pour tous, car la TVA de 2026 était attendue à +1,5 %. La loi retire l’inflation constatée, 2,1 %, dès que la TVA progresse davantage | Calcul direct : TVA encaissée en 2025 × 2,1 %. Les deux montants sont affichés, et le chiffrage d’octobre reste sélectionnable. Total des intercommunalités : 281 M€ au lieu de 284 |
+| L’effet de la CNRACL sur les budgets annexes est faux | Exact : il était extrapolé du budget principal. Or beaucoup d’agents des budgets annexes sont payés par le budget principal, puis refacturés | Calcul sur les comptes de chaque budget : 25 M€ au lieu de 41. Bordeaux Métropole : 0 au lieu de 725 k€ |
+| Le taux de CPEB affiché ne correspond pas au montant | Exact : la loi calcule la CPEB sur les recettes de 2024, l’outil affichait celles de 2025 | Les deux taux sont donnés et expliqués, dans l’outil, la note et la présentation |
+
+En vérifiant, cinq autres erreurs ont été trouvées et corrigées :
+
+- **DILICO** : la perte de 138 intercommunalités prélevées en 2025 et en 2026 était surestimée. 74 M€ au lieu de 89.
+- **CPEB de la métropole de Lyon** : la loi ne retient que 44,55 % de ses recettes comme intercommunalité. 22,7 M€ au lieu de 51. Avec cette correction, le total des intercommunalités (557 M€) rejoint celui du Gouvernement (560 M€).
+- **CPEB des départements** : le coefficient de 29,13 % prévu pour Paris n’était pas appliqué à la contribution (37 M€ au lieu de 128). Pour les autres, des reversements que la loi ne déduit pas étaient retirés : la contribution augmente de quelques pour cent, et de 26 à 33 M€ pour les Hauts-de-Seine.
+- **CNRACL des budgets principaux** : l’outil relevait 18 montants jugés « aberrants » (Châlons-en-Champagne, Dole…). Ils étaient justes : le personnel est mutualisé. À l’inverse, le chiffrage public était trop élevé pour environ 200 communes, surtout outre-mer et à Strasbourg, Amiens et Brest.
+- **TVA des communes** : environ 2 700 communes encaissent une fraction de TVA, dont Paris. Elles étaient comptées à zéro. 18 M€ au total.
+
+Projections 2028-2029 des communes et intercommunalités : le DILICO suit son calendrier jusqu’en 2031, et la hausse de 3 points de la CNRACL prévue en 2028 est ajoutée. Total national : 5,4 Md€ au lieu de 5,6, Paris et Lyon n’étant plus comptés deux fois.
+
+Recoupement avec les annonces : l’outil trouve 9 170 communes contributrices à la CPEB, soit 26 %, et 1 206 intercommunalités sur 1 230. C’est la part annoncée par le Gouvernement (« 26 % des communes », la « quasi-totalité » des intercommunalités, [Maire-info du 18 décembre](https://www.maire-info.com/imprimer2.php?param=31411)). Le total de 5,4 Md€ est aussi celui du Sénat.
+
+**30 et 31 décembre 2026 : projections 2027-2029 des départements refaites.** L’épargne projetée change. **Si vous avez repris une projection, refaites-la.**
 
 - Pourquoi : la conjoncture s’est nettement dégradée. L’outil gardait les prévisions de septembre et d’octobre.
 - Ce qui change : un scénario de référence est proposé par défaut. Il reprend la [Banque de France (18 décembre)](https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026), l’Insee (16 décembre) et les prévisions révisées du Gouvernement ([avis du Haut Conseil des finances publiques du 17 décembre](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298642)) : croissance de 0,5 % en 2027, prix en hausse de 2,9 %, droits de mutation en baisse d’environ 5,5 %. Les scénarios Banque de France, Gouvernement et dégradé sont mis à jour.

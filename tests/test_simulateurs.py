@@ -8,7 +8,8 @@ Une règle, un essai :
   3. les totaux nationaux sont ceux de tests/reference.json : un chiffre ne change pas en silence ;
   4. un fichier abîmé donne un message clair, un bon classeur s'ouvre, un texte piégé ne s'exécute pas ;
   5. une mémoire de navigateur abîmée n'empêche pas l'outil de s'ouvrir ;
-  6. la page tient sur un téléphone.
+  6. la page tient sur un téléphone ;
+  7. les règles de la loi sont respectées, mesure par mesure (articles 108, 174 et 177), et la CNRACL d'un budget annexe vient de ses comptes.
 Ces essais disent que l'outil tient debout et que ses chiffres ne bougent pas tout seuls. Ils ne disent pas que
 l'estimation est juste : cela reste une lecture humaine du texte et des données.
 """
@@ -18,8 +19,8 @@ from playwright.sync_api import TimeoutError as TropLong, sync_playwright
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 REF = json.loads((RACINE / 'tests/reference.json').read_text(encoding='utf-8'))
 T = pathlib.Path(tempfile.mkdtemp(prefix='essai_plf_'))
-PAGES = {'departements.html': 'window.__essai={codes:Object.keys(DEPS),calcule:function(c){loadDep(c,{chosen:true});return totals();}};',
-         'communes-intercommunalites.html': 'window.__essai={IDX:IDX,calcule:function(c){return effortOf(ent(c));}};'}
+PAGES = {'departements.html': 'window.__essai={codes:Object.keys(DEPS),calcule:function(c){loadDep(c,{chosen:true});return totals();},cpeb:function(c){loadDep(c,{chosen:true});return {v:-state.p.cpeb.rrf*state.p.cpeb.taux/100,taux:state.p.cpeb.taux,dec:cur.D.dec};}};',
+         'communes-intercommunalites.html': 'window.__essai={IDX:IDX,ent:ent,mesures:mesures,calcule:function(c){return effortOf(ent(c));}};'}
 FIN = '})();\n</script>'
 PIEGE = '<img src=x onerror="window.__PIEGE=1">'
 echecs = []
@@ -90,6 +91,20 @@ def essayer(b, nom, crochet):
         ecart = abs(o['s'] - attendu['effort']) / abs(attendu['effort']) * 100
         verifie(f'{quoi} : effort national de {attendu["effort"]} M€, comme la référence du {REF["date"]}', ecart <= REF['ecart_tolere_pourcent'], round(o['s'], 1))
     verifie(f'{nom} : calculer toutes les collectivités ne provoque aucune erreur', not erreurs, erreurs[:2])
+    X = REF['regles']
+    proche = lambda vu, attendu: abs(vu - attendu) <= max(.1, attendu * .002)
+    if nom.startswith('dep'):
+        d = p.evaluate("()=>__essai.codes.map(c=>Object.assign({c:c},__essai.cpeb(c)))")
+        verifie('article 177 : aucun département au-dessus de 2 %, aucun prélèvement du 7e au 10e décile', all(x['taux'] <= 2 and (x['dec'] < 7 or x['v'] == 0) for x in d), [x for x in d if x['taux'] > 2][:2])
+        verifie(f"article 177 : {X['cpeb_departements']} M€ pour les départements", proche(-sum(x['v'] for x in d), X['cpeb_departements']), round(sum(x['v'] for x in d), 1))
+    else:
+        d = p.evaluate('''()=>{const s={ce:0,tv:0,an:0,di:0,mal:[]};for(const c in __essai.IDX){const e=__essai.ent(c),b=e.bpa,E=e.t==='E',M={};__essai.mesures(e,'bp').forEach(m=>M[m.id]=m.v);
+          const cn=L=>__essai.mesures(e,L).filter(m=>m.id==='cnracl')[0].v;if(E){s.ce+=M.cpeb;s.di+=M.dilico}s.tv+=M.tva;s.an+=cn('ba');
+          if(Math.abs(cn('cons')-cn('bp')-cn('ba'))>1e-9)s.mal.push(c+' cnracl');if(Math.abs(M.tva-b.tva25*.021)>1e-9)s.mal.push(c+' tva');
+          if(e.dg&&Math.abs(M.dilico-(.18*e.dg.p1+.12*e.dg.p2))>1e-9)s.mal.push(c+' dilico');if(b.rrf>1&&M.cpeb/b.rrf>(E?.0201:.0305))s.mal.push(c+' cpeb '+(M.cpeb/b.rrf));}return s}''')
+        verifie('articles 108, 174 et 177, CNRACL par budget : la règle tient pour chaque collectivité', not d['mal'], d['mal'][:4])
+        for cle, nomcle in (('ce', 'cpeb_intercommunalites'), ('tv', 'tva_bloc_communal'), ('an', 'cnracl_annexes'), ('di', 'dilico_intercommunalites')):
+            verifie(f'{nomcle} : {X[nomcle]} M€', proche(d[cle], X[nomcle]), round(d[cle], 2))
     p.close()
 
     for f, contenu in FICHIERS.items():

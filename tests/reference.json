@@ -1,8 +1,24 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-31",
  "a_savoir": "Totaux nationaux en M€ calculés par les simulateurs. Quand un texte ou une donnée change exprès, mettre ces chiffres à jour dans la même modification, après les avoir vérifiés.",
  "ecart_tolere_pourcent": 0.1,
- "departements": {"nombre": 95, "effort": -1277.7},
- "communes": {"nombre": 34961, "effort": 2919},
- "intercommunalites": {"nombre": 1230, "effort": 1444}
+ "departements": {
+  "nombre": 95,
+  "effort": -1200.3
+ },
+ "communes": {
+  "nombre": 34961,
+  "effort": 2916.5
+ },
+ "intercommunalites": {
+  "nombre": 1230,
+  "effort": 1398.1
+ },
+ "regles": {
+  "cpeb_intercommunalites": 557.2,
+  "tva_bloc_communal": 299.7,
+  "cnracl_annexes": 25.2,
+  "dilico_intercommunalites": 74.2,
+  "cpeb_departements": 498.1
+ }
 }
